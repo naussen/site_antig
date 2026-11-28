@@ -1,0 +1,38 @@
+{
+  "checked_at": "2026-11-28T23:20:45.998388+00:00",
+  "verdict": "publication_confirmed_content_corrections_pending",
+  "coverage": "Technical reconciliation plus directed legal checks; not exhaustive legal certification",
+  "database_writes": 0,
+  "findings": [
+    {
+      "id": "ADU-06-CF-NOVENTENA",
+      "severity": "media",
+      "section": "tributos-incidentes-no-comercio-exterior-sec-06",
+      "components": [
+        "content_markdown",
+        "callouts[1].text"
+      ],
+      "status": "confirmed_pending_correction",
+      "problem": "CIDE fundamentada também no art.195,§6, próprio das contribuições sociais de seguridade",
+      "correction": "Conservar a noventena e fundamentar nos arts.149,150,III,c,e177,§4,I,b,daCF; retirar195,§6,como fundamento da CIDE",
+      "sources": [
+        "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      ]
+    },
+    {
+      "id": "ADU-06-GAS-VIGENCIA",
+      "severity": "alta",
+      "section": "tributos-incidentes-no-comercio-exterior-sec-06",
+      "components": [
+        "content_markdown: Destinação Constitucional e Legal dos Recursos"
+      ],
+      "status": "confirmed_pending_correction",
+      "problem": "Indicação de vigência de cinco anos da Lei14.237/2021 está desatualizada",
+      "correction": "Art.8 da Lei14.237/2021 na redação da MP1.400/2026 prorroga vigência até19/11/2031; conferir situação atual da MP antes de publicar",
+      "sources": [
+        "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14237.htm",
+        "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1400.htm"
+      ]
+    }
+  ]
+}
