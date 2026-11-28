@@ -1,3 +1,8 @@
+## 2026-11-28 — auditoria do histórico Netlify e passagem ao Antigravity
+
+- Examinados os 105 deploys disponíveis nos três projetos e os 34 logs completos de falha: 28 casos de CommonJS, quatro de PyMuPDF/TJSP e dois de asserções estáticas antigas. Quatro causas já corrigidas no código vigente; três publicações ativas ready, sem necessidade de nova alteração de runtime ou banco. Verificações dirigidas: quatro testes Site/TJSP e 11 Legis aprovados; lint dos utilitários aprovado. Inventário por ocorrência em docs/AUDITORIA_FALHAS_NETLIFY_2026-11-28.json.
+- Preparado prompt autocontido para o Antigravity executar exclusivamente Tributos Incidentes no Comércio Exterior 05–06, conforme relatório 40, com fontes oficiais, preservação de lotes, CAS, reconciliação e parada explícita. Nenhum lote de material iniciado por esta preparação.
+
 ## 2026-11-28 — correção do bloqueio de deploy Netlify
 
 - Corrigida incompatibilidade do lint com quatro utilitários CommonJS arquivados em docs/revisoes-resumos: override específico de no-require-imports para arquivos.cjs dessa pasta. Demais regras e pipeline preservados; sem alteração de aplicação, dependências ou banco.
