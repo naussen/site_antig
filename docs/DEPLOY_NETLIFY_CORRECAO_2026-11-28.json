@@ -1,0 +1,36 @@
+{
+  "remote_log_comparison": [
+    {
+      "name": "current",
+      "sha256": "5cbff42a943273f5fd0bcb10b8784d8f257645ac806505b52a3f287fd8f5bd8b",
+      "errors": 24,
+      "summary": "âœ– 37 problems (24 errors, 13 warnings)",
+      "files": [
+        "/opt/build/repo/docs/revisoes-resumos/36-financas-05-07-20261126/validar-grafico.cjs",
+        "/opt/build/repo/docs/revisoes-resumos/40-legislacao-aduaneira-jurisdicao-01-05-20261126/validar-visual.cjs",
+        "/opt/build/repo/docs/revisoes-resumos/40-legislacao-aduaneira-tributos-01-04-20261128/validar-visual.cjs",
+        "/opt/build/repo/docs/revisoes-resumos/47-macroeconomia-11-15-20261124/validar-grafico.cjs"
+      ]
+    },
+    {
+      "name": "previous",
+      "sha256": "6101c256f0a75ecef336ed07a17fa57e9fdd8925401bc84beed87c1883e53f33",
+      "errors": 24,
+      "summary": "âœ– 37 problems (24 errors, 13 warnings)",
+      "files": [
+        "/opt/build/repo/docs/revisoes-resumos/36-financas-05-07-20261126/validar-grafico.cjs",
+        "/opt/build/repo/docs/revisoes-resumos/40-legislacao-aduaneira-jurisdicao-01-05-20261126/validar-visual.cjs",
+        "/opt/build/repo/docs/revisoes-resumos/40-legislacao-aduaneira-tributos-01-04-20261128/validar-visual.cjs",
+        "/opt/build/repo/docs/revisoes-resumos/47-macroeconomia-11-15-20261124/validar-grafico.cjs"
+      ]
+    }
+  ],
+  "lint_errors_before": 24,
+  "lint_errors_after": 0,
+  "existing_lint_warnings": 13,
+  "tests_passed": 290,
+  "tests_skipped": 4,
+  "typecheck": "passed",
+  "application_code_changed": false,
+  "database_writes": 0
+}

@@ -1,3 +1,8 @@
+## 2026-11-28 — correção do bloqueio de deploy Netlify
+
+- Corrigida incompatibilidade do lint com quatro utilitários CommonJS arquivados em docs/revisoes-resumos: override específico de no-require-imports para arquivos.cjs dessa pasta. Demais regras e pipeline preservados; sem alteração de aplicação, dependências ou banco.
+- Logs remotos dos deploys2f2d982 eadc0504 confirmaram os mesmos24 erros anteriores ao lote PRO Legis. Validação em checkout isolado: lint sem erros, tipos aprovados,290 testes aprovados/4 pulados e build webpack aprovado. Diagnóstico e evidências em docs/DEPLOY_NETLIFY_CORRECAO_2026-11-28.md.
+
 ## 2026-11-28 — PRO Legis: publicação na importação
 
 - Migration054 aplicada e registrada no banco compartilhado por decisão expressa do proprietário: importação atômica publica normas e cartões, sem fila ou aprovação editorial. Removidas RPCs e permissões editoriais; aliases antigos de importação mantêm compatibilidade com publicação automática.
