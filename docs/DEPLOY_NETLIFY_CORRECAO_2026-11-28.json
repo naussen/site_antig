@@ -4,7 +4,7 @@
       "name": "current",
       "sha256": "5cbff42a943273f5fd0bcb10b8784d8f257645ac806505b52a3f287fd8f5bd8b",
       "errors": 24,
-      "summary": "âœ– 37 problems (24 errors, 13 warnings)",
+      "summary": "Ã¢Å“â€“ 37 problems (24 errors, 13 warnings)",
       "files": [
         "/opt/build/repo/docs/revisoes-resumos/36-financas-05-07-20261126/validar-grafico.cjs",
         "/opt/build/repo/docs/revisoes-resumos/40-legislacao-aduaneira-jurisdicao-01-05-20261126/validar-visual.cjs",
@@ -16,7 +16,7 @@
       "name": "previous",
       "sha256": "6101c256f0a75ecef336ed07a17fa57e9fdd8925401bc84beed87c1883e53f33",
       "errors": 24,
-      "summary": "âœ– 37 problems (24 errors, 13 warnings)",
+      "summary": "Ã¢Å“â€“ 37 problems (24 errors, 13 warnings)",
       "files": [
         "/opt/build/repo/docs/revisoes-resumos/36-financas-05-07-20261126/validar-grafico.cjs",
         "/opt/build/repo/docs/revisoes-resumos/40-legislacao-aduaneira-jurisdicao-01-05-20261126/validar-visual.cjs",
@@ -32,5 +32,36 @@
   "tests_skipped": 4,
   "typecheck": "passed",
   "application_code_changed": false,
-  "database_writes": 0
+  "database_writes": 0,
+  "checked_at": "2026-11-28T16:03:34.662Z",
+  "deploy": {
+    "id": "6b0afac63fffcacd450406e0",
+    "state": "ready",
+    "commit": "9bd15e339c34fb2b8ec22bdee9b6ff987814278a",
+    "published_at": "2026-11-28T16:02:59.385Z",
+    "error": null
+  },
+  "active_published_deploy": "6b0afac63fffcacd450406e0",
+  "smoke": [
+    {
+      "url": "https://proconcursos.com.br/resumos/login",
+      "status": 200,
+      "location": null
+    },
+    {
+      "url": "https://proconcursos.com.br/resumos/dashboard",
+      "status": 307,
+      "location": "/resumos/login"
+    },
+    {
+      "url": "https://proresumos.netlify.app/resumos/login",
+      "status": 200,
+      "location": null
+    }
+  ],
+  "remote_tests_passed": 292,
+  "remote_tests_skipped": 2,
+  "remote_tests_failed": 0,
+  "remote_build": "passed",
+  "authenticated_browser_smoke": "not executed: browser connection unavailable"
 }

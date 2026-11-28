@@ -24,3 +24,11 @@ Checkout isolado com `npm ci` a partir do lockfile; nenhuma alteração em packa
 A primeira reprodução usou temporariamente as dependências compartilhadas do checkout principal e encontrou pacotes locais ausentes; essa condição local não foi tratada como defeito do código. A validação final usa dependências próprias e exatas do lockfile.
 
 Build webpack Next16.4.6 aprovado em checkout limpo de ambiente, sem arquivos.env. A publicação remota será conferida após o push.
+
+## Encerramento
+
+Correção `9bd15e3` enviada a main. Deploy `6b0afac63fffcacd450406e0` terminou ready e foi confirmado como published_deploy ativo do projeto proresumos em28/11/2026 às13:03 (São Paulo). O pipeline remoto passou lint, tipos, testes (292 aprovados,zero falhas,dois pulados) e build. Os resultados locais diferem nos testes condicionados ao ambiente (290 aprovados/quatro pulados), sem falhas; a configuração de testes não foi modificada.
+
+Smoke após publicação: proconcursos.com.br/resumos/login e domínio direto Netlify retornaram200; dashboard sem sessão retornou307 para /resumos/login. O navegador automatizado estava indisponível; não foi feita nova conferência autenticada/visual, que não é exigida por esta alteração exclusiva de configuração de lint. Nenhuma alteração visual ou de autenticação foi introduzida.
+
+Os13 avisos de lint preexistentes permanecem registrados. Os deploys antigos com falha continuam no histórico; o novo deploy está publicado. Reproduzir com npm ci, npm run verify:deploy e npm run build -- --webpack em checkout isolado sem arquivos.env. Evidência resumida em DEPLOY_NETLIFY_CORRECAO_2026-11-28.json.
