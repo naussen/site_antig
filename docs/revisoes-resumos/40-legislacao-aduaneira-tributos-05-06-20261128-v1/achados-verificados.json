@@ -1,0 +1,79 @@
+{
+  "checked_on": "2026-11-28",
+  "scope": [
+    "tributos-incidentes-no-comercio-exterior-sec-05",
+    "tributos-incidentes-no-comercio-exterior-sec-06"
+  ],
+  "sections": [
+    {
+      "section_id": "tributos-incidentes-no-comercio-exterior-sec-05",
+      "title": "PIS-Importação e Cofins-Importação",
+      "disposition": "corrigida_e_publicada",
+      "findings": [
+        {
+          "id": "F05-01",
+          "component": "content_markdown (Fato Gerador)",
+          "excerpt": "consiste na entrada de bens estrangeiros ou de serviços estrangeiros no território aduaneiro, de forma equivalente ao Imposto de Importação (II)",
+          "verdict": "confirmado",
+          "source": "Lei nº 10.865/2004, arts. 1º, § 1º, 2º, X, 3º, I e II, e 4º, I a IV; Decreto nº 6.759/2009, arts. 251 e 252 (https://www2.camara.leg.br/legin/fed/lei/2004/lei-10865-30-abril-2004-531830-normaatualizada-pl.html — conferido em 28/11/2026)",
+          "correction": "Separados os fatos geradores materiais e temporais de bens estrangeiros (entrada no território nacional / registro da DI para consumo, lançamento no extravio com quebra a granel cobrada apenas sobre o excedente a 1%, e vencimento de permanência se iniciado o despacho antes do perdimento) e de serviços (pagamento, crédito, entrega, emprego ou remessa a residente/domiciliado no exterior), explicitando a não incidência do art. 2º, X, sobre frete/serviços já computados no valor aduaneiro e a regra da admissão temporária econômica (arts. 373–374)."
+        },
+        {
+          "id": "F05-02",
+          "component": "content_markdown (Base de Cálculo e Alíquotas) + callout[0]",
+          "excerpt": "Conforme decisão do Supremo Tribunal Federal (STF) no RE 574.706, o ICMS não compõe a base de cálculo para fins de incidência do PIS e da Cofins.",
+          "verdict": "confirmado",
+          "source": "STF — Tema 1 / RE 559.937 (https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=2549049&numeroProcesso=559937&classeProcesso=RE&numeroTema=1) vs. Tema 69 / RE 574.706; Lei nº 10.865/2004, arts. 7º, I e II, 8º, I, II e §§ 21 e 21-A, e 15 (conferidos em 28/11/2026)",
+          "correction": "Corrigido no texto e no Callout 1 o precedente específico da importação de bens: STF RE 559.937 (Tema 1), que declarou inconstitucional somar ao valor aduaneiro o ICMS do desembaraço e as próprias contribuições (Lei nº 12.865/2013, alertando para o texto defasado do art. 253 do RA) e distinguindo-o do RE 574.706 (Tema 69, PIS/Cofins internos). Adicionada tabela com a base e as alíquotas de bens (VA; 2,1% e 9,65% + adicional Cofins de 0,6% em 2026 sem crédito) e de serviços (valor acrescido de ISS e das próprias contribuições; 1,65% e 7,6%), além dos créditos da não cumulatividade (art. 15)."
+        },
+        {
+          "id": "F05-03",
+          "component": "content_markdown (Contribuinte e Responsável Solidário)",
+          "excerpt": "São contribuintes... de forma equivalente ao Imposto de Importação (II) / 5. O Operador de Transporte Multimodal; 6. O adquirente...",
+          "verdict": "confirmado",
+          "source": "Lei nº 10.865/2004, arts. 5º e 6º; LC nº 227/2026, art. 176 (https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-227-13-janeiro-2026-798657-normaatualizada-pl.html — conferido em 28/11/2026)",
+          "correction": "Incluídos os contribuintes da importação de serviços (contratante e beneficiário — art. 5º, II e III), qualquer subcontratado do transporte multimodal (art. 6º, V) e nota comparativa essencial de 2026 esclarecendo que no PIS/Cofins-Importação o adquirente por conta e ordem continua qualificado em lei específica como responsável solidário (art. 6º, I, da Lei nº 10.865/2004), diferentemente da alteração promovida pela LC nº 227/2026 no DL nº 37/1966 para o II."
+        },
+        {
+          "id": "F05-04",
+          "component": "content_markdown (Suspensão e Alíquota Zero) + mnemonics[0..1]",
+          "excerpt": "Trata da importação de bens novos, realizada diretamente pelo beneficiário, para fins de incorporação ao seu ativo imobilizado... Alíquota 0%: PATVD / PADIS",
+          "verdict": "confirmado",
+          "source": "Lei nº 11.196/2005 atualizada pela Lei nº 15.504, de 15/09/2026 (arts. 1º–16 e 50); Lei nº 11.488/2007 atualizada pelas Leis nº 15.269/2025 e nº 15.506, de 16/09/2026 (arts. 1º–5º); Lei nº 11.484/2007 atualizada pelas Leis nº 14.968/2024 e nº 15.503/2026 (arts. 1º–22 e 66); EC nº 132/2023 e LC nº 214/2025, art. 542 (conferidos em 28/11/2026)",
+          "correction": "Desfeita a generalização restritiva apenas a 'bens novos para ativo imobilizado': explicitados serviços no REPES/REIDI, materiais de construção e novos setores no REIDI (armazenamento de energia e mineração crítica — Leis nº 15.269/2025 e nº 15.506/2026), insumos e ativo na ZFM, insumos/softwares/conta e ordem e escopo ampliado no PADIS (fotovoltaicos e acumuladores elétricos), patamar vigente de 50% de exportação no REPES (Lei nº 15.504/2026) e no RECAP (Lei nº 12.715/2012), criação do REDATA pela Lei nº 15.504/2026, revogação expressa do PATVD pela Lei nº 14.968/2024 desde 01/01/2025 e transição constitucional para a CBS em 01/01/2027 (preservadas as chaves dos dois mnemônicos com ajuste de precisão nos textos auxiliares)."
+        }
+      ]
+    },
+    {
+      "section_id": "tributos-incidentes-no-comercio-exterior-sec-06",
+      "title": "PIS e Cofins na Importação de Cigarro",
+      "disposition": "corrigida_e_publicada",
+      "findings": [
+        {
+          "id": "F06-01",
+          "component": "content_markdown (Escopo + Cigarros + Conta e Ordem) + callout[0]",
+          "excerpt": "contribuinte substituto dos comerciantes varejistas / ¹ Presume-se por conta e ordem de terceiro a operação de comércio exterior realizada mediante a utilização de recursos deste.",
+          "verdict": "confirmado",
+          "source": "Decreto nº 6.759/2009, arts. 293 a 297; Lei nº 9.532/1997, arts. 53 e 54; Lei nº 10.865/2004, art. 29; Lei nº 11.196/2005, art. 62; MP nº 2.158-35/2001, art. 81; Lei nº 10.637/2002, art. 27; Lei nº 11.281/2006, art. 11, § 2º (conferidos em 28/11/2026)",
+          "correction": "Adicionada nota introdutória esclarecendo o escopo tríplice da seção (Títulos III, IV e V do Livro III do RA, preservado o título cadastrado); incluído no texto e no Callout 1 o alcance legal da substituição tributária também aos comerciantes atacadistas (Lei nº 10.865/2004, art. 29) e a cumulatividade com o PIS/Cofins-Importação (art. 297); e completada a dupla presunção legal de conta e ordem (uso de recursos de terceiro OU descumprimento dos requisitos da importação por encomenda — art. 296, parágrafo único)."
+        },
+        {
+          "id": "F06-02",
+          "component": "content_markdown (CIDE-Combustíveis) + callout[1]",
+          "excerpt": "Base de Cálculo: Corresponde à unidade de medida estabelecida, equivalente ao metro cúbico ($m^3$). / valor fixo em $R\\$/m^3$ / exceção aos princípios da legalidade e da anterioridade / Produto vendido a uma empresa comercial exportadora",
+          "verdict": "confirmado",
+          "source": "CF/1988, arts. 149, § 2º, I, 150, III, 'b' e 'c', 159, III, 177, § 4º, I, 'b', e II, e 195, § 6º; Lei nº 10.336/2001, arts. 1º a 12; Lei nº 15.432, de 13/06/2026, arts. 41 e 44; LC nº 214/2025, art. 542, XV; Decreto nº 6.759/2009, arts. 298 a 305 (conferidos em 28/11/2026)",
+          "correction": "Corrigida a base de cálculo e a expressão de alíquota específica para contemplar tanto metro cúbico (m³ — gasolinas, diesel, querosenes e álcool) quanto tonelada (t — óleos combustíveis e GLP), eliminando a formatação itálica quebrada de '$R\\$/m^3$'; precisado no texto e no Callout 2 que o art. 177, § 4º, I, 'b', da CF afasta apenas a anterioridade anual, permanecendo exigível a anterioridade nonagesimal (90 dias) no restabelecimento/majoração; detalhadas a imunidade na exportação, a dedução, a manutenção da CIDE após a Reforma Tributária, o auxílio-gás (Lei nº 14.237/2021), a vacatio legis de 1 ano da Lei nº 15.432/2026 (junho de 2027) e o requisito de 'fim específico de exportação' em até 180 dias nas vendas a comercial exportadora."
+        },
+        {
+          "id": "F06-03",
+          "component": "content_markdown (Taxa de Utilização do Siscomex) + callout[1]",
+          "excerpt": "R$ 30,00 por DI; R$ 10,00 por adição de DI... Os referidos valores poderão sofrer reajuste anual, mediante ato do Ministro da Fazenda, em conformidade com a variação dos custos operacionais e dos investimentos realizados no Siscomex.",
+          "verdict": "confirmado",
+          "source": "Lei nº 9.716/1998, art. 3º; Decreto nº 6.759/2009, art. 306; STF — Tema 1.085 / RE 1.258.934 (https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=5862288&numeroProcesso=1258934&classeProcesso=RE&numeroTema=1085); Portal Único Siscomex — Cobranças na Importação / Portaria ME nº 4.131/2021 e IN RFB nº 2.024/2021 (conferidos em 28/11/2026)",
+          "correction": "Contextualizados em tabela comparativa os valores históricos originais de 1998 (R$ 30,00 e R$ 10,00 ainda impressos no art. 306 do RA) e os valores vigentes desde 01/06/2021 pela Portaria ME nº 4.131/2021 e IN RFB nº 2.024/2021 (R$ 115,67 por DI/Duimp + R$ 38,56 até a 2ª adição, com tabela regressiva até R$ 3,86 a partir da 51ª adição), explicando a tese vinculante do STF no Tema 1.085 (RE 1.258.934: invalidade da majoração excessiva por portaria a partir de delegação sem balizas, mas validade da taxa e da atualização monetária oficial pelo Executivo) e a vinculação ao FUNDAF."
+        }
+      ]
+    }
+  ]
+}

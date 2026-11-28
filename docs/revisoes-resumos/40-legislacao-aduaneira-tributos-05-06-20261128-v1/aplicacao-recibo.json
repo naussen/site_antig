@@ -1,0 +1,33 @@
+{
+  "status": "completed",
+  "steps": [
+    {
+      "op_id": "tributos-incidentes-no-comercio-exterior-sec-05",
+      "status": "confirmed",
+      "rowsAffected": 1,
+      "revision_after": "234be1f0-9b22-4c1b-911b-d56587fdcba3"
+    },
+    {
+      "op_id": "tributos-incidentes-no-comercio-exterior-sec-06",
+      "status": "confirmed",
+      "rowsAffected": 1,
+      "revision_after": "f0ee64dd-fec2-4a26-b603-cb9458270e11"
+    }
+  ],
+  "post": {
+    "ok": true,
+    "target": "saneado",
+    "expectedTopics": 5,
+    "expectedSections": 31,
+    "topics": {
+      "missing": [],
+      "extra": [],
+      "changed": []
+    },
+    "sections": {
+      "missing": [],
+      "extra": [],
+      "changed": []
+    }
+  }
+}
