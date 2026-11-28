@@ -1,0 +1,618 @@
+{
+  "checked_at": "2026-11-28T23:31:24.694Z",
+  "scope": "read_only_catalog_metadata_and_documentary_reconciliation",
+  "database_writes": 0,
+  "active_topics": 543,
+  "active_sections": 2053,
+  "disciplines": {
+    "Direito Administrativo": {
+      "topics": 25,
+      "sections": 185,
+      "empty_topics": 5
+    },
+    "Legislação Penal Especial": {
+      "topics": 36,
+      "sections": 112,
+      "empty_topics": 6
+    },
+    "Direito Processual Penal": {
+      "topics": 19,
+      "sections": 81,
+      "empty_topics": 4
+    },
+    "Direito Processual Penal Militar": {
+      "topics": 4,
+      "sections": 0,
+      "empty_topics": 4
+    },
+    "Direito Eleitoral": {
+      "topics": 9,
+      "sections": 58,
+      "empty_topics": 0
+    },
+    "Arquivologia": {
+      "topics": 16,
+      "sections": 31,
+      "empty_topics": 1
+    },
+    "Direito Constitucional": {
+      "topics": 16,
+      "sections": 107,
+      "empty_topics": 0
+    },
+    "Direitos Humanos": {
+      "topics": 9,
+      "sections": 0,
+      "empty_topics": 9
+    },
+    "Agências Reguladoras e Regulação": {
+      "topics": 5,
+      "sections": 0,
+      "empty_topics": 5
+    },
+    "Geografia": {
+      "topics": 10,
+      "sections": 0,
+      "empty_topics": 10
+    },
+    "Administração de Recursos Materiais": {
+      "topics": 11,
+      "sections": 34,
+      "empty_topics": 1
+    },
+    "Informática": {
+      "topics": 14,
+      "sections": 55,
+      "empty_topics": 0
+    },
+    "Auditoria": {
+      "topics": 24,
+      "sections": 76,
+      "empty_topics": 0
+    },
+    "Estatística": {
+      "topics": 4,
+      "sections": 11,
+      "empty_topics": 0
+    },
+    "Direito Processual Civil": {
+      "topics": 17,
+      "sections": 91,
+      "empty_topics": 0
+    },
+    "Análise de Balanços": {
+      "topics": 4,
+      "sections": 4,
+      "empty_topics": 0
+    },
+    "Direito Penal Militar": {
+      "topics": 4,
+      "sections": 0,
+      "empty_topics": 4
+    },
+    "Direito Previdenciário": {
+      "topics": 21,
+      "sections": 59,
+      "empty_topics": 7
+    },
+    "Matemática": {
+      "topics": 4,
+      "sections": 2,
+      "empty_topics": 3
+    },
+    "Direito Ambiental": {
+      "topics": 10,
+      "sections": 0,
+      "empty_topics": 10
+    },
+    "Relações Humanas e Atendimento": {
+      "topics": 6,
+      "sections": 0,
+      "empty_topics": 6
+    },
+    "Contabilidade Geral e Avançada": {
+      "topics": 32,
+      "sections": 142,
+      "empty_topics": 0
+    },
+    "Enfermagem": {
+      "topics": 5,
+      "sections": 0,
+      "empty_topics": 5
+    },
+    "Direito do Trabalho": {
+      "topics": 15,
+      "sections": 50,
+      "empty_topics": 0
+    },
+    "Conhecimentos Bancários": {
+      "topics": 10,
+      "sections": 0,
+      "empty_topics": 10
+    },
+    "Física": {
+      "topics": 9,
+      "sections": 0,
+      "empty_topics": 9
+    },
+    "Direito Civil": {
+      "topics": 12,
+      "sections": 130,
+      "empty_topics": 0
+    },
+    "Legislação Aplicada à EBSERH": {
+      "topics": 7,
+      "sections": 0,
+      "empty_topics": 7
+    },
+    "Legislação de Trânsito": {
+      "topics": 11,
+      "sections": 0,
+      "empty_topics": 11
+    },
+    "Vendas e Negociação": {
+      "topics": 8,
+      "sections": 0,
+      "empty_topics": 8
+    },
+    "Administração Pública": {
+      "topics": 15,
+      "sections": 43,
+      "empty_topics": 0
+    },
+    "Português": {
+      "topics": 10,
+      "sections": 37,
+      "empty_topics": 4
+    },
+    "Língua Inglesa": {
+      "topics": 6,
+      "sections": 0,
+      "empty_topics": 6
+    },
+    "Administração Geral": {
+      "topics": 13,
+      "sections": 56,
+      "empty_topics": 0
+    },
+    "Contabilidade Pública": {
+      "topics": 5,
+      "sections": 0,
+      "empty_topics": 5
+    },
+    "Legislação Aduaneira": {
+      "topics": 5,
+      "sections": 31,
+      "empty_topics": 0
+    },
+    "Controle Externo": {
+      "topics": 8,
+      "sections": 0,
+      "empty_topics": 8
+    },
+    "Direito da Pessoa com Deficiência": {
+      "topics": 4,
+      "sections": 12,
+      "empty_topics": 0
+    },
+    "Administração Financeira e Orçamentária": {
+      "topics": 12,
+      "sections": 50,
+      "empty_topics": 5
+    },
+    "Direito Penal": {
+      "topics": 7,
+      "sections": 108,
+      "empty_topics": 0
+    },
+    "Contabilidade de Custos": {
+      "topics": 10,
+      "sections": 30,
+      "empty_topics": 0
+    },
+    "Direito Processual do Trabalho": {
+      "topics": 7,
+      "sections": 20,
+      "empty_topics": 0
+    },
+    "Legislação do SUS": {
+      "topics": 10,
+      "sections": 0,
+      "empty_topics": 10
+    },
+    "Engenharia Florestal": {
+      "topics": 2,
+      "sections": 0,
+      "empty_topics": 2
+    },
+    "Direito Empresarial": {
+      "topics": 3,
+      "sections": 29,
+      "empty_topics": 0
+    },
+    "Direito Tributário": {
+      "topics": 23,
+      "sections": 327,
+      "empty_topics": 0
+    },
+    "Atualidades": {
+      "topics": 8,
+      "sections": 0,
+      "empty_topics": 8
+    },
+    "Legislação Municipal": {
+      "topics": 4,
+      "sections": 0,
+      "empty_topics": 4
+    },
+    "Raciocínio Lógico": {
+      "topics": 4,
+      "sections": 6,
+      "empty_topics": 3
+    },
+    "Ética no Serviço Público": {
+      "topics": 3,
+      "sections": 20,
+      "empty_topics": 0
+    },
+    "Finanças Públicas": {
+      "topics": 1,
+      "sections": 7,
+      "empty_topics": 0
+    },
+    "Matemática Financeira": {
+      "topics": 4,
+      "sections": 2,
+      "empty_topics": 3
+    },
+    "Macroeconomia": {
+      "topics": 1,
+      "sections": 20,
+      "empty_topics": 0
+    },
+    "Microeconomia": {
+      "topics": 1,
+      "sections": 27,
+      "empty_topics": 0
+    }
+  },
+  "deploys": [
+    {
+      "site": "proresumos",
+      "id": "6b0b0a0df3cd4e046e424141",
+      "state": "ready",
+      "commit": "e639f17dd3eae0e9bb1821831e551e48df4a90e7",
+      "published_at": "2026-11-28T17:08:15.012Z"
+    },
+    {
+      "site": "pro-legis-mvp",
+      "id": "6b0b039f88f246e8cedc5070",
+      "state": "ready",
+      "commit": "00c0a5ef89e7d902076e8e437062894ab6c64391",
+      "published_at": "2026-11-28T16:40:03.078Z"
+    },
+    {
+      "site": "proconcursos",
+      "id": "6982a72da165f400089728b6",
+      "state": "ready",
+      "commit": "164fc7c520af1550967cc33b5bd1997c70fbe93d",
+      "published_at": "2026-02-04T01:56:43.104Z"
+    }
+  ],
+  "reports": [
+    {
+      "file": "01-administracao-de-recursos-materiais.md",
+      "heading": [
+        "## Aceite da versão documentada — 23/11/2026 [x]",
+        "## Revalidação de 22/11/2026 — revisão parcial [~]"
+      ]
+    },
+    {
+      "file": "02-administracao-financeira-e-orcamentaria.md",
+      "heading": [
+        "## Aceite da versão documentada — 23/11/2026 [x]",
+        "## Revalidação de 22/11/2026 — revisão parcial [~]"
+      ]
+    },
+    {
+      "file": "03-administracao-geral.md",
+      "heading": [
+        "## Estado vigente — 23/11/2026: ACEITE DO CATÁLOGO `[x]`",
+        "## Registro histórico — Onda 1 (2026-11-19): PARCIAL `[~]` (entrega `25ee3cc` e saneamento da Onda 1 aplicados e reconciliados no Supabase; pendente apenas sessão autenticada em produção + decisão editorial sobre tópico vazio legado)"
+      ]
+    },
+    {
+      "file": "04-administracao-publica.md",
+      "heading": [
+        "## Estado vigente — 23/11/2026: PARCIAL `[~]`",
+        "## Registro histórico — Onda 1 (2026-11-19): PARCIAL `[~]` (entrega `25ee3cc` e saneamento CAS da Onda 1 aplicados e reconciliados no Supabase; pendente apenas sessão autenticada em produção + decisão editorial sobre tópicos vazios legados)"
+      ]
+    },
+    {
+      "file": "05-agencias-reguladoras-e-regulacao.md",
+      "heading": [
+        "## Estado atual — auditoria 2026-11-18: PARCIAL `[~]` (disciplina cadastrada sem seções ativas no acervo)"
+      ]
+    },
+    {
+      "file": "06-analise-de-balancos.md",
+      "heading": [
+        "## Aceite vigente em 22/11/2026 — [x]",
+        "## Estado atual — Onda 1 (2026-11-19): PARCIAL `[~]` (entrega `25ee3cc` e saneamento KaTeX da Onda 1 aplicados e reconciliados no Supabase; pendente exclusivamente conferência autenticada em produção)"
+      ]
+    },
+    {
+      "file": "07-arquivologia.md",
+      "heading": [
+        "## Estado vigente — 23/11/2026: ACEITE DO CATÁLOGO `[x]`",
+        "## Registro histórico — Onda 1 (2026-11-19): PARCIAL `[~]` (entrega `25ee3cc` e saneamento SIGAD CONARQ 51/2023 da Onda 1 aplicados e reconciliados no Supabase; pendente apenas sessão autenticada em produção + decisão editorial sobre tópicos vazios legados)"
+      ]
+    },
+    {
+      "file": "08-atualidades.md",
+      "heading": [
+        "## Estado atual — auditoria 2026-11-18: PARCIAL `[~]` (disciplina cadastrada sem seções ativas no acervo)"
+      ]
+    },
+    {
+      "file": "09-auditoria.md",
+      "heading": [
+        "## Aceite vigente em 22/11/2026 — [x]",
+        "## Estado atual — Onda 1 (2026-11-19): PARCIAL `[~]` (entrega `25ee3cc` e saneamento CAS da Onda 1 aplicados e reconciliados no Supabase; pendente exclusivamente conferência autenticada em produção)"
+      ]
+    },
+    {
+      "file": "10-conhecimentos-bancarios.md",
+      "heading": [
+        "## Estado atual — auditoria 2026-11-18: PARCIAL `[~]` (disciplina cadastrada sem seções ativas no acervo)"
+      ]
+    },
+    {
+      "file": "11-contabilidade-de-custos.md",
+      "heading": [
+        "## Aceite vigente em 22/11/2026 — [x]",
+        "## Estado atual — Onda 1 (2026-11-19): PARCIAL `[~]` (entrega `25ee3cc` e saneamento mobile de fórmulas da Onda 1 aplicados e reconciliados no Supabase; pendente exclusivamente conferência autenticada em produção)"
+      ]
+    },
+    {
+      "file": "12-contabilidade-geral-e-avancada.md",
+      "heading": [
+        "## Aceite vigente em 22/11/2026 — [x]",
+        "## Estado atual — Onda 2 (2026-11-18): PARCIAL `[~]` (revisão editorial, determinística e banco concluídos; pendente apenas conferência autenticada em produção)"
+      ]
+    },
+    {
+      "file": "13-contabilidade-publica.md",
+      "heading": [
+        "## Estado atual — auditoria 2026-11-18: PARCIAL `[~]` (disciplina cadastrada sem seções ativas no acervo)"
+      ]
+    },
+    {
+      "file": "14-controle-externo.md",
+      "heading": [
+        "## Estado atual — auditoria 2026-11-18: PARCIAL `[~]` (disciplina cadastrada sem seções ativas no acervo)"
+      ]
+    },
+    {
+      "file": "15-direito-administrativo.md",
+      "heading": [
+        "## Estado vigente — 23/11/2026: ACEITE DO CATÁLOGO `[x]`",
+        "## Registro histórico — Onda 2 (2026-11-18): PARCIAL `[~]` (revisão editorial, determinística e banco concluídos; pendente apenas conferência autenticada em produção e tópicos vazios catalogados)"
+      ]
+    },
+    {
+      "file": "16-direito-ambiental.md",
+      "heading": [
+        "## Estado atual — auditoria 2026-11-18: PARCIAL `[~]` (disciplina cadastrada sem seções ativas no acervo)"
+      ]
+    },
+    {
+      "file": "17-direito-civil.md",
+      "heading": [
+        "## Aceite vigente em 22/11/2026 — [x]",
+        "## Estado atual — Onda 3 (2026-11-18): PARCIAL `[~]` (revisão editorial, determinística e banco concluídos; pendente apenas conferência autenticada em produção)"
+      ]
+    },
+    {
+      "file": "18-direito-constitucional.md",
+      "heading": [
+        "## Aceite vigente em 22/11/2026 — [x]",
+        "## Estado atual — Onda 4 (2026-11-20): PARCIAL `[~]` (carga e saneamento da Onda 4 aplicados e reconciliados no Supabase; pendente apenas conferência visual autenticada em produção)"
+      ]
+    },
+    {
+      "file": "19-direito-da-pessoa-com-deficiencia.md",
+      "heading": [
+        "## Aceite vigente em 22/11/2026 — [x]",
+        "## Estado atual — Onda 4 (2026-11-20): PARCIAL `[~]` (carga anterior aplicada e fotografada com paridade; pendente conferência autenticada em produção)"
+      ]
+    },
+    {
+      "file": "20-direito-do-trabalho.md",
+      "heading": [
+        "## Aceite vigente em 22/11/2026 — [x]",
+        "## Estado atual — Onda 4 (2026-11-20): PARCIAL `[~]` (carga anterior aplicada e fotografada com paridade; pendente conferência autenticada em produção)"
+      ]
+    },
+    {
+      "file": "21-direito-eleitoral.md",
+      "heading": [
+        "## Aceite vigente em 22/11/2026 — [x]",
+        "## Estado atual — Onda 4 (2026-11-20): PARCIAL `[~]` (carga anterior aplicada e fotografada com paridade; pendente conferência autenticada em produção)"
+      ]
+    },
+    {
+      "file": "22-direito-empresarial.md",
+      "heading": [
+        "## Aceite vigente em 22/11/2026 — [x]",
+        "## Estado atual — Onda 4 (2026-11-20): PARCIAL `[~]` (carga anterior aplicada e fotografada com paridade; pendente conferência autenticada em produção)"
+      ]
+    },
+    {
+      "file": "23-direito-penal.md",
+      "heading": [
+        "## Aceite da revisão de Direito Penal — 22/11/2026 [x]",
+        "## Histórico de 20/11/2026"
+      ]
+    },
+    {
+      "file": "24-direito-penal-militar.md",
+      "heading": [
+        "## Estado atual — auditoria 2026-11-18: PARCIAL `[~]` (disciplina cadastrada sem seções ativas no acervo)"
+      ]
+    },
+    {
+      "file": "25-direito-previdenciario.md",
+      "heading": [
+        "## Correções e possíveis omissões"
+      ]
+    },
+    {
+      "file": "26-direito-processual-civil.md",
+      "heading": [
+        "## Pontos para consolidação"
+      ]
+    },
+    {
+      "file": "27-direito-processual-do-trabalho.md",
+      "heading": [
+        "## Pontos para consolidação"
+      ]
+    },
+    {
+      "file": "28-direito-processual-penal.md",
+      "heading": [
+        "## Correções e possíveis omissões"
+      ]
+    },
+    {
+      "file": "29-direito-processual-penal-militar.md",
+      "heading": [
+        "## Estado atual — auditoria 2026-11-18: PARCIAL `[~]` (disciplina cadastrada sem seções ativas no acervo)"
+      ]
+    },
+    {
+      "file": "30-direito-tributario.md",
+      "heading": [
+        "## Aceite da Onda 6 — 22/11/2026 — [x]",
+        "## Checkpoint 059 — ajustes de precisão publicados"
+      ]
+    },
+    {
+      "file": "31-direitos-humanos.md",
+      "heading": [
+        "## Estado atual — auditoria 2026-11-18: PARCIAL `[~]` (disciplina cadastrada sem seções ativas no acervo)"
+      ]
+    },
+    {
+      "file": "32-enfermagem.md",
+      "heading": [
+        "## Estado atual — auditoria 2026-11-18: PARCIAL `[~]` (disciplina cadastrada sem seções ativas no acervo)"
+      ]
+    },
+    {
+      "file": "33-engenharia-florestal.md",
+      "heading": [
+        "## Estado atual — auditoria 2026-11-18: PARCIAL `[~]` (disciplina cadastrada sem seções ativas no acervo)"
+      ]
+    },
+    {
+      "file": "34-estatistica.md",
+      "heading": [
+        "## Aceite da versão de 23/11/2026",
+        "## Achados tratados"
+      ]
+    },
+    {
+      "file": "35-etica-no-servico-publico.md",
+      "heading": [
+        "## Aceite documental vigente — 25/11/2026 — fotografia integral conciliada"
+      ]
+    },
+    {
+      "file": "36-financas-publicas.md",
+      "heading": [
+        "## Aceite documental vigente — 26/11/2026 — fotografia integral conciliada"
+      ]
+    },
+    {
+      "file": "37-fisica.md",
+      "heading": [
+        "## Estado atual — auditoria 2026-11-18: PARCIAL `[~]` (disciplina cadastrada sem seções ativas no acervo)"
+      ]
+    },
+    {
+      "file": "38-geografia.md",
+      "heading": [
+        "## Estado atual — auditoria 2026-11-18: PARCIAL `[~]` (disciplina cadastrada sem seções ativas no acervo)"
+      ]
+    },
+    {
+      "file": "39-informatica.md",
+      "heading": [
+        "## Checkpoint vigente — 24/11/2026 — Cadastro de Redes conciliado"
+      ]
+    },
+    {
+      "file": "40-legislacao-aduaneira.md",
+      "heading": [
+        "## Publicação parcial vigente — 28/11/2026 — Fechamento do Tópico 2 (`tributos-incidentes-no-comercio-exterior`, seções 05–06)"
+      ]
+    },
+    {
+      "file": "41-legislacao-aplicada-a-ebserh.md",
+      "heading": [
+        "## Estado atual — auditoria 2026-11-18: PARCIAL `[~]` (disciplina cadastrada sem seções ativas no acervo)"
+      ]
+    },
+    {
+      "file": "42-legislacao-de-transito.md",
+      "heading": [
+        "## Estado atual — auditoria 2026-11-18: PARCIAL `[~]` (disciplina cadastrada sem seções ativas no acervo)"
+      ]
+    },
+    {
+      "file": "43-legislacao-do-sus.md",
+      "heading": [
+        "## Estado atual — auditoria 2026-11-18: PARCIAL `[~]` (disciplina cadastrada sem seções ativas no acervo)"
+      ]
+    },
+    {
+      "file": "44-legislacao-municipal.md",
+      "heading": [
+        "## Estado atual — auditoria 2026-11-18: PARCIAL `[~]` (disciplina cadastrada sem seções ativas no acervo)"
+      ]
+    },
+    {
+      "file": "45-legislacao-penal-especial.md",
+      "heading": [
+        "## Checkpoint de 23/11/2026 — parcial [~]"
+      ]
+    },
+    {
+      "file": "46-lingua-inglesa.md",
+      "heading": [
+        "## Estado atual — auditoria 2026-11-18: PARCIAL `[~]` (disciplina cadastrada sem seções ativas no acervo)"
+      ]
+    },
+    {
+      "file": "47-macroeconomia.md",
+      "heading": [
+        "## Lote vigente — somente 16–20"
+      ]
+    },
+    {
+      "file": "53-relacoes-humanas-e-atendimento.md",
+      "heading": [
+        "## Estado atual — auditoria 2026-11-18: PARCIAL `[~]` (disciplina cadastrada sem seções ativas no acervo)"
+      ]
+    },
+    {
+      "file": "54-vendas-e-negociacao.md",
+      "heading": [
+        "## Estado atual — auditoria 2026-11-18: PARCIAL `[~]` (disciplina cadastrada sem seções ativas no acervo)"
+      ]
+    }
+  ],
+  "metadata_sha256": "a67b19e8ee34f2de57a313f09202aeb253718b9476cc9db57b6c86b39b0d07eb"
+}

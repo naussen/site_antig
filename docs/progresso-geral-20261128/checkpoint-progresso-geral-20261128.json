@@ -1,0 +1,768 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-28",
+  "checked_at": "2026-11-28T23:31:24.694Z",
+  "scope": "documentary_progress_reconciliation_not_new_full_content_review",
+  "database_writes": 0,
+  "counts": {
+    "accepted_version": 26,
+    "partial": 23,
+    "queued": 5
+  },
+  "accepted_disciplines_percent": 48.1,
+  "active_topics": 543,
+  "active_sections": 2053,
+  "empty_disciplines": 20,
+  "aduaneira": {
+    "published_sections": 11,
+    "total_sections": 31,
+    "unreviewed_sections": 20,
+    "pending_findings": [
+      "ADU-06-CF-NOVENTENA",
+      "ADU-06-GAS-VIGENCIA"
+    ]
+  },
+  "penal_especial": {
+    "read_sections": 28,
+    "total_sections": 112,
+    "corrected_distinct_sections": 18,
+    "cas_operations": 19,
+    "pending_sections": 84
+  },
+  "deploys": [
+    {
+      "site": "proresumos",
+      "id": "6b0b0a0df3cd4e046e424141",
+      "state": "ready",
+      "commit": "e639f17dd3eae0e9bb1821831e551e48df4a90e7",
+      "published_at": "2026-11-28T17:08:15.012Z"
+    },
+    {
+      "site": "pro-legis-mvp",
+      "id": "6b0b039f88f246e8cedc5070",
+      "state": "ready",
+      "commit": "00c0a5ef89e7d902076e8e437062894ab6c64391",
+      "published_at": "2026-11-28T16:40:03.078Z"
+    },
+    {
+      "site": "proconcursos",
+      "id": "6982a72da165f400089728b6",
+      "state": "ready",
+      "commit": "164fc7c520af1550967cc33b5bd1997c70fbe93d",
+      "published_at": "2026-02-04T01:56:43.104Z"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "01",
+      "discipline": "Administração de Recursos Materiais",
+      "status": "accepted_version",
+      "active_catalog": {
+        "topics": 11,
+        "sections": 34,
+        "empty_topics": 1
+      },
+      "evidence_file": "01-administracao-de-recursos-materiais.md",
+      "evidence_sha256": "5e67df3026000fb1e2a830f62529fdf4c266a85dce2c7a8539b52bf2268d3543",
+      "individual_report_exists": true
+    },
+    {
+      "id": "02",
+      "discipline": "Administração Financeira e Orçamentária",
+      "status": "accepted_version",
+      "active_catalog": {
+        "topics": 12,
+        "sections": 50,
+        "empty_topics": 5
+      },
+      "evidence_file": "02-administracao-financeira-e-orcamentaria.md",
+      "evidence_sha256": "f942b1559b71db5c30ea19f4734d78a1f52bb982201ba3940cb97c11e643d55a",
+      "individual_report_exists": true
+    },
+    {
+      "id": "03",
+      "discipline": "Administração Geral",
+      "status": "accepted_version",
+      "active_catalog": {
+        "topics": 13,
+        "sections": 56,
+        "empty_topics": 0
+      },
+      "evidence_file": "03-administracao-geral.md",
+      "evidence_sha256": "65d919193cc10cb6d8320a4a67bf79f49503685c5b84a4920962f8b4326bf82a",
+      "individual_report_exists": true
+    },
+    {
+      "id": "04",
+      "discipline": "Administração Pública",
+      "status": "partial",
+      "active_catalog": {
+        "topics": 15,
+        "sections": 43,
+        "empty_topics": 0
+      },
+      "evidence_file": "04-administracao-publica.md",
+      "evidence_sha256": "ce0668b2c2124934c1f77aa008c1d4f15e44d63979810226bc63e12007713d74",
+      "individual_report_exists": true
+    },
+    {
+      "id": "05",
+      "discipline": "Agências Reguladoras e Regulação",
+      "status": "partial",
+      "active_catalog": {
+        "topics": 5,
+        "sections": 0,
+        "empty_topics": 5
+      },
+      "evidence_file": "05-agencias-reguladoras-e-regulacao.md",
+      "evidence_sha256": "d43482c1e72c97e32959592383a6ddc49014241e8fae6d91e1b74cb678f22a56",
+      "individual_report_exists": true
+    },
+    {
+      "id": "06",
+      "discipline": "Análise de Balanços",
+      "status": "accepted_version",
+      "active_catalog": {
+        "topics": 4,
+        "sections": 4,
+        "empty_topics": 0
+      },
+      "evidence_file": "06-analise-de-balancos.md",
+      "evidence_sha256": "38f331231743d1b81ddd52b32e1bb72dfebaba9af6fab82d2d3eb80b5cedc8df",
+      "individual_report_exists": true
+    },
+    {
+      "id": "07",
+      "discipline": "Arquivologia",
+      "status": "accepted_version",
+      "active_catalog": {
+        "topics": 16,
+        "sections": 31,
+        "empty_topics": 1
+      },
+      "evidence_file": "07-arquivologia.md",
+      "evidence_sha256": "3f42952443278997734e141c9daa2d87519add8265f91f6b86f9e1ff2e4e3494",
+      "individual_report_exists": true
+    },
+    {
+      "id": "08",
+      "discipline": "Atualidades",
+      "status": "partial",
+      "active_catalog": {
+        "topics": 8,
+        "sections": 0,
+        "empty_topics": 8
+      },
+      "evidence_file": "08-atualidades.md",
+      "evidence_sha256": "280e9c073f9a38ce4778bcb934a1f337cf9d8e6ca0093c0390dbb21818aaef51",
+      "individual_report_exists": true
+    },
+    {
+      "id": "09",
+      "discipline": "Auditoria",
+      "status": "accepted_version",
+      "active_catalog": {
+        "topics": 24,
+        "sections": 76,
+        "empty_topics": 0
+      },
+      "evidence_file": "09-auditoria.md",
+      "evidence_sha256": "acd0fd89bd26659faca4798fe56b60071828779eed95f088b17c82c658d62120",
+      "individual_report_exists": true
+    },
+    {
+      "id": "10",
+      "discipline": "Conhecimentos Bancários",
+      "status": "partial",
+      "active_catalog": {
+        "topics": 10,
+        "sections": 0,
+        "empty_topics": 10
+      },
+      "evidence_file": "10-conhecimentos-bancarios.md",
+      "evidence_sha256": "12f1f313dd422bab02f2371209977e4c29b06147eccef77bf7c1e5a2391b04f0",
+      "individual_report_exists": true
+    },
+    {
+      "id": "11",
+      "discipline": "Contabilidade de Custos",
+      "status": "accepted_version",
+      "active_catalog": {
+        "topics": 10,
+        "sections": 30,
+        "empty_topics": 0
+      },
+      "evidence_file": "11-contabilidade-de-custos.md",
+      "evidence_sha256": "1aa41fbd8d8d0df04d1f281e04b7ebea24e86c5bc704ce925771b7899dec2c9c",
+      "individual_report_exists": true
+    },
+    {
+      "id": "12",
+      "discipline": "Contabilidade Geral e Avançada",
+      "status": "accepted_version",
+      "active_catalog": {
+        "topics": 32,
+        "sections": 142,
+        "empty_topics": 0
+      },
+      "evidence_file": "12-contabilidade-geral-e-avancada.md",
+      "evidence_sha256": "bba4797c3ab05fdaa0b1b2b232369d2f2e98127e1060218a8655c085fbb19b08",
+      "individual_report_exists": true
+    },
+    {
+      "id": "13",
+      "discipline": "Contabilidade Pública",
+      "status": "partial",
+      "active_catalog": {
+        "topics": 5,
+        "sections": 0,
+        "empty_topics": 5
+      },
+      "evidence_file": "13-contabilidade-publica.md",
+      "evidence_sha256": "158716e9424c58dcf58887d34c3f53fad5e281414cb8beb9a22436ad6d42f0fd",
+      "individual_report_exists": true
+    },
+    {
+      "id": "14",
+      "discipline": "Controle Externo",
+      "status": "partial",
+      "active_catalog": {
+        "topics": 8,
+        "sections": 0,
+        "empty_topics": 8
+      },
+      "evidence_file": "14-controle-externo.md",
+      "evidence_sha256": "4e982bb7646b2f5b14be6c288d3b8f19a32d72e77c97ef1384dfcbe3099a9455",
+      "individual_report_exists": true
+    },
+    {
+      "id": "15",
+      "discipline": "Direito Administrativo",
+      "status": "accepted_version",
+      "active_catalog": {
+        "topics": 25,
+        "sections": 185,
+        "empty_topics": 5
+      },
+      "evidence_file": "15-direito-administrativo.md",
+      "evidence_sha256": "33c07a5206234f9fb127a0e9641a2ecc0640ca2b4316b6d09d4917c195160fd3",
+      "individual_report_exists": true
+    },
+    {
+      "id": "16",
+      "discipline": "Direito Ambiental",
+      "status": "partial",
+      "active_catalog": {
+        "topics": 10,
+        "sections": 0,
+        "empty_topics": 10
+      },
+      "evidence_file": "16-direito-ambiental.md",
+      "evidence_sha256": "7c3fd1854c791a55e7bd52147dc73bc6636c5d6f3829f5e0489fed8ddbf72224",
+      "individual_report_exists": true
+    },
+    {
+      "id": "17",
+      "discipline": "Direito Civil",
+      "status": "accepted_version",
+      "active_catalog": {
+        "topics": 12,
+        "sections": 130,
+        "empty_topics": 0
+      },
+      "evidence_file": "17-direito-civil.md",
+      "evidence_sha256": "99e101ab133a77416b465f9a43ed7f1efa57f0531cbc04907290400c06219ee1",
+      "individual_report_exists": true
+    },
+    {
+      "id": "18",
+      "discipline": "Direito Constitucional",
+      "status": "accepted_version",
+      "active_catalog": {
+        "topics": 16,
+        "sections": 107,
+        "empty_topics": 0
+      },
+      "evidence_file": "18-direito-constitucional.md",
+      "evidence_sha256": "44ee94cd88965f9b34051593f6af5c6fbfd0f69ba8102b615fc4bf4b6188abc1",
+      "individual_report_exists": true
+    },
+    {
+      "id": "19",
+      "discipline": "Direito da Pessoa com Deficiência",
+      "status": "accepted_version",
+      "active_catalog": {
+        "topics": 4,
+        "sections": 12,
+        "empty_topics": 0
+      },
+      "evidence_file": "19-direito-da-pessoa-com-deficiencia.md",
+      "evidence_sha256": "b3d7893bdc4615fd74c85216ad5cf990000d266f73b1f13b6d3ebc64b6808f75",
+      "individual_report_exists": true
+    },
+    {
+      "id": "20",
+      "discipline": "Direito do Trabalho",
+      "status": "accepted_version",
+      "active_catalog": {
+        "topics": 15,
+        "sections": 50,
+        "empty_topics": 0
+      },
+      "evidence_file": "20-direito-do-trabalho.md",
+      "evidence_sha256": "ea3dc750cc204477387c4b60e5801c87c34c2d4f695d5d2833047ad878f2dca2",
+      "individual_report_exists": true
+    },
+    {
+      "id": "21",
+      "discipline": "Direito Eleitoral",
+      "status": "accepted_version",
+      "active_catalog": {
+        "topics": 9,
+        "sections": 58,
+        "empty_topics": 0
+      },
+      "evidence_file": "21-direito-eleitoral.md",
+      "evidence_sha256": "712660d37c9106d05c46a6a697704b83d468b0b7a873a52bc1c45535a32a6ad0",
+      "individual_report_exists": true
+    },
+    {
+      "id": "22",
+      "discipline": "Direito Empresarial",
+      "status": "accepted_version",
+      "active_catalog": {
+        "topics": 3,
+        "sections": 29,
+        "empty_topics": 0
+      },
+      "evidence_file": "22-direito-empresarial.md",
+      "evidence_sha256": "3e4689a51978ef4c85197cb7c6740371a881267cb12e8bf61d35f727057b26d3",
+      "individual_report_exists": true
+    },
+    {
+      "id": "23",
+      "discipline": "Direito Penal",
+      "status": "accepted_version",
+      "active_catalog": {
+        "topics": 7,
+        "sections": 108,
+        "empty_topics": 0
+      },
+      "evidence_file": "23-direito-penal.md",
+      "evidence_sha256": "bd779176430ac1601063dc9b2cdf5e887cf1ca9b9d12c4969b41669925a90dfe",
+      "individual_report_exists": true
+    },
+    {
+      "id": "24",
+      "discipline": "Direito Penal Militar",
+      "status": "partial",
+      "active_catalog": {
+        "topics": 4,
+        "sections": 0,
+        "empty_topics": 4
+      },
+      "evidence_file": "24-direito-penal-militar.md",
+      "evidence_sha256": "a02aa7d577feee0558ec7f1490ef846a9cb570045e524326f836680c18b2bc9e",
+      "individual_report_exists": true
+    },
+    {
+      "id": "25",
+      "discipline": "Direito Previdenciário",
+      "status": "accepted_version",
+      "active_catalog": {
+        "topics": 21,
+        "sections": 59,
+        "empty_topics": 7
+      },
+      "evidence_file": "25-direito-previdenciario.md",
+      "evidence_sha256": "64a0883560f5f378a553c71e3af053aaf3017377ab89788ee5f24f9a5702cd50",
+      "individual_report_exists": true
+    },
+    {
+      "id": "26",
+      "discipline": "Direito Processual Civil",
+      "status": "accepted_version",
+      "active_catalog": {
+        "topics": 17,
+        "sections": 91,
+        "empty_topics": 0
+      },
+      "evidence_file": "26-direito-processual-civil.md",
+      "evidence_sha256": "99c61fd4a9dbe6d1dbf7097ee7e8aa15cc06f48d20b11dda871e74f6c8df9bfc",
+      "individual_report_exists": true
+    },
+    {
+      "id": "27",
+      "discipline": "Direito Processual do Trabalho",
+      "status": "accepted_version",
+      "active_catalog": {
+        "topics": 7,
+        "sections": 20,
+        "empty_topics": 0
+      },
+      "evidence_file": "27-direito-processual-do-trabalho.md",
+      "evidence_sha256": "dc75efee7c0a79cbcbc28fafb13b5461211218d27e334e9db176132d975446c2",
+      "individual_report_exists": true
+    },
+    {
+      "id": "28",
+      "discipline": "Direito Processual Penal",
+      "status": "accepted_version",
+      "active_catalog": {
+        "topics": 19,
+        "sections": 81,
+        "empty_topics": 4
+      },
+      "evidence_file": "28-direito-processual-penal.md",
+      "evidence_sha256": "5cffd6c9f9d5ce1732ac00bec2b214583a911ada7b2018c6b455473caa5f25f0",
+      "individual_report_exists": true
+    },
+    {
+      "id": "29",
+      "discipline": "Direito Processual Penal Militar",
+      "status": "partial",
+      "active_catalog": {
+        "topics": 4,
+        "sections": 0,
+        "empty_topics": 4
+      },
+      "evidence_file": "29-direito-processual-penal-militar.md",
+      "evidence_sha256": "9d396b58239bdbe67cd20a563ab9e5d2f6de45cd11c9d4e654ee1f1069ad9117",
+      "individual_report_exists": true
+    },
+    {
+      "id": "30",
+      "discipline": "Direito Tributário",
+      "status": "accepted_version",
+      "active_catalog": {
+        "topics": 23,
+        "sections": 327,
+        "empty_topics": 0
+      },
+      "evidence_file": "30-direito-tributario.md",
+      "evidence_sha256": "12bfe24330583b9acb02719725121c9cc2e660614cd444f485c903c9b50045c0",
+      "individual_report_exists": true
+    },
+    {
+      "id": "31",
+      "discipline": "Direitos Humanos",
+      "status": "partial",
+      "active_catalog": {
+        "topics": 9,
+        "sections": 0,
+        "empty_topics": 9
+      },
+      "evidence_file": "31-direitos-humanos.md",
+      "evidence_sha256": "74daccd1b9b2ec092dcedce5e4f37d6e2907494d538eb0818fc3afaa8348c61d",
+      "individual_report_exists": true
+    },
+    {
+      "id": "32",
+      "discipline": "Enfermagem",
+      "status": "partial",
+      "active_catalog": {
+        "topics": 5,
+        "sections": 0,
+        "empty_topics": 5
+      },
+      "evidence_file": "32-enfermagem.md",
+      "evidence_sha256": "1c634135f0df85d74bea26a059ba6d89480c73d20244cc57b196f70202e4d06e",
+      "individual_report_exists": true
+    },
+    {
+      "id": "33",
+      "discipline": "Engenharia Florestal",
+      "status": "partial",
+      "active_catalog": {
+        "topics": 2,
+        "sections": 0,
+        "empty_topics": 2
+      },
+      "evidence_file": "33-engenharia-florestal.md",
+      "evidence_sha256": "dc147861c711f1d1e87e7281ee75bf53c5114f826c209363307662e08cc1b9f1",
+      "individual_report_exists": true
+    },
+    {
+      "id": "34",
+      "discipline": "Estatística",
+      "status": "accepted_version",
+      "active_catalog": {
+        "topics": 4,
+        "sections": 11,
+        "empty_topics": 0
+      },
+      "evidence_file": "34-estatistica.md",
+      "evidence_sha256": "d998c98e45d1e0bd67c22a350dfe93d07bca96cdb6fb3afc278be4afb2d24e46",
+      "individual_report_exists": true
+    },
+    {
+      "id": "35",
+      "discipline": "Ética no Serviço Público",
+      "status": "accepted_version",
+      "active_catalog": {
+        "topics": 3,
+        "sections": 20,
+        "empty_topics": 0
+      },
+      "evidence_file": "35-etica-no-servico-publico.md",
+      "evidence_sha256": "60b7d2d035a5734a01457ef5a1778fbf0e6bbc0ca9f3bda3399663af72d5881b",
+      "individual_report_exists": true
+    },
+    {
+      "id": "36",
+      "discipline": "Finanças Públicas",
+      "status": "accepted_version",
+      "active_catalog": {
+        "topics": 1,
+        "sections": 7,
+        "empty_topics": 0
+      },
+      "evidence_file": "36-financas-publicas.md",
+      "evidence_sha256": "0883f25aaf8fc3f731f94786ac4f25a138be2a01eeeac007962a0e03293979ea",
+      "individual_report_exists": true
+    },
+    {
+      "id": "37",
+      "discipline": "Física",
+      "status": "partial",
+      "active_catalog": {
+        "topics": 9,
+        "sections": 0,
+        "empty_topics": 9
+      },
+      "evidence_file": "37-fisica.md",
+      "evidence_sha256": "a4fb9db1ece3f8f977d0c8c921d3668c953ac1f728677ad7a65f2d0b7dbb5c5e",
+      "individual_report_exists": true
+    },
+    {
+      "id": "38",
+      "discipline": "Geografia",
+      "status": "partial",
+      "active_catalog": {
+        "topics": 10,
+        "sections": 0,
+        "empty_topics": 10
+      },
+      "evidence_file": "38-geografia.md",
+      "evidence_sha256": "32d69f5574013ce5ca2c1fad0955de8137899391685b6c2ce4247599201ca793",
+      "individual_report_exists": true
+    },
+    {
+      "id": "39",
+      "discipline": "Informática",
+      "status": "accepted_version",
+      "active_catalog": {
+        "topics": 14,
+        "sections": 55,
+        "empty_topics": 0
+      },
+      "evidence_file": "39-informatica.md",
+      "evidence_sha256": "ba212a96787807bfbfc06d7b826da8ffbe5b18c89eeee5eb345c982d9e6ebdd2",
+      "individual_report_exists": true
+    },
+    {
+      "id": "40",
+      "discipline": "Legislação Aduaneira",
+      "status": "partial",
+      "active_catalog": {
+        "topics": 5,
+        "sections": 31,
+        "empty_topics": 0
+      },
+      "evidence_file": "40-legislacao-aduaneira.md",
+      "evidence_sha256": "d3e2ba24a391e65bfdc539fc0aab196ad6354656c717a73035d8822dfcda29e0",
+      "individual_report_exists": true
+    },
+    {
+      "id": "41",
+      "discipline": "Legislação Aplicada à EBSERH",
+      "status": "partial",
+      "active_catalog": {
+        "topics": 7,
+        "sections": 0,
+        "empty_topics": 7
+      },
+      "evidence_file": "41-legislacao-aplicada-a-ebserh.md",
+      "evidence_sha256": "149e2a93ce0ff97c46a9cbce8d7bb9633d8866522d21c07c363ac8575cfc1761",
+      "individual_report_exists": true
+    },
+    {
+      "id": "42",
+      "discipline": "Legislação de Trânsito",
+      "status": "partial",
+      "active_catalog": {
+        "topics": 11,
+        "sections": 0,
+        "empty_topics": 11
+      },
+      "evidence_file": "42-legislacao-de-transito.md",
+      "evidence_sha256": "ae27afbb0991903fd2b93f431e742f03f94c9d7527229eb85ffb05163c0b79ca",
+      "individual_report_exists": true
+    },
+    {
+      "id": "43",
+      "discipline": "Legislação do SUS",
+      "status": "partial",
+      "active_catalog": {
+        "topics": 10,
+        "sections": 0,
+        "empty_topics": 10
+      },
+      "evidence_file": "43-legislacao-do-sus.md",
+      "evidence_sha256": "f36d677c40cdb6f17793c2bfede0ad727ddc405c15f8558cadd97c64747e6ab5",
+      "individual_report_exists": true
+    },
+    {
+      "id": "44",
+      "discipline": "Legislação Municipal",
+      "status": "partial",
+      "active_catalog": {
+        "topics": 4,
+        "sections": 0,
+        "empty_topics": 4
+      },
+      "evidence_file": "44-legislacao-municipal.md",
+      "evidence_sha256": "7e19e0b8a1fa3ea4b7471b845d3df2b6c92ba0cd7c2f4000894a92ac9ec6b241",
+      "individual_report_exists": true
+    },
+    {
+      "id": "45",
+      "discipline": "Legislação Penal Especial",
+      "status": "partial",
+      "active_catalog": {
+        "topics": 36,
+        "sections": 112,
+        "empty_topics": 6
+      },
+      "evidence_file": "45-legislacao-penal-especial.md",
+      "evidence_sha256": "dd6468af6163f836771b49547e1d29097ff35994c1c1a753d2e53b1db22fd822",
+      "individual_report_exists": true
+    },
+    {
+      "id": "46",
+      "discipline": "Língua Inglesa",
+      "status": "partial",
+      "active_catalog": {
+        "topics": 6,
+        "sections": 0,
+        "empty_topics": 6
+      },
+      "evidence_file": "46-lingua-inglesa.md",
+      "evidence_sha256": "b40a296715cac3fc41db591966407e607476d04b8a6e379b5d17c9e8b73da1c9",
+      "individual_report_exists": true
+    },
+    {
+      "id": "47",
+      "discipline": "Macroeconomia",
+      "status": "accepted_version",
+      "active_catalog": {
+        "topics": 1,
+        "sections": 20,
+        "empty_topics": 0
+      },
+      "evidence_file": "47-macroeconomia.md",
+      "evidence_sha256": "f8268c01725105aceceb5b468a1d252b4b60da2eb7ec543e0e840f3f8a48217e",
+      "individual_report_exists": true
+    },
+    {
+      "id": "48",
+      "discipline": "Matemática",
+      "status": "queued",
+      "active_catalog": {
+        "topics": 4,
+        "sections": 2,
+        "empty_topics": 3
+      },
+      "evidence_file": "48-matematica.snapshot.json",
+      "evidence_sha256": "9da4fda35725721e557b46c14a9e0f8f98d7e9607ae45b0c8466a744d8d9ba2e",
+      "individual_report_exists": false
+    },
+    {
+      "id": "49",
+      "discipline": "Matemática Financeira",
+      "status": "queued",
+      "active_catalog": {
+        "topics": 4,
+        "sections": 2,
+        "empty_topics": 3
+      },
+      "evidence_file": "49-matematica-financeira.snapshot.json",
+      "evidence_sha256": "df83b0dff49473cf9ff6d590e4ed32ae2cdbb9f447c7b198e0d432924d8ef4d9",
+      "individual_report_exists": false
+    },
+    {
+      "id": "50",
+      "discipline": "Microeconomia",
+      "status": "queued",
+      "active_catalog": {
+        "topics": 1,
+        "sections": 27,
+        "empty_topics": 0
+      },
+      "evidence_file": "50-microeconomia.snapshot.json",
+      "evidence_sha256": "0a31896b26b5b61cfe8e2a4548c2b7a0d908904b8eee8046e0510ec4895b3079",
+      "individual_report_exists": false
+    },
+    {
+      "id": "51",
+      "discipline": "Português",
+      "status": "queued",
+      "active_catalog": {
+        "topics": 10,
+        "sections": 37,
+        "empty_topics": 4
+      },
+      "evidence_file": "51-portugues.snapshot.json",
+      "evidence_sha256": "d67aa70e93bd5237880a32d0867c5d578d1bab7f47b004cf3ceee3e0428440db",
+      "individual_report_exists": false
+    },
+    {
+      "id": "52",
+      "discipline": "Raciocínio Lógico",
+      "status": "queued",
+      "active_catalog": {
+        "topics": 4,
+        "sections": 6,
+        "empty_topics": 3
+      },
+      "evidence_file": "52-raciocinio-logico.snapshot.json",
+      "evidence_sha256": "1efbfc6299d1dfb3f4ea91b8046ec946ec876bdabaf55b22660ffe7f7534c9fd",
+      "individual_report_exists": false
+    },
+    {
+      "id": "53",
+      "discipline": "Relações Humanas e Atendimento",
+      "status": "partial",
+      "active_catalog": {
+        "topics": 6,
+        "sections": 0,
+        "empty_topics": 6
+      },
+      "evidence_file": "53-relacoes-humanas-e-atendimento.md",
+      "evidence_sha256": "685740d23306bde24d9e42be181d29cc2a650cf37716adbfc5d5bc4e46d5a4fa",
+      "individual_report_exists": true
+    },
+    {
+      "id": "54",
+      "discipline": "Vendas e Negociação",
+      "status": "partial",
+      "active_catalog": {
+        "topics": 8,
+        "sections": 0,
+        "empty_topics": 8
+      },
+      "evidence_file": "54-vendas-e-negociacao.md",
+      "evidence_sha256": "5b6eda6de027e94825680fa590da4cd91adc9d77927208ecef93a369951400d3",
+      "individual_report_exists": true
+    }
+  ],
+  "limits": [
+    "Acceptance is version/catalog scoped, not entire syllabus certification.",
+    "Existing receipts reused; no global semantic or visual rereview performed.",
+    "Live census checks catalog metadata, not content hash parity of every section.",
+    "PRO Legis imports remain partial coverage; no editorial workflow reinstated."
+  ],
+  "current_revision_id_matches": 427,
+  "individual_reports": 49,
+  "queued_snapshots_without_individual_reports": 5
+}

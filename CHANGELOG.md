@@ -1,3 +1,7 @@
+## 2026-11-28 — reconciliação do progresso geral
+
+- Corrigida defasagem da fila:26 aceitas/23 parciais/5 na fila. Incorporados aceites existentes03/07/15 e revisão parcial45(28/112), sem reaplicar conteúdo. Administração Pública mantém lacunas especializadas; Aduaneira mantém11/31 publicadas e dois achados pendentes na06 como próximo recorte. Censo atual543 tópicos/2.053 seções; três deploys publicados em estado ready. Relatório geral/checkpoint registram fases, fontes documentais, limites e pendências; zero escrita no banco.
+
 ## 2026-11-28 — parecer independente de Tributos 05–06
 
 - Conferência somente leitura confirmou as duas revisões publicadas, preservação das outras 29 seções, Finanças 7/7 e Ética 20/20, 30 espelhos e deploy e639f17 ativo. Checagem jurídica dirigida identificou duas pendências na seção 06: fundamento constitucional da noventena da CIDE e prazo do auxílio-gás atualizado pela MP 1.400/2026 até 19/11/2031. Parecer, fontes, evidências e prompt de complemento registrados; nenhuma reaplicação, edição de conteúdo ou avanço para novo lote.

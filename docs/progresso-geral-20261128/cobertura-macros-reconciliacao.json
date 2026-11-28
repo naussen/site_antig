@@ -1,0 +1,62 @@
+{
+  "capturedAt": "2026-11-23T11:09:10.537Z",
+  "exactParity": true,
+  "results": [
+    {
+      "prefix": "03-administracao-geral",
+      "topics": 13,
+      "before": 55,
+      "added": 1,
+      "after": 56,
+      "unchangedSections": 55,
+      "changedExisting": 0,
+      "empty": [],
+      "sha256": "3dcf6ee4678b884e41d1e7d1bed280cdf242e95ad48b1dab876782d3b90f7742",
+      "exactParity": true
+    },
+    {
+      "prefix": "04-administracao-publica",
+      "topics": 15,
+      "before": 40,
+      "added": 3,
+      "after": 43,
+      "unchangedSections": 40,
+      "changedExisting": 0,
+      "empty": [],
+      "sha256": "63dd8c0078d4524e376bd3ec77cb045b6d72a2325ed46a26721ce2f35539a726",
+      "exactParity": true
+    },
+    {
+      "prefix": "07-arquivologia",
+      "topics": 16,
+      "before": 30,
+      "added": 1,
+      "after": 31,
+      "unchangedSections": 30,
+      "changedExisting": 0,
+      "empty": [
+        "gestao-de-documentos-e-ciclo-vital"
+      ],
+      "sha256": "c481d2f962e7e5a0085bc5dcc891adeae87e58eff9ff3982355944429568ca94",
+      "exactParity": true
+    },
+    {
+      "prefix": "15-direito-administrativo",
+      "topics": 25,
+      "before": 184,
+      "added": 1,
+      "after": 185,
+      "unchangedSections": 183,
+      "changedExisting": 1,
+      "empty": [
+        "lei-de-acesso-a-informacao-lai-lei-12527",
+        "poderes-administrativos",
+        "processo-administrativo-federal-lei-9784",
+        "regime-juridico-dos-servidores-lei-8112",
+        "servicos-publicos"
+      ],
+      "sha256": "33b38d3618fd0303d16d06c32c424f2a0cd9e72c3eeb32f3f4d4c474e5a9901e",
+      "exactParity": true
+    }
+  ]
+}
