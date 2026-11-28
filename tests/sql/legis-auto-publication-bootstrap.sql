@@ -1,0 +1,11 @@
+CREATE ROLE anon NOLOGIN; CREATE ROLE authenticated NOLOGIN; CREATE ROLE service_role NOLOGIN BYPASSRLS;
+CREATE SCHEMA auth; CREATE SCHEMA private;
+CREATE TABLE auth.users(id uuid primary key);
+CREATE FUNCTION auth.uid() RETURNS uuid LANGUAGE sql STABLE AS $$SELECT nullif(current_setting('request.jwt.claim.sub', true),'')::uuid$$;
+CREATE FUNCTION auth.jwt() RETURNS jsonb LANGUAGE sql STABLE AS $$SELECT coalesce(nullif(current_setting('request.jwt.claims',true),''),'{}')::jsonb$$;
+CREATE FUNCTION private.has_active_content_access() RETURNS boolean LANGUAGE sql STABLE AS $$SELECT coalesce(current_setting('test.has_access',true),'false')='true'$$;
+GRANT USAGE ON SCHEMA public,auth,private TO anon,authenticated,service_role;
+GRANT EXECUTE ON FUNCTION auth.uid(),auth.jwt(),private.has_active_content_access() TO anon,authenticated,service_role;
+CREATE TABLE public.topics(topic_id text primary key);
+CREATE TABLE public.sections(section_id text primary key,topic_id text references public.topics(topic_id));
+CREATE FUNCTION public.update_updated_at_column() RETURNS trigger LANGUAGE plpgsql AS $$BEGIN NEW.updated_at=now();RETURN NEW;END;$$;
