@@ -1,0 +1,30 @@
+{
+  "at": "2026-11-28T23:43:28.972Z",
+  "topic_id": "tributos-incidentes-no-comercio-exterior",
+  "scope_section_ids": [
+    "tributos-incidentes-no-comercio-exterior-sec-06"
+  ],
+  "reviewed_sections": 1,
+  "changed_sections": 1,
+  "unchanged_reviewed_sections": 0,
+  "callouts_reviewed": 2,
+  "callouts_changed": 1,
+  "maps_reviewed": 0,
+  "maps_changed": 0,
+  "tables_reviewed": 1,
+  "tables_changed": 0,
+  "formulas_reviewed": 5,
+  "formulas_changed": 0,
+  "mnemonics_reviewed": 0,
+  "mnemonics_changed": 0,
+  "maliciousRejected": 4,
+  "preserved_sections_outside_scope": 30,
+  "topic1_jurisdicao_5_preserved": true,
+  "topic2_prior_01_05_preserved": true,
+  "other_3_topics_20_preserved": true,
+  "financas_7_preserved": true,
+  "ethics_20_preserved": true,
+  "concurrency": "createStore.cas + apply de executar-onda5.mjs; operação CAS atômica única na seção 06 exigindo current_revision_id f0ee64dd-fec2-4a26-b603-cb9458270e11, com diário sincronizado e reconciliação integral de 31 seções",
+  "manifest_sha256": "cbeb1e0b25db3882b9365a937c9984a15fb8a7ba49ca423c26b68b567925ca13",
+  "after_sha256": "6503a368f7002ef779d48bf83ddc610c6a80a3bf387bf6ea3c27ea3e50df1f96"
+}

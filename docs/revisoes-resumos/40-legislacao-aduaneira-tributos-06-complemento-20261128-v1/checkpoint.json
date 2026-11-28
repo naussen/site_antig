@@ -1,0 +1,90 @@
+{
+  "date": "2026-11-28",
+  "sources_checked_on": "2026-11-28",
+  "status": "complemento_publicado_reconciliado_parcial",
+  "discipline": "Legislação Aduaneira",
+  "report": "40-legislacao-aduaneira.md",
+  "topic_id": "tributos-incidentes-no-comercio-exterior",
+  "topic_title": "Tributos Incidentes no Comércio Exterior",
+  "reviewed_sections": [
+    "tributos-incidentes-no-comercio-exterior-sec-06"
+  ],
+  "changed_sections": [
+    "tributos-incidentes-no-comercio-exterior-sec-06"
+  ],
+  "unchanged_reviewed_sections": [],
+  "findings_resolved": [
+    "ADU-06-CF-NOVENTENA",
+    "ADU-06-GAS-VIGENCIA"
+  ],
+  "remaining_in_topic": [],
+  "topic_complete": true,
+  "components": {
+    "texts_reviewed": 1,
+    "texts_changed": 1,
+    "callouts_reviewed": 2,
+    "callouts_changed": 1,
+    "maps_reviewed": 0,
+    "maps_changed": 0,
+    "tables_reviewed": 1,
+    "tables_changed": 0,
+    "formulas_reviewed": 5,
+    "formulas_changed": 0,
+    "mnemonics_reviewed": 0,
+    "mnemonics_changed": 0,
+    "quant_charts_reviewed": 0,
+    "flashcards": 0
+  },
+  "manifest_sha256": "cbeb1e0b25db3882b9365a937c9984a15fb8a7ba49ca423c26b68b567925ca13",
+  "after_tributos_06_complemento_sha256": "a3980f2ca7541ec1ce14b8866708aa68c25c57fe1981f65635475e1a24d06b32",
+  "after_topic2_complete_sha256": "332dd593c0dff8ddaf8eb5afaa0b8bb3220ddb4592b94e5b179198a8c812a301",
+  "full_discipline_sha256": "ce7dc2d54ad8648b861e7d116df678886f8dbae53f85f8391472e683213ae5e5",
+  "revisions": [
+    {
+      "section_id": "tributos-incidentes-no-comercio-exterior-sec-06",
+      "content_unit_id": "b660b232-9fcf-4db7-8b95-45f27144a6aa",
+      "previous_revision_id": "f0ee64dd-fec2-4a26-b603-cb9458270e11",
+      "current_revision_id": "f087ac35-a1d4-4862-967a-e1f889ea2fc6",
+      "content_sha256": "6c6851044aeac85e2f20e22f065da0664c7e3f9be35af5daa57b92a26ed0ad55"
+    }
+  ],
+  "preserved_sec05_revision_id": "234be1f0-9b22-4c1b-911b-d56587fdcba3",
+  "previous_sec06_revision_id": "f0ee64dd-fec2-4a26-b603-cb9458270e11",
+  "preserved_outside_scope_revision_ids": 30,
+  "topic1_jurisdicao_5_preserved": true,
+  "topic2_prior_01_05_preserved": true,
+  "financas7_contents_and_revisions_preserved": true,
+  "financas_report_sha256": "0883f25aaf8fc3f731f94786ac4f25a138be2a01eeeac007962a0e03293979ea",
+  "ethics20_contents_and_revisions_preserved": true,
+  "ethics_report_sha256": "60b7d2d035a5734a01457ef5a1778fbf0e6bbc0ca9f3bda3399663af72d5881b",
+  "bindings_preserved": true,
+  "dry_run_sections": 6,
+  "scope_review_sections": 1,
+  "validation": {
+    "content_tests_passed_reused": 44,
+    "malicious_mermaid_rejected": 4,
+    "negative_cas_rows": 0,
+    "visual_combinations_effective": 6,
+    "zoom_overlay": 0,
+    "reconciled": true
+  },
+  "application": "operação CAS atômica única por identidade e revisão esperada (f0ee64dd-fec2-4a26-b603-cb9458270e11) via createStore.cas + apply de executar-onda5.mjs, com pré-imagem integral de 31 seções, preflight final, diário sincronizado (aplicacao.jsonl) e reconciliação independente",
+  "active_version": "tributos-06-complemento-20261128-v1",
+  "application_changes": false,
+  "student_check": "dispensado; visual local não é smoke autenticado",
+  "cumulative_reviewed": 11,
+  "total_active_sections": 31,
+  "remaining_unreviewed": [
+    "controle-aduaneiro-de-mercadorias (7 seções)",
+    "regimes-aduaneiros (12 seções)",
+    "infracoes-e-penalidades-aduaneiras (1 seção)"
+  ],
+  "discipline_complete": false,
+  "queue_status": "[~] parcial (11/31 seções revisadas/publicadas/reconciliadas; Tópicos 1 e 2 completos com complemento da 06 reconciliado; restam 20 seções em 3 tópicos)",
+  "queue_counts": {
+    "accepted": 26,
+    "partial": 23,
+    "not_started": 5
+  },
+  "stop": true
+}

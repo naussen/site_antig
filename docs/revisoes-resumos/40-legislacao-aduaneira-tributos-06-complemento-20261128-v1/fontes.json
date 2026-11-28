@@ -1,0 +1,68 @@
+{
+  "checked_on": "2026-11-28",
+  "batch": "tributos-06-complemento-20261128-v1",
+  "discipline": "Legislação Aduaneira",
+  "topic_id": "tributos-incidentes-no-comercio-exterior",
+  "scope_sections": [
+    "tributos-incidentes-no-comercio-exterior-sec-06"
+  ],
+  "sources": [
+    {
+      "id": "CF-1988-PLANALTO",
+      "norma": "Constituição da República Federativa do Brasil de 1988 (texto consolidado oficial)",
+      "dispositivos_conferidos": "Arts. 149, caput, 150, III, 'b' e 'c' (EC nº 42/2003), 177, § 4º, I, 'b' (EC nº 33/2001), e 195, § 6º",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "http_status": 200,
+      "checked_on": "2026-11-28",
+      "pertinencia": "Confirma que o art. 149, caput, submete as CIDEs ao art. 150, I e III (incluída a noventena da alínea 'c') e restringe a ressalva do art. 195, § 6º, 'relativamente às contribuições a que alude o dispositivo' (contribuições sociais da seguridade social). Confirma que o art. 177, § 4º, I, 'b', afasta apenas o art. 150, III, 'b' (anterioridade anual)."
+    },
+    {
+      "id": "LEI-10336-2001-PLANALTO",
+      "norma": "Lei nº 10.336, de 19 de dezembro de 2001 (texto consolidado oficial)",
+      "dispositivos_conferidos": "Art. 1º, § 1º, I a IV (redação dada pela Lei nº 14.237/2021), e nota da Lei nº 15.432/2026",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10336.htm",
+      "http_status": 200,
+      "checked_on": "2026-11-28",
+      "pertinencia": "Confirma a redação vigente do art. 1º, § 1º, IV: 'financiamento do auxílio destinado a mitigar o efeito do preço do gás liquefeito de petróleo sobre o orçamento das famílias de baixa renda. (Incluído pela Lei nº 14.237, de 2021)'."
+    },
+    {
+      "id": "LEI-14237-2021-PLANALTO",
+      "norma": "Lei nº 14.237, de 19 de novembro de 2021 (texto consolidado oficial)",
+      "dispositivos_conferidos": "Arts. 1º, 1º-A, 3º, 4º, 5º, 6º (revogado), 7º (revogado) e 8º (redação dada pela MP nº 1.400/2026)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14237.htm",
+      "http_status": 200,
+      "checked_on": "2026-11-28",
+      "pertinencia": "Confirma a reestruturação do programa como 'Auxílio Gás do Povo' pela Lei nº 15.348/2026 e a nova redação do art. 8º dada pela MP nº 1.400/2026: 'Esta Lei entra em vigor na data de sua publicação e vigorará até 19 de novembro de 2031, produzindo efeitos desde a abertura dos créditos orçamentários necessários à sua execução.'"
+    },
+    {
+      "id": "LEI-15348-2026-PLANALTO",
+      "norma": "Lei nº 15.348, de 13 de fevereiro de 2026 (conversão da MP nº 1.313, de 04/09/2025; DOU Extra de 13/02/2026)",
+      "dispositivos_conferidos": "Arts. 1º, 2º, 9º e 10",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15348.htm",
+      "http_status": 200,
+      "checked_on": "2026-11-28",
+      "pertinencia": "Converteu a MP nº 1.313/2025, reformulando a Lei nº 14.237/2021 para instituir o Auxílio Gás do Povo (pagamento monetário, gratuidade de recarga de GLP 13 kg e biodigestores/cocção limpa) e revogando os arts. 2º, § 1º, 6º e 7º da Lei nº 14.237/2021."
+    },
+    {
+      "id": "MPV-1400-2026-PLANALTO",
+      "norma": "Medida Provisória nº 1.400, de 6 de novembro de 2026",
+      "dispositivos_conferidos": "Arts. 1º e 2º",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1400.htm",
+      "http_status": 200,
+      "checked_on": "2026-11-28",
+      "pertinencia": "Altera o art. 8º da Lei nº 14.237, de 19/11/2021, prorrogando seu prazo de vigência até 19 de novembro de 2031, com entrada em vigor imediata na data de publicação."
+    },
+    {
+      "id": "CAMARA-API-MPV-1400-2026",
+      "norma": "Câmara dos Deputados — Dados Abertos — Ficha de tramitação da MPV 1400/2026 (ID 2651386)",
+      "dispositivos_conferidos": "statusProposicao, dataApresentacao (2026-11-09), despacho no Congresso Nacional",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651386",
+      "http_status": 200,
+      "checked_on": "2026-11-28",
+      "pertinencia": "Comprova que em 28/11/2026 a MP nº 1.400/2026 encontra-se em vigor com força de lei (CF, art. 62) e em regular tramitação no Congresso Nacional (prazo inicial de 09/11/2026 a 17/02/2027, prazo de emendas encerrado em 16/11/2026, sobrestamento a partir de 03/02/2027, ainda sem prorrogação ou conversão em lei ordinária)."
+    }
+  ],
+  "limits": [
+    "A vigência até 19/11/2031 do art. 8º da Lei nº 14.237/2021 decorre da MP nº 1.400/2026, que produz efeitos imediatos com força de lei em 28/11/2026 (CF, art. 62), mas permanece sujeita à deliberação do Congresso Nacional até 17/02/2027 (prorrogável nos termos do art. 62, § 7º, da CF)."
+  ]
+}

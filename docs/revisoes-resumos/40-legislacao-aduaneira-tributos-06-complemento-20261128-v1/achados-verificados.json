@@ -1,0 +1,42 @@
+{
+  "checked_on": "2026-11-28",
+  "batch": "tributos-06-complemento-20261128-v1",
+  "parent_batch_preserved": "tributos-05-06-20261128-v1",
+  "parent_revision_id_sec06": "f0ee64dd-fec2-4a26-b603-cb9458270e11",
+  "preserved_revision_id_sec05": "234be1f0-9b22-4c1b-911b-d56587fdcba3",
+  "findings_resolved": [
+    {
+      "id": "ADU-06-CF-NOVENTENA",
+      "severity": "media",
+      "section_id": "tributos-incidentes-no-comercio-exterior-sec-06",
+      "components_touched": [
+        "content_markdown",
+        "callouts[1].text"
+      ],
+      "status": "resolved",
+      "before_summary": "Invocava CF, art. 195, § 6º, ao lado do art. 150, III, 'c' (no corpo) e isoladamente com o art. 177, § 4º, I, 'b' (no callout[1]), como fundamento da noventena da CIDE-Combustíveis.",
+      "after_summary": "Preserva a exigência da anterioridade nonagesimal (90 dias) no restabelecimento ou aumento de alíquotas da CIDE-Combustíveis, fundamentando-a em CF, arts. 149, caput, e 150, III, 'c' (mantida a exceção apenas à anterioridade anual pelo art. 177, § 4º, I, 'b'), retirando o art. 195, § 6º, como seu fundamento e alertando que este rege especificamente as contribuições sociais da seguridade social.",
+      "primary_sources": [
+        "CF-1988-PLANALTO"
+      ]
+    },
+    {
+      "id": "ADU-06-GAS-VIGENCIA",
+      "severity": "alta",
+      "section_id": "tributos-incidentes-no-comercio-exterior-sec-06",
+      "components_touched": [
+        "content_markdown"
+      ],
+      "status": "resolved",
+      "before_summary": "Descrevia o inciso IV do art. 1º, § 1º, da Lei nº 10.336/2001 como financiamento temporário incluído pela Lei nº 14.237, de 19/11/2021, 'com vigência de 5 anos'.",
+      "after_summary": "Registra a redação permanente do art. 1º, § 1º, IV, da Lei nº 10.336/2001 (incluído pela Lei nº 14.237, de 19/11/2021) e a cadeia legislativa atualizada do auxílio: reestruturação como Auxílio Gás do Povo pela Lei nº 15.348, de 13/02/2026 (conversão da MP nº 1.313/2025), e prorrogação da vigência da Lei nº 14.237/2021 até 19/11/2031 pelo art. 8º na redação da MP nº 1.400, de 06/11/2026 (em vigor com força de lei e em tramitação no Congresso Nacional em 28/11/2026, prazo inicial até 17/02/2027).",
+      "primary_sources": [
+        "LEI-10336-2001-PLANALTO",
+        "LEI-14237-2021-PLANALTO",
+        "LEI-15348-2026-PLANALTO",
+        "MPV-1400-2026-PLANALTO",
+        "CAMARA-API-MPV-1400-2026"
+      ]
+    }
+  ]
+}

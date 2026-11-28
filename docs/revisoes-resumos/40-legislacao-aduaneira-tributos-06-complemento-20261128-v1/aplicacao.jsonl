@@ -1,0 +1,4 @@
+{"at":"2026-11-28T23:44:25.244Z","event":"start","mode":"apply","manifest_sha256":"cbeb1e0b25db3882b9365a937c9984a15fb8a7ba49ca423c26b68b567925ca13"}
+{"at":"2026-11-28T23:44:25.440Z","event":"step","op_id":"tributos-incidentes-no-comercio-exterior-sec-06","status":"started","revision_before":"f0ee64dd-fec2-4a26-b603-cb9458270e11"}
+{"at":"2026-11-28T23:44:25.609Z","event":"step","op_id":"tributos-incidentes-no-comercio-exterior-sec-06","status":"confirmed","rowsAffected":1,"revision_after":"f087ac35-a1d4-4862-967a-e1f889ea2fc6"}
+{"at":"2026-11-28T23:44:25.780Z","event":"finish","status":"completed","steps":[{"op_id":"tributos-incidentes-no-comercio-exterior-sec-06","status":"confirmed","rowsAffected":1,"revision_after":"f087ac35-a1d4-4862-967a-e1f889ea2fc6"}],"post":{"ok":true,"target":"saneado","expectedTopics":5,"expectedSections":31,"topics":{"missing":[],"extra":[],"changed":[]},"sections":{"missing":[],"extra":[],"changed":[]}}}
