@@ -52,7 +52,42 @@ Pasta de evidências: `orquestracao-03-54/saneamento-onda-7/40-legislacao-aduane
 Prosseguimento registrado na atualização vigente abaixo; próximo recorte após ela: Regimes Aduaneiros 09–12 e Infrações 01.
 
 
-## Publicação parcial vigente — 29/11/2026 — Tópico 4 (Regimes Aduaneiros, seções 05–08)
+## Publicação vigente — 29/11/2026 — Tópico 4 completo (Regimes Aduaneiros, seções 09–12)
+
+**Regimes Aduaneiros 09–12 foram examinadas integralmente, corrigidas, publicadas no banco com CAS e reconciliadas.** O Tópico 4 está concluído em **12/12** e a disciplina alcança **30/31 seções**: permanecem completas Jurisdição (5/5), Tributos (6/6), Controle (7/7) e Regimes (12/12); a única seção pendente é Infrações e Penalidades Aduaneiras 01. Legislação Aduaneira continua `[~]` parcial. As contagens gerais permanecem `26 [x]`, `23 [~]` e `5 [ ]`. Houve publicação de conteúdo no banco; **não houve deploy da aplicação**.
+
+### Exame integral e correções
+
+Foram examinados os quatro textos e todos os componentes: **10 callouts, 1 mapa Mermaid na seção 09, 2 tabelas (seções 09 e 10), 0 mnemônicos, 0 flashcards, 0 fórmulas KaTeX e 0 gráficos estruturados**. Nas seções 11 e 12 não há tabelas nem mapas. As tabelas, o mapa e o conteúdo textual foram revisados; títulos, IDs, ordem e vínculos estruturais foram preservados.
+
+- **09 — Repetro, Repex, Reporto e Recom:** distinguidas as modalidades do Repetro-Sped, a conversão da modalidade definitiva após cinco anos e o limite vigente até 31/12/2040; no Repex, suspensão, autorização RFB/ANP e prazo de 90 dias prorrogável uma vez; no Reporto, aquisição/importação até 31/12/2028 e beneficiários; no Recom, removida a falsa restituição geral de tributos na exportação e delimitado o II aos insumos importados efetivamente empregados. A tabela e o mapa foram alinhados a essas regras. A transição IBS/CBS de 2026 foi separada das regras permanentes.
+- **10 — Regimes Aduaneiros Aplicados em Áreas Especiais:** removidas generalizações de suspensão ou isenção para todas as áreas de livre comércio; tratamento passou a ser relacionado à lei de criação e às condições de cada área. Incluídas as alterações da LC 214/2025 para IBS/CBS e a inclusão de Pacaraima na ALC de Boa Vista pela Lei 15.273/2025, vigente desde a publicação em 27/11/2025. Tabela e callouts corrigidos.
+- **11 — Zona Franca de Manaus:** corrigidas afirmações abrangentes sobre isenções de II/IPI e internação: benefícios dependem de produto, insumos e projeto, com cálculo do II reduzido conforme insumos estrangeiros; a equivalência à exportação do art. 4º do DL 288/1967 não implica imunidade universal. Tratamento de IBS/CBS e cronograma foram diferenciados: efeitos gerais a partir de 2026, com dispensa condicionada de pagamento no ano de teste e obrigações acessórias, e benefícios específicos escalonados a partir de 2029. O marco constitucional da ZFM foi registrado até 2073, sem atribuir data diária não prevista.
+- **12 — Zonas de Processamento de Exportação:** removida a regra de receita mínima de exportação de 80%, revogada em 2021; atualizados bens e serviços elegíveis, suspensão federal, conversão na exportação e tratamento da venda interna, sem reduzir os tributos incidentes a II e AFRMM. Registrados o ato autorizativo por até 20 anos e a possibilidade de prorrogações sucessivas pelo CZPE por períodos de até 20 anos. IBS/CBS e cronograma da LC 214/2025 foram separados da regra vigente de tributos federais.
+
+### Fontes primárias conferidas em 29/11/2026
+
+As fontes, URLs, dispositivos, disponibilidade e data de conferência constam também em `orquestracao-03-54/saneamento-onda-7/40-legislacao-aduaneira/regimes-09-12-20261129/fontes-dispositivos.json`.
+
+- [Decreto 6.759/2009 — Regulamento Aduaneiro](https://www.planalto.gov.br/ccivil_03/decreto/d6759.htm), arts. 427–430 (Recom), 458–461-A (Repetro) e 463–470 (Repex); [Manual Repetro-Sped da Receita Federal](https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/manuais/repetro/disposicoes-gerais-repetro-sped/introducao-repetro-sped), IN RFB 1.781/2017, art. 2º, modalidades III–VI e § 6º, e Lei 13.586/2017, arts. 5º–6º.
+- [Lei 11.033/2004 compilada](https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033compilado.htm), arts. 14–15 (Reporto); [Lei 14.787/2023](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14787.htm), art. 1º, alterando o art. 16 da Lei 11.033 (prazo até 31/12/2028).
+- [LC 214/2025 compilada após LC 227/2026](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm), arts. 99–105, 348, 439–467 e 544; [Lei 15.273/2025](https://planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15273.htm), arts. 1º–3º e alterações à Lei 8.256/1991, em vigor na publicação de 27/11/2025; leis específicas das ALC: [Lei 7.965/1989](https://www.planalto.gov.br/ccivil_03/leis/l7965.htm), Lei 8.210/1991, Lei 8.256/1991, Lei 8.387/1991, art. 11, e Lei 8.857/1994.
+- [Decreto-Lei 288/1967](https://www.planalto.gov.br/ccivil_03/decreto-lei/del0288.htm), arts. 1º, 3º, §§ 1º, 3º e 4º, 4º, 7º, 9º e 10; [ADCT da Constituição](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm), arts. 92-A–92-B; [Lei 14.183/2021](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14183.htm), art. 1º e alteração do DL 288/1967.
+- [Lei 11.508/2007 compilada](https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/lei/l11508.htm), arts. 1º, 6º-A–6º-F e 8º; [Lei 14.184/2021](https://planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14184.htm), arts. 1º–2º, inclusive revogação do antigo percentual de receita de exportação.
+
+### Pré-imagem, CAS, recibos e reconciliação
+
+- Pré-imagem integral das 31 seções, pré-imagem de Finanças/Ética e vínculos preservados antes da escrita em `regimes-09-12-20261129/`. Manifesto final `d133ea4b8e672539e0d8143faeb3803367cf897b1757e23f026b6349cfa09e7a`; base `eb45462b557e67cec0657d12f1cae7ed87ee80e99293833da0de8cd96ca26228`. Dry-run aprovou 4 operações, com zero escritas. Teste negativo de CAS usou revisão incorreta, afetou zero linhas e confirmou estado inalterado.
+- Recibo final `aplicacao-recibo.json`: quatro operações `confirmed`, uma linha afetada cada; publicação sequencial, não uma transação única entre as seções. Revisões anteriores → novas: `09` `fb394511-5241-4990-99fd-2b5c7606b6c2` → `1c1eecf7-293f-4eb3-bf1e-54e8ca40af51`; `10` `b8c15539-93bb-4ffb-bc05-b9e9d04a8c96` → `90eabc56-54c4-4a64-8385-da0b0d88a2bc`; `11` `d32f8540-ff57-4351-9a51-e43546ed7ace` → `d769276a-101c-4c42-a3ce-f199fb1ce177`; `12` `4d623348-03e5-4ecc-bd11-6e1741adffae` → `12d6bb3f-05e6-42dd-977e-73760b6f4caa`.
+- Reconciliação independente `reconciliacao.json`: 5 tópicos e 31 seções sem faltas, extras ou divergências; 27 revisões fora do recorte preservadas; hashes dos vínculos antes/depois idênticos (`f0a4bb740f9e8c3f9c05404fd6a6824bbdcea7c6d82564681e48da32657061e1`); Finanças 7/7 e Ética 20/20 preservadas. Hash integral atual da disciplina: `4f8c2e719dfa405282d6a29e86679347530ab84614575071510fcdf7ec97e518`. A revisão final de Regimes 08 (`14f0a48f-a01a-4cae-bb97-0427e748cdbd`) foi preservada sem reaplicação.
+- Validação visual pós-publicação: 24 combinações (4 seções × Light/Dark/Sepia × celular 375 px/desktop 1200 px), zero overflow horizontal e zero erros de Mermaid/KaTeX; tabelas 09–10 roláveis; mapa 09 com zoom, reset e overlay verificados. Capturas e recibos estão na pasta de evidências citada. Nenhum deploy da aplicação foi executado.
+
+### Situação após 09–12
+
+- Aduaneira: **30/31** seções publicadas/reconciliadas; **Regimes 12/12 completo**; pendente apenas `infracoes-e-penalidades-aduaneiras-sec-01`. Disciplina permanece parcial; quadro global segue `26 [x]`, `23 [~]`, `5 [ ]`.
+- Encerramento deste recorte: **nenhuma revisão de Infrações iniciada**.
+
+## Publicação anterior — 29/11/2026 — Tópico 4 parcial (Regimes Aduaneiros, seções 05–08)
 
 **Regimes Aduaneiros 05–08 foram revisadas integralmente e publicadas no banco com CAS.** O avanço acumulado é **26/31 seções ativas**: Jurisdição 5/5, Tributos 6/6, Controle 7/7 e Regimes Aduaneiros 8/12; permanecem pendentes somente Regimes 09–12 e Infrações 01 (5 seções). A disciplina continua parcial na fila (26 aceitas, 23 parciais, 5 pendentes). Este lote **não alterou a aplicação nem produziu deploy**; publicação de conteúdo no banco e deploy de aplicação são eventos distintos.
 

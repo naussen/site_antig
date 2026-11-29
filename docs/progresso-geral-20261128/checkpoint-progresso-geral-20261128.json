@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "date": "2026-11-29",
-  "checked_at": "2026-11-29T19:43:05.280Z",
-  "scope": "documentary_progress_reconciliation_not_new_full_content_review",
-  "database_writes": 0,
+  "checked_at": "2026-11-29T20:35:33Z",
+  "scope": "publication_and_reconciliation_regimes_09_12",
+  "database_writes": 4,
   "counts": {
     "accepted_version": 26,
     "partial": 23,
@@ -14,9 +14,9 @@
   "active_sections": 2053,
   "empty_disciplines": 20,
   "aduaneira": {
-    "published_sections": 26,
+    "published_sections": 30,
     "total_sections": 31,
-    "unreviewed_sections": 5,
+    "unreviewed_sections": 1,
     "pending_findings": [],
     "resolved_findings": [
       "ADU-06-CF-NOVENTENA",
@@ -32,8 +32,8 @@
       "controle-aduaneiro-de-mercadorias-sec-06": "4ca13550-f811-442e-9279-8ca2422f2288",
       "controle-aduaneiro-de-mercadorias-sec-07": "1671d1d5-52b8-48a5-92ef-401f643f80fd"
     },
-    "full_discipline_sha256": "1a98c924d6394e031a3e28e30898c07535741ec9614e8bbd669b3a6e8c11821f",
-    "next_scope": "regimes-aduaneiros-sec-09 a sec-12 e infracoes-e-penalidades-aduaneiras-sec-01; não iniciado",
+    "full_discipline_sha256": "4f8c2e719dfa405282d6a29e86679347530ab84614575071510fcdf7ec97e518",
+    "next_scope": "infracoes-e-penalidades-aduaneiras-sec-01; não iniciado",
     "regimes_01_04_revisions": {
       "regimes-aduaneiros-sec-01": "1f986dcf-d0ce-4cfa-90d0-3adf1f8a8c5b",
       "regimes-aduaneiros-sec-02": "8d6031e0-1e63-4a59-9b88-6a07bc5d6fc3",
@@ -47,7 +47,7 @@
       "regimes-aduaneiros-sec-08": "14f0a48f-a01a-4cae-bb97-0427e748cdbd"
     },
     "publication_05_08": {
-      "checked_at": "2026-11-29T19:43:05.280Z",
+      "checked_at": "2026-11-29T19:43:05.28Z",
       "batch": "regimes-05-08-20261129",
       "initial_manifest_sha256": "41edf571f4acd207a0895c8c5aefa78678f5999c8c1c18dd7fb8013ce0b1f7d4",
       "correction_manifest_sha256": "07c5e4cc6f9666c6d7054f669b42fdfb4d3d955971880cfc18cd9dab58b0a9eb",
@@ -69,6 +69,48 @@
       "visual_initial_matrix": 24,
       "visual_final_recheck_sec08": 6,
       "final_correction_manifest_sha256": "aee0fd3b3d4754e04bff2775b3e8c30f808b8312a0b1131e1a39b1bb5d680558"
+    },
+    "regimes_09_12_revisions": {
+      "regimes-aduaneiros-sec-09": "1c1eecf7-293f-4eb3-bf1e-54e8ca40af51",
+      "regimes-aduaneiros-sec-12": "12d6bb3f-05e6-42dd-977e-73760b6f4caa",
+      "regimes-aduaneiros-sec-11": "d769276a-101c-4c42-a3ce-f199fb1ce177",
+      "regimes-aduaneiros-sec-10": "90eabc56-54c4-4a64-8385-da0b0d88a2bc"
+    },
+    "publication_09_12": {
+      "application_deploy": "not performed; database content publication only",
+      "visual_desktop_width": 1200,
+      "preserved_outside_scope": 27,
+      "sections_final": 4,
+      "previous_revisions": {
+        "regimes-aduaneiros-sec-09": "fb394511-5241-4990-99fd-2b5c7606b6c2",
+        "regimes-aduaneiros-sec-12": "4d623348-03e5-4ecc-bd11-6e1741adffae",
+        "regimes-aduaneiros-sec-11": "d32f8540-ff57-4351-9a51-e43546ed7ace",
+        "regimes-aduaneiros-sec-10": "b8c15539-93bb-4ffb-bc05-b9e9d04a8c96"
+      },
+      "bindings_sha256": "f0a4bb740f9e8c3f9c05404fd6a6824bbdcea7c6d82564681e48da32657061e1",
+      "batch": "regimes-09-12-20261129",
+      "receipt": "C:\\PRO\\revisoes-resumos\\orquestracao-03-54\\saneamento-onda-7\\40-legislacao-aduaneira\\regimes-09-12-20261129\\aplicacao-recibo.json",
+      "ethics_sections": 20,
+      "manifest_sha256": "d133ea4b8e672539e0d8143faeb3803367cf897b1757e23f026b6349cfa09e7a",
+      "themes": [
+        "light",
+        "dark",
+        "sepia"
+      ],
+      "bindings_preserved": true,
+      "checked_at": "2026-11-29T20:31:25.800Z",
+      "full_discipline_sha256": "4f8c2e719dfa405282d6a29e86679347530ab84614575071510fcdf7ec97e518",
+      "reconciliation": "C:\\PRO\\revisoes-resumos\\orquestracao-03-54\\saneamento-onda-7\\40-legislacao-aduaneira\\regimes-09-12-20261129\\reconciliacao.json",
+      "visual_final_matrix": 24,
+      "visual_mobile_width": 375,
+      "revisions": {
+        "regimes-aduaneiros-sec-09": "1c1eecf7-293f-4eb3-bf1e-54e8ca40af51",
+        "regimes-aduaneiros-sec-12": "12d6bb3f-05e6-42dd-977e-73760b6f4caa",
+        "regimes-aduaneiros-sec-11": "d769276a-101c-4c42-a3ce-f199fb1ce177",
+        "regimes-aduaneiros-sec-10": "90eabc56-54c4-4a64-8385-da0b0d88a2bc"
+      },
+      "financas_sections": 7,
+      "writes": 4
     }
   },
   "penal_especial": {
@@ -811,7 +853,7 @@
     "Live census checks catalog metadata, not content hash parity of every section.",
     "PRO Legis imports remain partial coverage; no editorial workflow reinstated."
   ],
-  "current_revision_id_matches": 427,
+  "current_revision_id_matches": 431,
   "individual_reports": 49,
   "queued_snapshots_without_individual_reports": 5,
   "complemento06_independent_verification": {
