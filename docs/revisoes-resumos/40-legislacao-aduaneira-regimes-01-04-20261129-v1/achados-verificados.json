@@ -1,0 +1,71 @@
+{
+  "checked_on": "2026-11-29",
+  "batch": "regimes-01-04-20261129-v1",
+  "discipline": "Legislação Aduaneira",
+  "topic_id": "regimes-aduaneiros",
+  "findings": [
+    {
+      "id": "ADU-R01-MERMAID-CORROMPIDO",
+      "section_id": "regimes-aduaneiros-sec-01",
+      "severity": "alta",
+      "component": "mermaid_mindmap",
+      "defect": "Rótulos corrompidos com colchetes e aspas sobrepostas (`etapa_1[\"01 · '01 · Comum['RAC'\"]`, `etapa_2[\"02 · '02 · Especiais['RAE'\"]`), encadeamento linear sem hierarquia conceitual e diretivas legadas `class ... readableRoot/readableProcess`.",
+      "resolution": "Reconstruído diagrama hierárquico ramificado (`Regimes Aduaneiros` -> `Comum (RAC)`, `Especiais (RAE)` e `Aplicados em Áreas Especiais`, destacando despacho, prazos e exceção do Drawback), sem classes legadas e aprovado em `getMermaidSecurityIssue`.",
+      "basis": "Decreto nº 6.759/2009, arts. 307 a 314 e 542"
+    },
+    {
+      "id": "ADU-R01-GARANTIA-CONVERSAO-RENDA",
+      "section_id": "regimes-aduaneiros-sec-01",
+      "severity": "alta",
+      "component": "content_markdown + callouts",
+      "defect": "O texto omitia o depósito em dinheiro como modalidade de garantia (`art. 759`), invertia o rito de cobrança ao afirmar que a fiança ou seguro aduaneiro seriam convertidos em renda (quando a conversão em renda aplica-se exclusivamente ao depósito em dinheiro, `art. 761, § 1º, I`, enquanto na dispensa de garantia, na fiança idônea ou no seguro aduaneiro há intimação para pagamento em 30 dias do responsável e do fiador/seguradora, `art. 761, § 1º, II, e § 2º`), confundia a exigência do Termo de Responsabilidade (`arts. 760–765`) com o Auto de Infração reservado a penalidades ou ajustes apurados posteriormente (`art. 766`) e trazia parágrafo órfão sobre contrato de serviço de relevante interesse nacional (`art. 307, §§ 2º e 3º`) deslocado fora da subseção de prazos.",
+      "resolution": "Reposicionado o prazo contratual prevalente (`art. 307, §§ 2º e 3º`) na subseção de prazos, incluídas as 3 modalidades de garantia (`depósito em dinheiro, fiança idônea ou seguro aduaneiro`, além de dispensa normativa), retificado integralmente o rito de liquidação/cobrança dos `arts. 758 a 766`, incluídos os requisitos do AFRMM (`art. 309`) e resíduos (`arts. 312–313`) e refinados os 3 callouts.",
+      "basis": "Decreto nº 6.759/2009, arts. 307 a 314 e 758 a 767; DL nº 37/1966, arts. 71 e 72"
+    },
+    {
+      "id": "ADU-R01-TRANSITO-MODALIDADES-EXTRAVIO",
+      "section_id": "regimes-aduaneiros-sec-01",
+      "severity": "alta",
+      "component": "content_markdown (tabela e texto)",
+      "defect": "A tabela omitia 3 das 7 modalidades legais do `art. 318` (incisos III — reexportação, VI — transporte em veículo internacional até o ponto de descarga e VII — mercadoria verificada/despachada para exportação ou reexportação conduzida em veículo com destino ao exterior) e os beneficiários transversais do `art. 321, V e VI` (depositário de recinto alfandegado exceto na passagem — `Decreto nº 10.550/2020` — e OTM/transportador habilitado/agente de unitização em qualquer modalidade); além disso, o item 3 de avaria/extravio distorcia o `art. 345, § 2º`, trocando 'Em qualquer caso' por 'Após a conclusão do trânsito', e o texto final confundia 'conclusão do trânsito' pela unidade de destino (`arts. 316, 343 e 344`) com novo 'desembaraço'.",
+      "resolution": "Completada a tabela com as 7 modalidades do `art. 318` e todos os beneficiários do `art. 321`, incluídas as definições de transbordo, baldeação e redestinação (`art. 335, parágrafo único`), corrigido o `art. 345, caput e §§ 1º–2º` ('Em qualquer caso', na origem ou no percurso), precisada a conclusão do trânsito com baixa do Termo de Responsabilidade (`arts. 316, 343 e 344`), a exclusão de remessas postais (`art. 352`) e nota de suspensão de IBS/CBS (`LC nº 214/2025, art. 84`).",
+      "basis": "Decreto nº 6.759/2009, arts. 315 a 352; Decreto nº 10.550/2020; LC nº 214/2025, art. 84"
+    },
+    {
+      "id": "ADU-R02-BORDO-E-CONTRASTE-SIMPLIFICADO",
+      "section_id": "regimes-aduaneiros-sec-02",
+      "severity": "alta",
+      "component": "content_markdown + callouts",
+      "defect": "O texto omitia o requisito cumulativo nuclear do `caput` do `art. 320` ('desde que regularmente declaradas e mantidas a bordo'), truncava os incisos I, II e IV (trocando 'passageiros em trânsito' por 'passageiros em viagem internacional' e omitindo sobressalentes/equipamentos nos limites quantitativos e qualitativos do serviço e mercadorias em embarcações/aeronaves arribadas, condenadas ou arrestadas) e não diferenciava a dispensa total (`art. 320`) do procedimento simplificado de trânsito de passagem (`art. 319`).",
+      "resolution": "Reconstituído fielmente o rol e o requisito cumulativo do `art. 320, caput e incisos I a IV`, estruturada tabela comparativa contrapondo dispensa de qualquer procedimento (`art. 320`), procedimento simplificado no trânsito de passagem quando fora da condição de manutenção a bordo (`art. 319, I a III`), remoção dentro da mesma Zona Primária (`art. 325, § 2º`) e remessas postais internacionais (`art. 352`), e atualizado o callout.",
+      "basis": "Decreto nº 6.759/2009, arts. 319, 320, 325, § 2º, e 352"
+    },
+    {
+      "id": "ADU-R03-MERMAID-TRIBUTOS-SERVICOS-SIMPLES",
+      "section_id": "regimes-aduaneiros-sec-03",
+      "severity": "alta",
+      "component": "content_markdown + callouts + mermaid_mindmap",
+      "defect": "Mapa Mermaid corrompido (`etapa_1[\"01 · '01 · 'Suspensão['Secex'\"]`, `etapa_2[\"02 · 'BK até 5 anos''\"]`) e com classes legadas; omissão de PIS/Pasep e Cofins internos na redução a zero do Drawback Integrado Isenção (`RA, art. 383, II`; `Lei nº 12.350/2010, art. 31`) e de seus prazos (solicitação com DI/NF não anterior a 2 anos e vigência de até 1 ano prorrogável até 2 anos — `Portaria SECEX nº 44/2020, arts. 59, § 1º, II, e 70`); ausência do Drawback de Serviços (`Lei nº 11.945/2009, art. 12-A`, incluído pela `Lei nº 14.440/2022` e atualizado pela `LC nº 216/2025`; `Portaria SECEX nº 44/2020, art. 2º-A`); indicação incorreta de que reparo/criação/cultivo/extrativismo seriam exclusivos da suspensão (aplicam-se também à isenção pelo `art. 393-B, I`); ausência da exceção de embalagens de transporte integrantes de industrialização (`Portaria SECEX nº 44/2020, arts. 3º, § 4º, e 49, § 4º`) e da regra atual do Simples Nacional (`Portaria SECEX nº 216/2022`: admitido como importador beneficiário, vedada aquisição interna de fornecedor optante); erro ortográfico ('in sua industrialização'); e ausência da transição da Reforma Tributária (`LC nº 214/2025, arts. 90 e 91`).",
+      "resolution": "Reconstruído o mapa Mermaid das 3 modalidades sem classes legadas; especificados todos os tributos suspensos/desonerados no Integrado Suspensão (inclusive AFRMM e Drawback de Serviços — `art. 12-A`) e no Integrado Isenção (`II` isento + alíquota zero de `IPI, PIS/Pasep, Cofins, PIS/Pasep-Importação e Cofins-Importação`), incluída tabela comparativa das 3 modalidades com competência (`DECEX/SECEX` vs. `RFB`), prazos, escopo de bens/serviços e transição para `IBS`/`CBS` (`LC nº 214/2025, arts. 90, 91, 542 e 544`), corrigidas as hipóteses de aplicação/vedação, subprodutos até 5% (`art. 401`), substituição fungível (`art. 402-A`), erro ortográfico e preservada a Súmula 569/STJ.",
+      "basis": "Decreto nº 6.759/2009, arts. 383 a 403; Lei nº 11.945/2009, arts. 12, 12-A e 14; Lei nº 12.350/2010, arts. 31 a 33; Lei nº 14.440/2022; LC nº 216/2025; Portaria SECEX nº 44/2020 compilada até Portaria SECEX nº 486/2026; LC nº 214/2025, arts. 90, 91, 542 e 544; Súmula 569/STJ"
+    },
+    {
+      "id": "ADU-R04-FORNECIMENTO-INTERNO-SOMENTE-SUSPENSAO",
+      "section_id": "regimes-aduaneiros-sec-04",
+      "severity": "alta",
+      "component": "content_markdown",
+      "defect": "Afirmava que o Drawback para Fornecimento ao Mercado Interno (licitação internacional) operaria 'sob os regimes de suspensão e isenção', contrariando expressamente o `art. 386-B` do Decreto nº 6.759/2009, o `art. 5º` da Lei nº 8.032/1990 e os `arts. 81 a 84` da Portaria SECEX nº 44/2020, que restringem essa operação atípica exclusivamente à modalidade suspensão e apenas à importação (vedada aquisição no mercado interno); além disso, apresentava 'Drawback Genérico' e 'Drawback sem Expectativa de Recebimento' como modalidades autônomas antigas sem contextualizar o regime vigente da Portaria SECEX nº 44/2020 (`art. 12` — discriminação genérica no ato de suspensão para produto sob encomenda singular ou > 900 insumos, vedado fracionamento pela Portaria SECEX nº 358/2024 — e absorção das operações sem cobertura cambial nas regras gerais) e omitia a transferência para outro regime e o tratamento dos insumos nacionais nos incidentes do `art. 37`.",
+      "resolution": "Corrigido o Drawback para Fornecimento ao Mercado Interno (exclusivamente modalidade suspensão e somente importação, validade até a data-limite do fornecimento), detalhado o Drawback para Embarcação (suspensão até 7 anos e isenção 1 + 1 ano, somente importação e sem fabricante intermediário — `arts. 76–80`), precisados o Drawback Intermediário (`arts. 386-A, II, e 393-B, II`), a discriminação genérica (`art. 12`) e os incidentes/encerramento (`RA, art. 390`; `Portaria SECEX nº 44/2020, arts. 37–45`, incluindo transferência para outro regime em até 30 dias e encerramento de ofício após 60 dias).",
+      "basis": "Decreto nº 6.759/2009, arts. 386-A, 386-B, 390 e 393-B; Portaria SECEX nº 44/2020 compilada, arts. 12, 37 a 45 e 76 a 84"
+    },
+    {
+      "id": "ADU-R04-ADMISSAO-TEMPORARIA-PRAZOS-EXTINCAO",
+      "section_id": "regimes-aduaneiros-sec-04",
+      "severity": "alta",
+      "component": "content_markdown + callouts + mermaid_mindmap",
+      "defect": "Afirmava no texto e no mapa Mermaid que o prazo da Admissão Temporária com Suspensão Total seria '6 meses + 6 meses' (quando a regra geral dos `arts. 307 e 361` do RA e dos `arts. 9º e 37` da IN RFB nº 1.600/2015 é até 1 ano — ou 1 a 5 anos por contrato — prorrogável até 5 anos no total, e excepcionalmente > 5 anos, sendo 6 + 6 meses exceção específica como embarcação no REB em local não alfandegado) e que na Utilização Econômica haveria apenas prorrogação 'por igual período (prazo do contrato + prazo do contrato)' (quando o `art. 374` autoriza prorrogação na medida da extensão do contrato de arrendamento operacional, aluguel ou empréstimo, respeitado o teto de 100 meses, inaplicável ao Repetro pelo `§ 3º`). Também dizia que a reexportação extinguiria o regime 'ainda que fora do prazo' sem explicitar que a extinção tempestiva exige providência na vigência (`art. 367`) e que fora do prazo incide a multa de 10% do Valor Aduaneiro (mínimo de R$ 500,00 — `arts. 361, § 1º, 370, I, e 709`), além de conter classes legadas no Mermaid.",
+      "resolution": "Corrigidos os prazos de Suspensão Total (regra geral de até 1 ano / até 5 anos, mais prazos especiais como 90/180 dias para veículo de brasileiro radicado no exterior — `art. 362` — e 6 + 6 meses apenas em hipóteses específicas) e de Utilização Econômica (prazo do contrato de arrendamento operacional, aluguel ou empréstimo, prorrogável na medida de sua extensão até 100 meses, `art. 374`, ressalvado o Repetro e registradas as dispensas do pagamento proporcional até 31/12/2040 no `art. 376, I`, o exaurimento em 04/10/2023 do `art. 376, II`, e a regra futura de `0,033%` ao dia para IBS/CBS na `LC nº 214/2025, art. 89`), precisadas as regras de extinção tempestiva vs. reexportação após intimação mediante multa de 10% (`arts. 367, 370 e 709`), atualizados os callouts e reconstruído o mapa Mermaid sem classes legadas.",
+      "basis": "Decreto nº 6.759/2009, arts. 353 a 379 e 709; Lei nº 10.833/2003, art. 72; IN RFB nº 1.600/2015, arts. 3º, 9º, 37 e 56; LC nº 214/2025, arts. 88 e 89"
+    }
+  ]
+}

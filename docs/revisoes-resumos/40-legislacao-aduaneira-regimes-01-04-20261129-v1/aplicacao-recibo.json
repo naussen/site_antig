@@ -1,0 +1,45 @@
+{
+  "status": "completed",
+  "steps": [
+    {
+      "op_id": "regimes-aduaneiros-sec-01",
+      "status": "confirmed",
+      "rowsAffected": 1,
+      "revision_after": "1f986dcf-d0ce-4cfa-90d0-3adf1f8a8c5b"
+    },
+    {
+      "op_id": "regimes-aduaneiros-sec-02",
+      "status": "confirmed",
+      "rowsAffected": 1,
+      "revision_after": "8d6031e0-1e63-4a59-9b88-6a07bc5d6fc3"
+    },
+    {
+      "op_id": "regimes-aduaneiros-sec-03",
+      "status": "confirmed",
+      "rowsAffected": 1,
+      "revision_after": "80352a1d-2e11-430d-b58f-ff2d5b65e11b"
+    },
+    {
+      "op_id": "regimes-aduaneiros-sec-04",
+      "status": "confirmed",
+      "rowsAffected": 1,
+      "revision_after": "8ec9ac97-7f4e-4cb9-88b6-36a7159162d1"
+    }
+  ],
+  "post": {
+    "ok": true,
+    "target": "saneado",
+    "expectedTopics": 5,
+    "expectedSections": 31,
+    "topics": {
+      "missing": [],
+      "extra": [],
+      "changed": []
+    },
+    "sections": {
+      "missing": [],
+      "extra": [],
+      "changed": []
+    }
+  }
+}

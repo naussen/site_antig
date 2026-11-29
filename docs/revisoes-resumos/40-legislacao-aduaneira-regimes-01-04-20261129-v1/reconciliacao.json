@@ -1,0 +1,254 @@
+{
+  "at": "2026-11-29T17:17:31.736Z",
+  "ok": true,
+  "target": "saneado",
+  "expectedTopics": 5,
+  "expectedSections": 31,
+  "topics": {
+    "missing": [],
+    "extra": [],
+    "changed": []
+  },
+  "sections": {
+    "missing": [],
+    "extra": [],
+    "changed": []
+  },
+  "topic1Jurisdicao5Preserved": true,
+  "topic2Tributos6Preserved": true,
+  "topic3Controle7Preserved": true,
+  "topic4Regimes0512Preserved": true,
+  "topic5Infracoes1Preserved": true,
+  "financas7Preserved": true,
+  "ethics20Preserved": true,
+  "bindingsPreserved": true,
+  "preserved_outside_scope_revision_ids": 27,
+  "updated_section_revisions": [
+    {
+      "section_id": "regimes-aduaneiros-sec-01",
+      "title": "Tipos de Regimes Aduaneiros",
+      "stable_key": "tipos-de-regimes-aduaneiros",
+      "content_unit_id": "bddf9971-95a2-4ecc-b440-548b7cc27440",
+      "previous_revision_id": "012b8683-f29f-4e17-a250-c19fc50c13f4",
+      "current_revision_id": "1f986dcf-d0ce-4cfa-90d0-3adf1f8a8c5b",
+      "content_sha256": "ec15f25f2f47a00c1f6756644d269d698c2633dc43aa6d5cce528ccd54635380"
+    },
+    {
+      "section_id": "regimes-aduaneiros-sec-02",
+      "title": "Mercadorias Dispensadas de Procedimento de Trânsito",
+      "stable_key": "mercadorias-dispensadas-de-procedimento-de-transito",
+      "content_unit_id": "581ab08e-a0b0-457e-a522-46cd1c88212e",
+      "previous_revision_id": "4e8b5b47-13e7-44fe-b48b-44c092377c42",
+      "current_revision_id": "8d6031e0-1e63-4a59-9b88-6a07bc5d6fc3",
+      "content_sha256": "9ce1f0d29d3508be491ae8f887ece7c79e5c769207cbf69483b40673d626ba53"
+    },
+    {
+      "section_id": "regimes-aduaneiros-sec-03",
+      "title": "Drawback",
+      "stable_key": "drawback",
+      "content_unit_id": "082feb6f-0f10-4f16-ab20-1d349dacc58b",
+      "previous_revision_id": "41b0f85a-49eb-491f-a8aa-bfe3d02bd11e",
+      "current_revision_id": "80352a1d-2e11-430d-b58f-ff2d5b65e11b",
+      "content_sha256": "ba0c6879a0f504700bf2298250c54fae5469f12893ad0643ec67b18fe11fae94"
+    },
+    {
+      "section_id": "regimes-aduaneiros-sec-04",
+      "title": "Operações Especiais de Drawback",
+      "stable_key": "operacoes-especiais-de-drawback",
+      "content_unit_id": "22c8e4e9-0f85-4f8e-a077-34e7dff9eca3",
+      "previous_revision_id": "b44e497a-7cd4-4642-9155-356468683091",
+      "current_revision_id": "8ec9ac97-7f4e-4cb9-88b6-36a7159162d1",
+      "content_sha256": "d4a753a6e9f3ecfdd40582b5d61c82642a2f8287bc0b98626e7b6767393a0b1a"
+    }
+  ],
+  "all_31_revisions": [
+    {
+      "section_id": "controle-aduaneiro-de-mercadorias-sec-01",
+      "topic_id": "controle-aduaneiro-de-mercadorias",
+      "current_revision_id": "40082ccb-4fea-4d5c-83cf-8ec8cc95a3c4",
+      "content_sha256": "0cf21c2b1c73884bacfadb568508d2f06e29541135750e0fc897e3fce26f3d98"
+    },
+    {
+      "section_id": "controle-aduaneiro-de-mercadorias-sec-02",
+      "topic_id": "controle-aduaneiro-de-mercadorias",
+      "current_revision_id": "fcd7b5b4-d4f0-494a-8daa-eae394c63d78",
+      "content_sha256": "e8c12308764206ccdd47391ccfebbbdd894bae732e87479c480ca910aa311d49"
+    },
+    {
+      "section_id": "controle-aduaneiro-de-mercadorias-sec-03",
+      "topic_id": "controle-aduaneiro-de-mercadorias",
+      "current_revision_id": "13f9fe2c-77f7-4d33-9fd6-c9125eff184e",
+      "content_sha256": "6af6c5059e3703eb7a06442f30757935aeaf4f5d7c445b10de11eed90890eef0"
+    },
+    {
+      "section_id": "controle-aduaneiro-de-mercadorias-sec-04",
+      "topic_id": "controle-aduaneiro-de-mercadorias",
+      "current_revision_id": "97297c0f-55c3-408a-b2dc-28a2bccba5b0",
+      "content_sha256": "1bfc3852beac0c8e1fd6d51bcaac73d85b7dfc6a17a9db88de1bd9bac2a51249"
+    },
+    {
+      "section_id": "controle-aduaneiro-de-mercadorias-sec-05",
+      "topic_id": "controle-aduaneiro-de-mercadorias",
+      "current_revision_id": "60767d9b-4232-4a0a-9d68-ffb75d317487",
+      "content_sha256": "ddd5289cc8ef8a40d4f9d1d8f3db68711601748704ea65f407cb9bc98ae30030"
+    },
+    {
+      "section_id": "controle-aduaneiro-de-mercadorias-sec-06",
+      "topic_id": "controle-aduaneiro-de-mercadorias",
+      "current_revision_id": "4ca13550-f811-442e-9279-8ca2422f2288",
+      "content_sha256": "ed85cab748abbaf2ff4205ce3e95237bdcbc406137efe4e197c582c3a1d063e4"
+    },
+    {
+      "section_id": "controle-aduaneiro-de-mercadorias-sec-07",
+      "topic_id": "controle-aduaneiro-de-mercadorias",
+      "current_revision_id": "1671d1d5-52b8-48a5-92ef-401f643f80fd",
+      "content_sha256": "496ca5bc28cd458bdf53e1f3d81864132885d113d6b312a009d4f67e6db83c3f"
+    },
+    {
+      "section_id": "infracoes-e-penalidades-aduaneiras-sec-01",
+      "topic_id": "infracoes-e-penalidades-aduaneiras",
+      "current_revision_id": "9fd241dd-804a-4342-b661-7b55e8f08aea",
+      "content_sha256": "0e1a4cab03a3afba369b7a4ca5e95101dd3db02cb53fe4b2dd6c1a14c2776428"
+    },
+    {
+      "section_id": "jurisdicao-aduaneira-sec-01",
+      "topic_id": "jurisdicao-aduaneira",
+      "current_revision_id": "2b41dcb4-0f87-4f71-9184-aa1324c7cc8c",
+      "content_sha256": "1eac635489c043356f1ddec626e9a72fceef945a66fdde2ce6c49ab987ac8273"
+    },
+    {
+      "section_id": "jurisdicao-aduaneira-sec-02",
+      "topic_id": "jurisdicao-aduaneira",
+      "current_revision_id": "9e14f5c0-6045-4ff0-8fab-ec9fd2298335",
+      "content_sha256": "67eb979cdc0274e072f0006320570e378b19c942104f2a11ba996f5885977517"
+    },
+    {
+      "section_id": "jurisdicao-aduaneira-sec-03",
+      "topic_id": "jurisdicao-aduaneira",
+      "current_revision_id": "ad6a6d16-be25-409a-95f7-e819ae969c59",
+      "content_sha256": "4a6336af4ee602f815d9531de18fa2892ff06fd2b1ac7235d3639b10affa71b4"
+    },
+    {
+      "section_id": "jurisdicao-aduaneira-sec-04",
+      "topic_id": "jurisdicao-aduaneira",
+      "current_revision_id": "bcf80c15-664e-45ca-931c-5cde74cd6007",
+      "content_sha256": "3bfa6431aad92aeb4b2400fe8303c7099eca6bc49b2282bb905bed9363b03a36"
+    },
+    {
+      "section_id": "jurisdicao-aduaneira-sec-05",
+      "topic_id": "jurisdicao-aduaneira",
+      "current_revision_id": "df8835a9-f7f5-435d-a7da-46e49502156f",
+      "content_sha256": "d7446a8268415af06760c22302057fd79fef2bd2b1f74cf1e0371aea5276b76c"
+    },
+    {
+      "section_id": "regimes-aduaneiros-sec-01",
+      "topic_id": "regimes-aduaneiros",
+      "current_revision_id": "1f986dcf-d0ce-4cfa-90d0-3adf1f8a8c5b",
+      "content_sha256": "ec15f25f2f47a00c1f6756644d269d698c2633dc43aa6d5cce528ccd54635380"
+    },
+    {
+      "section_id": "regimes-aduaneiros-sec-02",
+      "topic_id": "regimes-aduaneiros",
+      "current_revision_id": "8d6031e0-1e63-4a59-9b88-6a07bc5d6fc3",
+      "content_sha256": "9ce1f0d29d3508be491ae8f887ece7c79e5c769207cbf69483b40673d626ba53"
+    },
+    {
+      "section_id": "regimes-aduaneiros-sec-03",
+      "topic_id": "regimes-aduaneiros",
+      "current_revision_id": "80352a1d-2e11-430d-b58f-ff2d5b65e11b",
+      "content_sha256": "ba0c6879a0f504700bf2298250c54fae5469f12893ad0643ec67b18fe11fae94"
+    },
+    {
+      "section_id": "regimes-aduaneiros-sec-04",
+      "topic_id": "regimes-aduaneiros",
+      "current_revision_id": "8ec9ac97-7f4e-4cb9-88b6-36a7159162d1",
+      "content_sha256": "d4a753a6e9f3ecfdd40582b5d61c82642a2f8287bc0b98626e7b6767393a0b1a"
+    },
+    {
+      "section_id": "regimes-aduaneiros-sec-05",
+      "topic_id": "regimes-aduaneiros",
+      "current_revision_id": "bd2b326f-96d0-42b7-b8df-9d4452e94536",
+      "content_sha256": "efaa5ac9675dcd0199d81b4a0fe343c8534c735aebd77e946aa81c8e1eb71f2a"
+    },
+    {
+      "section_id": "regimes-aduaneiros-sec-06",
+      "topic_id": "regimes-aduaneiros",
+      "current_revision_id": "fa42f107-366b-4033-aea8-8dbeba1a87f6",
+      "content_sha256": "082df41943d8f1e2e11266a66bbbc01911148ff39febc0168f02afd5af2f0e0f"
+    },
+    {
+      "section_id": "regimes-aduaneiros-sec-07",
+      "topic_id": "regimes-aduaneiros",
+      "current_revision_id": "3b366781-ddb7-49f9-994b-0d9b65606f16",
+      "content_sha256": "b07a57dd5a6484f638cf0ed567f352e42eae6d7d43f9838a076216df9a8d94b8"
+    },
+    {
+      "section_id": "regimes-aduaneiros-sec-08",
+      "topic_id": "regimes-aduaneiros",
+      "current_revision_id": "c879f013-0813-4e66-b649-76b6d73c8421",
+      "content_sha256": "1b8b5517f83d51f924f92341fb63c224af2643c5eac7971d954de761854641df"
+    },
+    {
+      "section_id": "regimes-aduaneiros-sec-09",
+      "topic_id": "regimes-aduaneiros",
+      "current_revision_id": "fb394511-5241-4990-99fd-2b5c7606b6c2",
+      "content_sha256": "2bfc7b8274018a40064c73c31ef5aea0ab246c1b65d94b0eac66e464901a9aa3"
+    },
+    {
+      "section_id": "regimes-aduaneiros-sec-10",
+      "topic_id": "regimes-aduaneiros",
+      "current_revision_id": "b8c15539-93bb-4ffb-bc05-b9e9d04a8c96",
+      "content_sha256": "a639c9005f7f34894992c7cfd13415748f95c9508872cd5b049d46577c776797"
+    },
+    {
+      "section_id": "regimes-aduaneiros-sec-11",
+      "topic_id": "regimes-aduaneiros",
+      "current_revision_id": "d32f8540-ff57-4351-9a51-e43546ed7ace",
+      "content_sha256": "51a57c819de69fd5000b9540fc104e7ad2e139fe8ca615e8b3200d68248d1362"
+    },
+    {
+      "section_id": "regimes-aduaneiros-sec-12",
+      "topic_id": "regimes-aduaneiros",
+      "current_revision_id": "4d623348-03e5-4ecc-bd11-6e1741adffae",
+      "content_sha256": "33c3ac97429eef82a88a01824871e33bf5b2f8d4d6ccb58fd3351acfbd85d6a9"
+    },
+    {
+      "section_id": "tributos-incidentes-no-comercio-exterior-sec-01",
+      "topic_id": "tributos-incidentes-no-comercio-exterior",
+      "current_revision_id": "8f7e4f46-ac22-43e8-b77c-505f51ff6aed",
+      "content_sha256": "939627c44ec864ab2f0325a4fc220d0583e63862b6f96b6c9b494dee6238ca8a"
+    },
+    {
+      "section_id": "tributos-incidentes-no-comercio-exterior-sec-02",
+      "topic_id": "tributos-incidentes-no-comercio-exterior",
+      "current_revision_id": "17c3c5d1-4c14-4fed-86ef-8cfa46e7e353",
+      "content_sha256": "f49cbd810052f5bf0013586fd626f001b7869587c6a123521cc3f3f959986544"
+    },
+    {
+      "section_id": "tributos-incidentes-no-comercio-exterior-sec-03",
+      "topic_id": "tributos-incidentes-no-comercio-exterior",
+      "current_revision_id": "f9f69210-2bc8-4e7b-be88-f24d65bd13cd",
+      "content_sha256": "e4b37018d44b3f0f2338528de01c1fcbb31b11af1951c85efa6090df20c283d1"
+    },
+    {
+      "section_id": "tributos-incidentes-no-comercio-exterior-sec-04",
+      "topic_id": "tributos-incidentes-no-comercio-exterior",
+      "current_revision_id": "783b655a-e50a-4142-b38d-0d6094213ab3",
+      "content_sha256": "d82fa9e8edecf7bca809956e12cee0121e629ddf7ab91aba882c4c62af5d9c94"
+    },
+    {
+      "section_id": "tributos-incidentes-no-comercio-exterior-sec-05",
+      "topic_id": "tributos-incidentes-no-comercio-exterior",
+      "current_revision_id": "234be1f0-9b22-4c1b-911b-d56587fdcba3",
+      "content_sha256": "99a8b720fc42b7c96fb8520d7f02f381b3af935685493301adc1bb3518d5be05"
+    },
+    {
+      "section_id": "tributos-incidentes-no-comercio-exterior-sec-06",
+      "topic_id": "tributos-incidentes-no-comercio-exterior",
+      "current_revision_id": "f087ac35-a1d4-4862-967a-e1f889ea2fc6",
+      "content_sha256": "6c6851044aeac85e2f20e22f065da0664c7e3f9be35af5daa57b92a26ed0ad55"
+    }
+  ],
+  "after_regimes_01_04_sha256": "fbe0691ab1e1e608f591dc829cdeb609a1921551fa68a5401dfe40de165878da",
+  "full_discipline_sha256": "f3bb817193edfa30da6691ed7a0bd2c1b4a5eedbcc3c77f9060a198a3cb5c100"
+}

@@ -14,9 +14,9 @@
   "active_sections": 2053,
   "empty_disciplines": 20,
   "aduaneira": {
-    "published_sections": 18,
+    "published_sections": 22,
     "total_sections": 31,
-    "unreviewed_sections": 13,
+    "unreviewed_sections": 9,
     "pending_findings": [],
     "resolved_findings": [
       "ADU-06-CF-NOVENTENA",
@@ -32,8 +32,14 @@
       "controle-aduaneiro-de-mercadorias-sec-06": "4ca13550-f811-442e-9279-8ca2422f2288",
       "controle-aduaneiro-de-mercadorias-sec-07": "1671d1d5-52b8-48a5-92ef-401f643f80fd"
     },
-    "full_discipline_sha256": "f83a819ad43b6446b80344250149013dd96a7322f060f3a34fd68a70ad2fc2e4",
-    "next_scope": "regimes-aduaneiros-sec-01 a sec-04; não iniciado"
+    "full_discipline_sha256": "f3bb817193edfa30da6691ed7a0bd2c1b4a5eedbcc3c77f9060a198a3cb5c100",
+    "next_scope": "regimes-aduaneiros-sec-05 a sec-08; não iniciado",
+    "regimes_01_04_revisions": {
+      "regimes-aduaneiros-sec-01": "1f986dcf-d0ce-4cfa-90d0-3adf1f8a8c5b",
+      "regimes-aduaneiros-sec-02": "8d6031e0-1e63-4a59-9b88-6a07bc5d6fc3",
+      "regimes-aduaneiros-sec-03": "80352a1d-2e11-430d-b58f-ff2d5b65e11b",
+      "regimes-aduaneiros-sec-04": "8ec9ac97-7f4e-4cb9-88b6-36a7159162d1"
+    }
   },
   "penal_especial": {
     "read_sections": 28,
@@ -583,7 +589,7 @@
         "empty_topics": 0
       },
       "evidence_file": "40-legislacao-aduaneira.md",
-      "evidence_sha256": "18389438f55cddd56140acc2465f4cf6618beb8908a04794ea1591bf425b3713",
+      "evidence_sha256": "87a1b2e137b04c58a3ebd3576c38afcbc228ae16dc9358e1ccfe68ced9fbaf22",
       "individual_report_exists": true
     },
     {

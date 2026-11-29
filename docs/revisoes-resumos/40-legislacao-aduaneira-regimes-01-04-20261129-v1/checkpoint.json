@@ -1,0 +1,129 @@
+{
+  "date": "2026-11-29",
+  "sources_checked_on": "2026-11-29",
+  "status": "revisado_publicado_reconciliado_parcial",
+  "discipline": "Legislação Aduaneira",
+  "report": "40-legislacao-aduaneira.md",
+  "topic_id": "regimes-aduaneiros",
+  "topic_title": "Regimes Aduaneiros",
+  "reviewed_sections": [
+    "regimes-aduaneiros-sec-01",
+    "regimes-aduaneiros-sec-02",
+    "regimes-aduaneiros-sec-03",
+    "regimes-aduaneiros-sec-04"
+  ],
+  "changed_sections": [
+    "regimes-aduaneiros-sec-01",
+    "regimes-aduaneiros-sec-02",
+    "regimes-aduaneiros-sec-03",
+    "regimes-aduaneiros-sec-04"
+  ],
+  "unchanged_reviewed_sections": [],
+  "remaining_in_topic": [
+    "regimes-aduaneiros-sec-05",
+    "regimes-aduaneiros-sec-06",
+    "regimes-aduaneiros-sec-07",
+    "regimes-aduaneiros-sec-08",
+    "regimes-aduaneiros-sec-09",
+    "regimes-aduaneiros-sec-10",
+    "regimes-aduaneiros-sec-11",
+    "regimes-aduaneiros-sec-12"
+  ],
+  "topic_complete": false,
+  "components": {
+    "texts_reviewed": 4,
+    "texts_changed": 4,
+    "callouts_reviewed_original": 10,
+    "callouts_total_final": 10,
+    "callouts_changed": 10,
+    "maps_reviewed": 3,
+    "maps_changed": 3,
+    "tables_reviewed_original": 1,
+    "tables_total_final": 3,
+    "tables_changed": 3,
+    "formulas_reviewed": 0,
+    "formulas_changed": 0,
+    "mnemonics_reviewed": 0,
+    "mnemonics_changed": 0,
+    "quant_charts_reviewed": 0,
+    "flashcards": 0
+  },
+  "manifest_sha256": "b8f7d249d4578891f33f286864a44e8386fb1eb2fa66dc1690eafde6373f4036",
+  "after_regimes_01_04_sha256": "fbe0691ab1e1e608f591dc829cdeb609a1921551fa68a5401dfe40de165878da",
+  "full_discipline_sha256": "f3bb817193edfa30da6691ed7a0bd2c1b4a5eedbcc3c77f9060a198a3cb5c100",
+  "revisions": [
+    {
+      "section_id": "regimes-aduaneiros-sec-01",
+      "title": "Tipos de Regimes Aduaneiros",
+      "stable_key": "tipos-de-regimes-aduaneiros",
+      "content_unit_id": "bddf9971-95a2-4ecc-b440-548b7cc27440",
+      "previous_revision_id": "012b8683-f29f-4e17-a250-c19fc50c13f4",
+      "current_revision_id": "1f986dcf-d0ce-4cfa-90d0-3adf1f8a8c5b",
+      "content_sha256": "ec15f25f2f47a00c1f6756644d269d698c2633dc43aa6d5cce528ccd54635380"
+    },
+    {
+      "section_id": "regimes-aduaneiros-sec-02",
+      "title": "Mercadorias Dispensadas de Procedimento de Trânsito",
+      "stable_key": "mercadorias-dispensadas-de-procedimento-de-transito",
+      "content_unit_id": "581ab08e-a0b0-457e-a522-46cd1c88212e",
+      "previous_revision_id": "4e8b5b47-13e7-44fe-b48b-44c092377c42",
+      "current_revision_id": "8d6031e0-1e63-4a59-9b88-6a07bc5d6fc3",
+      "content_sha256": "9ce1f0d29d3508be491ae8f887ece7c79e5c769207cbf69483b40673d626ba53"
+    },
+    {
+      "section_id": "regimes-aduaneiros-sec-03",
+      "title": "Drawback",
+      "stable_key": "drawback",
+      "content_unit_id": "082feb6f-0f10-4f16-ab20-1d349dacc58b",
+      "previous_revision_id": "41b0f85a-49eb-491f-a8aa-bfe3d02bd11e",
+      "current_revision_id": "80352a1d-2e11-430d-b58f-ff2d5b65e11b",
+      "content_sha256": "ba0c6879a0f504700bf2298250c54fae5469f12893ad0643ec67b18fe11fae94"
+    },
+    {
+      "section_id": "regimes-aduaneiros-sec-04",
+      "title": "Operações Especiais de Drawback",
+      "stable_key": "operacoes-especiais-de-drawback",
+      "content_unit_id": "22c8e4e9-0f85-4f8e-a077-34e7dff9eca3",
+      "previous_revision_id": "b44e497a-7cd4-4642-9155-356468683091",
+      "current_revision_id": "8ec9ac97-7f4e-4cb9-88b6-36a7159162d1",
+      "content_sha256": "d4a753a6e9f3ecfdd40582b5d61c82642a2f8287bc0b98626e7b6767393a0b1a"
+    }
+  ],
+  "preserved_outside_scope_revision_ids": 27,
+  "topic1_jurisdicao_5_preserved": true,
+  "topic2_tributos_6_preserved": true,
+  "topic3_controle_7_preserved": true,
+  "financas7_contents_and_revisions_preserved": true,
+  "financas_report_sha256": "0883f25aaf8fc3f731f94786ac4f25a138be2a01eeeac007962a0e03293979ea",
+  "ethics20_contents_and_revisions_preserved": true,
+  "ethics_report_sha256": "60b7d2d035a5734a01457ef5a1778fbf0e6bbc0ca9f3bda3399663af72d5881b",
+  "bindings_preserved": true,
+  "dry_run_sections": 12,
+  "scope_review_sections": 4,
+  "validation": {
+    "content_tests_passed_reused": 44,
+    "malicious_mermaid_rejected": 4,
+    "negative_cas_rows": 0,
+    "visual_combinations_effective": 24,
+    "zoom_overlay": 18,
+    "reconciled": true
+  },
+  "application": "quatro CAS sequenciais existentes por identidade/revisão esperada (createStore.cas + apply) com pré-imagem integral de 31 seções, preflight final, diário sincronizado (aplicacao.jsonl) e reconciliação independente; não constitui transação única entre as quatro seções",
+  "active_version": "regimes-01-04-20261129-v1",
+  "application_changes": false,
+  "student_check": "dispensado; visual local não é smoke autenticado",
+  "cumulative_reviewed": 22,
+  "total_active_sections": 31,
+  "remaining_unreviewed": [
+    "regimes-aduaneiros (seções 05–12: 8 seções)",
+    "infracoes-e-penalidades-aduaneiras (1 seção)"
+  ],
+  "discipline_complete": false,
+  "queue_status": "[~] parcial (22/31 seções revisadas/publicadas/reconciliadas; Tópicos 1, 2 e 3 completos: 5/5 + 6/6 + 7/7; Tópico 4 em 4/12; restam 9 seções nos Tópicos 4 e 5)",
+  "queue_counts": {
+    "accepted": 26,
+    "partial": 23,
+    "not_started": 5
+  },
+  "stop": true
+}
