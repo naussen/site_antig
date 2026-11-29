@@ -17,10 +17,13 @@
     "published_sections": 11,
     "total_sections": 31,
     "unreviewed_sections": 20,
-    "pending_findings": [
+    "pending_findings": [],
+    "resolved_findings": [
       "ADU-06-CF-NOVENTENA",
       "ADU-06-GAS-VIGENCIA"
-    ]
+    ],
+    "current_sec06_revision_id": "f087ac35-a1d4-4862-967a-e1f889ea2fc6",
+    "next_scope": "controle-aduaneiro-de-mercadorias-sec-01 a sec-04; não iniciado"
   },
   "penal_especial": {
     "read_sections": 28,
@@ -570,7 +573,7 @@
         "empty_topics": 0
       },
       "evidence_file": "40-legislacao-aduaneira.md",
-      "evidence_sha256": "d3e2ba24a391e65bfdc539fc0aab196ad6354656c717a73035d8822dfcda29e0",
+      "evidence_sha256": "5f4c249c840cd64462f2005240b6b95aaa8a777f29b518db900a1aec990ae584",
       "individual_report_exists": true
     },
     {
@@ -764,5 +767,20 @@
   ],
   "current_revision_id_matches": 427,
   "individual_reports": 49,
-  "queued_snapshots_without_individual_reports": 5
+  "queued_snapshots_without_individual_reports": 5,
+  "complemento06_independent_verification": {
+    "checked_at": "2026-11-29T00:00:41.452Z",
+    "database_writes": 0,
+    "proposal_matches": true,
+    "current_revision_id": "f087ac35-a1d4-4862-967a-e1f889ea2fc6",
+    "other_sections_preserved": 30,
+    "financas_preserved": 7,
+    "ethics_preserved": 20,
+    "deploy": {
+      "id": "6b0b6801060d0fef6ccb44fa",
+      "state": "ready",
+      "commit": "067c7d963dc8735c1ce93cdbea5d011089ab4091"
+    },
+    "content_sha256": "6c6851044aeac85e2f20e22f065da0664c7e3f9be35af5daa57b92a26ed0ad55"
+  }
 }
