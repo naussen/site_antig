@@ -1,0 +1,129 @@
+{
+  "checked_on": "2026-11-28",
+  "batch": "controle-01-04-20261128-v1",
+  "discipline": "Legislação Aduaneira",
+  "topic_id": "controle-aduaneiro-de-mercadorias",
+  "scope_sections": [
+    "controle-aduaneiro-de-mercadorias-sec-01",
+    "controle-aduaneiro-de-mercadorias-sec-02",
+    "controle-aduaneiro-de-mercadorias-sec-03",
+    "controle-aduaneiro-de-mercadorias-sec-04"
+  ],
+  "sources": [
+    {
+      "id": "CF-1988-PLANALTO",
+      "norma": "Constituição da República Federativa do Brasil de 1988",
+      "dispositivos_conferidos": "Arts. 144, § 1º, III, e 237; ADCT art. 125",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "http_status": 200,
+      "checked_on": "2026-11-28"
+    },
+    {
+      "id": "DECRETO-6759-2009-PLANALTO",
+      "norma": "Decreto nº 6.759, de 5 de fevereiro de 2009 (Regulamento Aduaneiro consolidado)",
+      "dispositivos_conferidos": "Arts. 155–160, 542–579-A, 642–645, 683 e 728, VIII, 'e'",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d6759.htm",
+      "http_status": 200,
+      "checked_on": "2026-11-28"
+    },
+    {
+      "id": "DL-37-1966-PLANALTO",
+      "norma": "Decreto-Lei nº 37, de 18 de novembro de 1966 (consolidado até LC nº 214/2025 e LC nº 227/2026)",
+      "dispositivos_conferidos": "Arts. 44 a 52, 102, §§ 1º e 2º, e 165, caput",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0037.htm",
+      "http_status": 200,
+      "checked_on": "2026-11-28"
+    },
+    {
+      "id": "DL-1455-1976-PLANALTO",
+      "norma": "Decreto-Lei nº 1.455, de 7 de abril de 1976",
+      "dispositivos_conferidos": "Arts. 23, II e III, 34, § 3º, e 39",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del1455.htm",
+      "http_status": 200,
+      "checked_on": "2026-11-28"
+    },
+    {
+      "id": "LEI-10593-2002-PLANALTO",
+      "norma": "Lei nº 10.593, de 6 de dezembro de 2002 (Carreira Tributária e Aduaneira da RFB)",
+      "dispositivos_conferidos": "Art. 6º, I, II e § 2º",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10593.htm",
+      "http_status": 200,
+      "checked_on": "2026-11-28"
+    },
+    {
+      "id": "LEI-10833-2003-PLANALTO",
+      "norma": "Lei nº 10.833, de 29 de dezembro de 2003",
+      "dispositivos_conferidos": "Arts. 68, 70 e 77",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.833.htm",
+      "http_status": 200,
+      "checked_on": "2026-11-28"
+    },
+    {
+      "id": "DECRETO-56435-1965-CVRD",
+      "norma": "Decreto nº 56.435, de 8 de junho de 1965 (Convenção de Viena sobre Relações Diplomáticas)",
+      "dispositivos_conferidos": "Artigos 27, § 3º (inviolabilidade absoluta da mala diplomática), e 36, § 2º (bagagem diplomática)",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto/antigos/d56435.htm",
+      "http_status": 200,
+      "checked_on": "2026-11-28"
+    },
+    {
+      "id": "DECRETO-61078-1967-CVRC",
+      "norma": "Decreto nº 61.078, de 26 de julho de 1967 (Convenção de Viena sobre Relações Consulares)",
+      "dispositivos_conferidos": "Artigos 35, § 3º (inviolabilidade relativa da mala consular: pedido de abertura na presença de representante autorizado ou devolução à origem), e 50, § 3º (bagagem consular)",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto/d61078.htm",
+      "http_status": 200,
+      "checked_on": "2026-11-28"
+    },
+    {
+      "id": "RFB-MANUAL-CONTROLE-E-TIPOS",
+      "norma": "RFB — Manual de Despacho de Importação — Controle Aduaneiro e Tipos de Declaração",
+      "dispositivos_conferidos": "Controle aduaneiro (CF art. 237) e tipos de declaração no e fora do Siscomex",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/manuais/despacho-de-importacao/topicos-1/conceitos-e-definicoes/tipos-de-declaracao-de-importacao",
+      "http_status": 200,
+      "checked_on": "2026-11-28"
+    },
+    {
+      "id": "RFB-MANUAL-DUIMP-MIGRACAO-E-RTC",
+      "norma": "RFB — Manual de Despacho de Importação — Migração DI para Duimp (Portaria Coana nº 165/2024) e Reforma Tributária na Duimp (atualizado out./2026)",
+      "dispositivos_conferidos": "Portaria Coana nº 165/2024, art. 15 e art. 16, §§ 2º e 3º; campos CBS/IBS na Duimp sem recolhimento em 2026",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/manuais/despacho-de-importacao/sistemas/duimp/migracao-da-di-para-duimp",
+      "http_status": 200,
+      "checked_on": "2026-11-28"
+    },
+    {
+      "id": "RFB-MANUAL-DOCUMENTOS-INSTRUTIVOS",
+      "norma": "RFB — Manual de Despacho de Importação — Documentos Instrutivos, Fatura Comercial, Romaneio e Prova de Origem (atualizado abr.–set./2026)",
+      "dispositivos_conferidos": "IN SRF nº 680/2006, arts. 18, 19 e 19-A; anexação eletrônica em dossiê digital; autodeclaração de origem ACE 18 em 2026",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/manuais/despacho-de-importacao/topicos-1/despacho-de-importacao/documentos-instrutivos-do-despacho/consideracoes-gerais",
+      "http_status": 200,
+      "checked_on": "2026-11-28"
+    },
+    {
+      "id": "RFB-MANUAL-VERIFICACAO-PREVIA-PARAMETRIZACAO-DISTRIBUICAO",
+      "norma": "RFB — Manual de Despacho de Importação — Verificação Prévia, Parametrização e Distribuição (atualizado 21/10/2026)",
+      "dispositivos_conferidos": "IN SRF nº 680/2006, arts. 10, 21, 25, § 1º, 30 e 49; Canal Único da Duimp; quebra de jurisdição (NE Coana nº 4/2018) e prioridade OEA (NE Coana nº 5/2017)",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/manuais/despacho-de-importacao/topicos-1/despacho-de-importacao/etapas-do-despacho-aduaneiro-de-importacao/parametricao",
+      "http_status": 200,
+      "checked_on": "2026-11-28"
+    },
+    {
+      "id": "RFB-MANUAL-CONFERENCIA-E-INTERRUPCAO",
+      "norma": "RFB — Manual de Despacho de Importação — Conferência Aduaneira, Exame Documental e Interrupção do Despacho (atualizado 20/10/2026)",
+      "dispositivos_conferidos": "IN SRF nº 680/2006, arts. 24 a 50; IN RFB nº 1.986/2020, art. 11 (interrupção até 60 dias prorrogável por igual período em procedimento especial)",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/manuais/despacho-de-importacao/topicos-1/despacho-de-importacao/etapas-do-despacho-aduaneiro-de-importacao/conferencia-aduaneira/interrupcao-do-despacho-de-importacao",
+      "http_status": 200,
+      "checked_on": "2026-11-28"
+    },
+    {
+      "id": "RFB-MANUAL-DESEMBARACO-E-CANCELAMENTO",
+      "norma": "RFB — Manual de Despacho de Importação — Desembaraço Aduaneiro (atualizado 22/10/2026) e Cancelamento de Duimp/DI",
+      "dispositivos_conferidos": "IN SRF nº 680/2006, arts. 47, 48, 48-A, 50, 61, § 4º, e 63; Portaria MF nº 389/1976; Portaria Coana nº 165/2024, art. 15",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/manuais/despacho-de-importacao/topicos-1/despacho-de-importacao/etapas-do-despacho-aduaneiro-de-importacao/desembaraco-aduaneiro",
+      "http_status": 200,
+      "checked_on": "2026-11-28"
+    }
+  ],
+  "limits": [
+    "O texto consolidado integral da IN SRF nº 680/2006 e da Portaria Coana nº 165/2024 reside no SIJUT2 dinâmico; seus dispositivos pertinentes (arts. 2º, 10, 18, 19-A, 21, 24, 25, 30, 47, 48, 48-A, 49, 61 e 63 da IN SRF nº 680/2006; arts. 15 e 16 da Portaria Coana nº 165/2024; art. 11 da IN RFB nº 1.986/2020) foram confrontados diretamente nas páginas oficiais atualizadas em 2026 do Manual de Despacho de Importação da RFB (HTTP 200) e nos artigos correspondentes do Decreto nº 6.759/2009 e do DL nº 37/1966 no Planalto."
+  ]
+}

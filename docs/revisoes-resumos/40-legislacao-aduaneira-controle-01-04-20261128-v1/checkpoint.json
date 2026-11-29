@@ -1,0 +1,114 @@
+{
+  "date": "2026-11-28",
+  "sources_checked_on": "2026-11-28",
+  "status": "revisado_publicado_reconciliado_parcial",
+  "discipline": "Legislação Aduaneira",
+  "report": "40-legislacao-aduaneira.md",
+  "topic_id": "controle-aduaneiro-de-mercadorias",
+  "topic_title": "Controle Aduaneiro de Mercadorias",
+  "reviewed_sections": [
+    "controle-aduaneiro-de-mercadorias-sec-01",
+    "controle-aduaneiro-de-mercadorias-sec-02",
+    "controle-aduaneiro-de-mercadorias-sec-03",
+    "controle-aduaneiro-de-mercadorias-sec-04"
+  ],
+  "changed_sections": [
+    "controle-aduaneiro-de-mercadorias-sec-01",
+    "controle-aduaneiro-de-mercadorias-sec-02",
+    "controle-aduaneiro-de-mercadorias-sec-03",
+    "controle-aduaneiro-de-mercadorias-sec-04"
+  ],
+  "unchanged_reviewed_sections": [],
+  "remaining_in_topic": [
+    "controle-aduaneiro-de-mercadorias-sec-05",
+    "controle-aduaneiro-de-mercadorias-sec-06",
+    "controle-aduaneiro-de-mercadorias-sec-07"
+  ],
+  "topic_complete": false,
+  "components": {
+    "texts_reviewed": 4,
+    "texts_changed": 4,
+    "callouts_reviewed": 6,
+    "callouts_changed": 6,
+    "maps_reviewed": 3,
+    "maps_changed": 3,
+    "tables_reviewed": 1,
+    "tables_changed": 1,
+    "formulas_reviewed": 0,
+    "formulas_changed": 0,
+    "mnemonics_reviewed": 0,
+    "mnemonics_changed": 0,
+    "quant_charts_reviewed": 0,
+    "flashcards": 0
+  },
+  "manifest_sha256": "1e1e30904a059ee37e82f35cbc09a30cb7d99e1cc8ee9ba8baa0cdcb25d1f03f",
+  "after_controle_01_04_sha256": "c0abdc04239ecd110fe1acbef0744b641d5d69c4cf1d5668bdf8e8c24b1a8ed6",
+  "full_discipline_sha256": "11d094cd5f3bb5df4feef1899b3e07ae3156fa2dae0f5b09ba498d8bec36e50b",
+  "revisions": [
+    {
+      "section_id": "controle-aduaneiro-de-mercadorias-sec-01",
+      "content_unit_id": "95e2f07d-2bd6-418a-aaa1-32bb4847af2e",
+      "previous_revision_id": "1b2f5a16-56fa-48f0-8582-9bd0fe10f8d8",
+      "current_revision_id": "40082ccb-4fea-4d5c-83cf-8ec8cc95a3c4",
+      "content_sha256": "0cf21c2b1c73884bacfadb568508d2f06e29541135750e0fc897e3fce26f3d98"
+    },
+    {
+      "section_id": "controle-aduaneiro-de-mercadorias-sec-02",
+      "content_unit_id": "9fc78f4b-2850-40d6-be32-c1e241a40834",
+      "previous_revision_id": "4213dc83-5d90-4960-97b0-b35d48f6b20b",
+      "current_revision_id": "fcd7b5b4-d4f0-494a-8daa-eae394c63d78",
+      "content_sha256": "e8c12308764206ccdd47391ccfebbbdd894bae732e87479c480ca910aa311d49"
+    },
+    {
+      "section_id": "controle-aduaneiro-de-mercadorias-sec-03",
+      "content_unit_id": "ed9d3c3c-03c0-4a39-bfc1-6453435cadaa",
+      "previous_revision_id": "57e43df4-2575-4624-938d-6ceb1b279281",
+      "current_revision_id": "13f9fe2c-77f7-4d33-9fd6-c9125eff184e",
+      "content_sha256": "6af6c5059e3703eb7a06442f30757935aeaf4f5d7c445b10de11eed90890eef0"
+    },
+    {
+      "section_id": "controle-aduaneiro-de-mercadorias-sec-04",
+      "content_unit_id": "6c8e6590-e0a8-4ccd-bda1-229653e84a1b",
+      "previous_revision_id": "22f7ae50-875a-4bca-a673-172bc2466b18",
+      "current_revision_id": "97297c0f-55c3-408a-b2dc-28a2bccba5b0",
+      "content_sha256": "1bfc3852beac0c8e1fd6d51bcaac73d85b7dfc6a17a9db88de1bd9bac2a51249"
+    }
+  ],
+  "preserved_outside_scope_revision_ids": 27,
+  "topic1_jurisdicao_5_preserved": true,
+  "topic2_tributos_6_preserved": true,
+  "financas7_contents_and_revisions_preserved": true,
+  "financas_report_sha256": "0883f25aaf8fc3f731f94786ac4f25a138be2a01eeeac007962a0e03293979ea",
+  "ethics20_contents_and_revisions_preserved": true,
+  "ethics_report_sha256": "60b7d2d035a5734a01457ef5a1778fbf0e6bbc0ca9f3bda3399663af72d5881b",
+  "bindings_preserved": true,
+  "dry_run_sections": 7,
+  "scope_review_sections": 4,
+  "validation": {
+    "content_tests_passed_reused": 44,
+    "malicious_mermaid_rejected": 4,
+    "negative_cas_rows": 0,
+    "visual_combinations_effective": 24,
+    "zoom_overlay": 18,
+    "reconciled": true
+  },
+  "application": "quatro CAS sequenciais existentes por identidade/revisão esperada (createStore.cas + apply) com pré-imagem integral de 31 seções, preflight final, diário sincronizado (aplicacao.jsonl) e reconciliação independente; não constitui transação única entre as quatro seções",
+  "active_version": "controle-01-04-20261128-v1",
+  "application_changes": false,
+  "student_check": "dispensado; visual local não é smoke autenticado",
+  "cumulative_reviewed": 15,
+  "total_active_sections": 31,
+  "remaining_unreviewed": [
+    "controle-aduaneiro-de-mercadorias (05–07: 3 seções)",
+    "regimes-aduaneiros (12 seções)",
+    "infracoes-e-penalidades-aduaneiras (1 seção)"
+  ],
+  "discipline_complete": false,
+  "queue_status": "[~] parcial (15/31 seções revisadas/publicadas/reconciliadas; Tópicos 1 e 2 completos e Tópico 3 em 4/7; restam 16 seções)",
+  "queue_counts": {
+    "accepted": 26,
+    "partial": 23,
+    "not_started": 5
+  },
+  "stop": true
+}

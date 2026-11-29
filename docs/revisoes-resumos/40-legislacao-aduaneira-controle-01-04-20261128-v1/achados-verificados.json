@@ -1,0 +1,52 @@
+{
+  "checked_on": "2026-11-28",
+  "batch": "controle-01-04-20261128-v1",
+  "scope_sections": [
+    "controle-aduaneiro-de-mercadorias-sec-01",
+    "controle-aduaneiro-de-mercadorias-sec-02",
+    "controle-aduaneiro-de-mercadorias-sec-03",
+    "controle-aduaneiro-de-mercadorias-sec-04"
+  ],
+  "reserved_in_topic": [
+    "controle-aduaneiro-de-mercadorias-sec-05",
+    "controle-aduaneiro-de-mercadorias-sec-06",
+    "controle-aduaneiro-de-mercadorias-sec-07"
+  ],
+  "findings": [
+    {
+      "id": "ADU-C01-MALA-CONSULAR-E-ESCOPO",
+      "severity": "alta",
+      "section_id": "controle-aduaneiro-de-mercadorias-sec-01",
+      "problem": "Afirmava que tanto a mala diplomática quanto a mala consular possuem 'inviolabilidade absoluta' e omitia a distinção do art. 35, § 3º, da Convenção de Viena sobre Relações Consulares, o rito sumário da urna funerária (art. 548), o retorno de desnacionalizadas do art. 70, I–V (art. 543, parágrafo único), a subsistência das declarações (art. 549) e a transição faseada DI → Duimp (Portaria Coana nº 165/2024).",
+      "resolution": "Distingue a inviolabilidade absoluta da mala diplomática (CVRD, Art. 27, § 3º: não pode ser aberta nem retida) da inviolabilidade relativa da mala consular (CVRC, Art. 35, § 3º: havendo razões sérias, pode-se pedir abertura na presença de representante autorizado do Estado que envia, devolvendo-se à origem em caso de recusa), mantendo ambas dispensadas de despacho (Decreto nº 6.759/2009, art. 547); inclui rito sumário/prioritário da urna funerária (art. 548), retorno do art. 70, I–V, subsistência da declaração/confissão de dívida (arts. 549 e DL 37/1966, art. 44, parágrafo único) e coexistência em migração DI/Duimp."
+    },
+    {
+      "id": "ADU-C01-DOCUMENTOS-E-GUARDA",
+      "severity": "media",
+      "section_id": "controle-aduaneiro-de-mercadorias-sec-01",
+      "problem": "Listava o romaneio ao lado dos documentos obrigatórios do caput sem distinguir os 3 obrigatórios do art. 553, caput (Decreto nº 8.010/2013), dos exigíveis conforme o caso (parágrafo único e art. 18 da IN SRF nº 680/2006), omitindo a anexação digital em dossiê eletrônico, dispensas de CE/e-AWB, idiomas oficiais do GATT na fatura (inglês, francês, espanhol), multa de R$ 500,00 pela falta de romaneio aplicável (art. 728, VIII, 'e') e guarda quinquenal/sinistro em 48h (Lei nº 10.833/2003, art. 70).",
+      "resolution": "Separa os documentos obrigatórios do art. 553, caput, dos documentos exigíveis quando aplicáveis (romaneio, prova de origem/autodeclaração ou postergação em 15 dias no Mercosul e comprobatórios da transação no canal cinza), detalhando anexação digital, dispensas de conhecimento/fatura e guarda pelo prazo decadencial de 5 anos."
+    },
+    {
+      "id": "ADU-C02-DENUNCIA-ESPONTANEA-ABANDONO-CANAIS",
+      "severity": "alta",
+      "section_id": "controle-aduaneiro-de-mercadorias-sec-02",
+      "problem": "Generalizava a exclusão da denúncia espontânea sem delimitar 'no curso do despacho aduaneiro, até o desembaraço' nem a vedação legal às hipóteses sujeitas a pena de perdimento (DL 37/1966, art. 102, §§ 1º e 2º; RA, art. 683); omitia hipóteses clássicas de abandono (bagagem 45 dias, entreposto 45 dias, interrupção por 60 dias, 30 dias após relevação/RTU, início antes de aplicado o perdimento pelo art. 643 e Administração Pública pelo art. 644, § 2º); omitia no Canal Cinza o exame documental e a verificação física cumulados ao procedimento especial (IN SRF 680/2006, art. 21; IN RFB 1.986/2020, 60+60 dias), o redirecionamento do canal verde, o Canal Único da Duimp e trazia diagrama Mermaid encadeado linearmente com classes legadas.",
+      "resolution": "Precisa os limites temporal e material da denúncia espontânea, completa a verificação prévia (IN SRF 680/2006, art. 10), estrutura tabela completa de prazos de início/abandono (arts. 546 e 642–644), completa os 4 canais + Canal Único da Duimp + quebra de jurisdição/prioridade OEA na distribuição e reconstrói o mapa Mermaid em árvore ramificada de 6 nós sem classes legadas."
+    },
+    {
+      "id": "ADU-C03-TYPO-TRANSPORTADOR-CONSULAR-INTERRUPCAO",
+      "severity": "alta",
+      "section_id": "controle-aduaneiro-de-mercadorias-sec-03",
+      "problem": "Continha erro tipográfico inicial ('La conferência'), omitia na verificação física a representação pelo transportador ou seus prepostos (art. 566, §§ 2º e 3º), restringia a exceção de bagagem apenas à missão diplomática omitindo as repartições consulares permanentes (art. 567), omitia o detalhamento da conferência em zona secundária (inclusive estabelecimento do importador, art. 565, § 1º), amostragem/perícia (arts. 568–569) e interrupção do despacho (art. 570), além de classes legadas no Mermaid.",
+      "resolution": "Corrige o texto inicial, incorpora os locais na Zona Secundária, inclui transportador/prepostos ao lado do depositário no texto, no callout e no mapa Mermaid, estende a regra do art. 567 às repartições consulares permanentes, adiciona seleção/amostragem, perícia e interrupção do despacho (art. 570) e saneia o mapa Mermaid."
+    },
+    {
+      "id": "ADU-C04-LACUNAS-DESEMBARACO-GARANTIA-NOCIVAS-CANCELAMENTO",
+      "severity": "alta",
+      "section_id": "controle-aduaneiro-de-mercadorias-sec-04",
+      "problem": "Texto excessivamente lacônico (apenas 2 frases restritas ao caput do art. 571 e ao art. 573), omitindo os impedimentos ao desembaraço e o desembaraço mediante garantia em litígio tributário com suas vedações (art. 571, § 1º; IN SRF 680/2006, art. 48), controles especiais/anuentes (art. 572), proibição absoluta de desembaraço e obrigação de devolução/destruição de mercadorias nocivas ou com infração sanitária/fitossanitária/zoossanitária (art. 574), informação do AFRMM (art. 575), entrega antecipada/laudo laboratorial (arts. 579 e 579-A; IN SRF 680/2006, arts. 47 e 48-A) e cancelamento da DI/Duimp sem exclusão de responsabilidade por infrações (art. 577), além de classes legadas no Mermaid.",
+      "resolution": "Desenvolve integralmente o regime jurídico do desembaraço aduaneiro (arts. 571–575, 577 e 579–579-A) sem invadir a entrega física pelo depositário reservada à seção 05, atualiza o callout e reconstrói o mapa Mermaid de 6 nós sem classes legadas."
+    }
+  ]
+}
