@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date": "2026-11-28",
-  "checked_at": "2026-11-28T23:31:24.694Z",
+  "date": "2026-11-29",
+  "checked_at": "2026-11-29T19:43:05.280Z",
   "scope": "documentary_progress_reconciliation_not_new_full_content_review",
   "database_writes": 0,
   "counts": {
@@ -14,9 +14,9 @@
   "active_sections": 2053,
   "empty_disciplines": 20,
   "aduaneira": {
-    "published_sections": 22,
+    "published_sections": 26,
     "total_sections": 31,
-    "unreviewed_sections": 9,
+    "unreviewed_sections": 5,
     "pending_findings": [],
     "resolved_findings": [
       "ADU-06-CF-NOVENTENA",
@@ -32,13 +32,43 @@
       "controle-aduaneiro-de-mercadorias-sec-06": "4ca13550-f811-442e-9279-8ca2422f2288",
       "controle-aduaneiro-de-mercadorias-sec-07": "1671d1d5-52b8-48a5-92ef-401f643f80fd"
     },
-    "full_discipline_sha256": "f3bb817193edfa30da6691ed7a0bd2c1b4a5eedbcc3c77f9060a198a3cb5c100",
-    "next_scope": "regimes-aduaneiros-sec-05 a sec-08; não iniciado",
+    "full_discipline_sha256": "1a98c924d6394e031a3e28e30898c07535741ec9614e8bbd669b3a6e8c11821f",
+    "next_scope": "regimes-aduaneiros-sec-09 a sec-12 e infracoes-e-penalidades-aduaneiras-sec-01; não iniciado",
     "regimes_01_04_revisions": {
       "regimes-aduaneiros-sec-01": "1f986dcf-d0ce-4cfa-90d0-3adf1f8a8c5b",
       "regimes-aduaneiros-sec-02": "8d6031e0-1e63-4a59-9b88-6a07bc5d6fc3",
       "regimes-aduaneiros-sec-03": "80352a1d-2e11-430d-b58f-ff2d5b65e11b",
       "regimes-aduaneiros-sec-04": "8ec9ac97-7f4e-4cb9-88b6-36a7159162d1"
+    },
+    "regimes_05_08_revisions": {
+      "regimes-aduaneiros-sec-05": "9638326a-36c6-4087-a3f1-bce8a9fc45a8",
+      "regimes-aduaneiros-sec-06": "9becb77c-cd96-4cef-a49e-6ad6e589bef6",
+      "regimes-aduaneiros-sec-07": "c3acf221-0448-4c67-8703-79b0a8d751fb",
+      "regimes-aduaneiros-sec-08": "14f0a48f-a01a-4cae-bb97-0427e748cdbd"
+    },
+    "publication_05_08": {
+      "checked_at": "2026-11-29T19:43:05.280Z",
+      "batch": "regimes-05-08-20261129",
+      "initial_manifest_sha256": "41edf571f4acd207a0895c8c5aefa78678f5999c8c1c18dd7fb8013ce0b1f7d4",
+      "correction_manifest_sha256": "07c5e4cc6f9666c6d7054f669b42fdfb4d3d955971880cfc18cd9dab58b0a9eb",
+      "revisions": {
+        "regimes-aduaneiros-sec-05": "9638326a-36c6-4087-a3f1-bce8a9fc45a8",
+        "regimes-aduaneiros-sec-06": "9becb77c-cd96-4cef-a49e-6ad6e589bef6",
+        "regimes-aduaneiros-sec-07": "c3acf221-0448-4c67-8703-79b0a8d751fb",
+        "regimes-aduaneiros-sec-08": "14f0a48f-a01a-4cae-bb97-0427e748cdbd"
+      },
+      "writes": 6,
+      "sections_final": 4,
+      "preserved_outside_scope": 27,
+      "bindings_preserved": true,
+      "financas_sections": 7,
+      "ethics_sections": 20,
+      "application_deploy": "not performed; database content publication only",
+      "full_discipline_sha256": "1a98c924d6394e031a3e28e30898c07535741ec9614e8bbd669b3a6e8c11821f",
+      "reconciled_file": "reconciliacao-final-2.json",
+      "visual_initial_matrix": 24,
+      "visual_final_recheck_sec08": 6,
+      "final_correction_manifest_sha256": "aee0fd3b3d4754e04bff2775b3e8c30f808b8312a0b1131e1a39b1bb5d680558"
     }
   },
   "penal_especial": {
