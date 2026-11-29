@@ -1,0 +1,39 @@
+{
+  "status": "completed",
+  "steps": [
+    {
+      "op_id": "controle-aduaneiro-de-mercadorias-sec-05",
+      "status": "confirmed",
+      "rowsAffected": 1,
+      "revision_after": "60767d9b-4232-4a0a-9d68-ffb75d317487"
+    },
+    {
+      "op_id": "controle-aduaneiro-de-mercadorias-sec-06",
+      "status": "confirmed",
+      "rowsAffected": 1,
+      "revision_after": "4ca13550-f811-442e-9279-8ca2422f2288"
+    },
+    {
+      "op_id": "controle-aduaneiro-de-mercadorias-sec-07",
+      "status": "confirmed",
+      "rowsAffected": 1,
+      "revision_after": "1671d1d5-52b8-48a5-92ef-401f643f80fd"
+    }
+  ],
+  "post": {
+    "ok": true,
+    "target": "saneado",
+    "expectedTopics": 5,
+    "expectedSections": 31,
+    "topics": {
+      "missing": [],
+      "extra": [],
+      "changed": []
+    },
+    "sections": {
+      "missing": [],
+      "extra": [],
+      "changed": []
+    }
+  }
+}

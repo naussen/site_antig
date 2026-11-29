@@ -15,7 +15,7 @@
 - **03,07 e15:** fila/plano ainda parciais, mas relatórios e recibo `cobertura-macros-20261123/reconciliacao.json` já registravam aceite do catálogo. Incorporados os aceites existentes, sem novo aceite jurídico ou reaplicação. Populações atuais56,31 e185 seções coincidem com os recibos. Macros vazios redundantes de07/15 não geram resumo duplicado.
 - **04:** substituída indicação genérica de tópicos vazios por lacunas especializadas efetivas: JMU, RISTM e CONAB.43 seções e três introduções já publicadas não esgotam os programas normativos.
 - **45:** corrigido status de não iniciada para parcial. Relatório, registro-leitura-28, diários CAS e reconciliação apoio comprovam28/112 lidas,18 seções distintas corrigidas em19 operações; restam84 para leitura e decisão de seis macros. Não confundir19 operações com19 seções distintas.
-- **40:**11/31 publicadas/reconciliadas continuam válidas como estado de aplicação; restam20 inéditas nesta revisão. Os dois achados dirigidos da seção06 foram sanados pelo complemento publicado em28/11 (editorial d4e77b6; site067c7d9). Conferência independente confirmou proposta, revisão e preservações. Próximo recorte reservado: Controle Aduaneiro01–04, não iniciado.
+- **40:**18/31 publicadas/reconciliadas vigentes após os lotes Controle Aduaneiro01–04 (`210e3e8`/`88c3ecf`) e05–07 (fechando7/7 do Tópico3); restam13 inéditas nesta revisão (`regimes-aduaneiros`12 e `infracoes-e-penalidades-aduaneiras`1). Os dois achados dirigidos da seção06 foram sanados pelo complemento publicado em28/11 (editorial d4e77b6; site067c7d9). Próximo recorte reservado: Regimes Aduaneiros01–04, não iniciado.
 
 ## Correções publicadas e fases de execução
 
@@ -24,7 +24,7 @@
 |ARM/AFO|Aceites23/11 e116/116 refutações tratadas;84 seções reconciliadas. Não reaplicar.|
 |Ondas1–6|Recibos das ondas e relatórios individuais sustentam os aceites; Tributário23 tópicos/327 seções e Penal7/108 incorporam adições. Algumas validações visuais históricas foram amostrais, não censo visual.|
 |Onda7 aceita|Estatística11/11; Informática55/55; Macroeconomia20/20; Ética20/20; Finanças7/7. Aceites e conciliações cadastrais preservados.|
-|Aduaneira40|Jurisdição01–05 e Tributos01–06 aplicadas com CAS; parecer1aeef64 confirmou05–06 e preservação das demais29, Finanças e Ética. Achados `ADU-06-CF-NOVENTENA` e `ADU-06-GAS-VIGENCIA` resolvidos no complemento d4e77b6/067c7d9; nova revisão f087ac35-a1d4-4862-967a-e1f889ea2fc6. Publicação confirmada independentemente, sem reaplicação.|
+|Aduaneira40|Jurisdição01–05, Tributos01–06 (com complemento d4e77b6/067c7d9 em f087ac35-a1d4-4862-967a-e1f889ea2fc6) e Controle Aduaneiro01–07 completos (18/31 seções aplicadas com CAS e reconciliadas; demais13, Finanças7/7 e Ética20/20 preservadas).|
 |Penal Especial45|Pacotes lei8137, BTN, segurança e apoio já aplicados; último manifesto `1a55c99a1a26768c85a3400fca9e754d9766399624e245b08db09bccbfff987c`, reconciliação112 revisões. Não usar fotografia inicial como estado vigente.|
 |Falhas Netlify|Auditoria dos105 deploys retidos e34 logs de falha identificou quatro causas já corrigidas; não repetir deploys antigos. Ver `docs/AUDITORIA_FALHAS_NETLIFY_2026-11-28.md` no site. Histórico vermelho permanece histórico.|
 |PRO Legis|91 normas novas importadas; recibo posterior confirma106 leis publicadas,107 versões publicadas e95.501 fragmentos preservados. Fluxo editorial removido conforme autorização expressa: importações novas publicam atomicamente, preservando autenticação/RLS/auditoria. Não reinstalar revisão editorial.|
@@ -33,7 +33,7 @@
 ## Pendências e prioridade
 
 1. Complemento06 encerrado no escopo dos dois achados. Preservada a exigência de noventena e corrigido seu fundamento constitucional; prazo do auxílio-gás qualificado conforme MP1.400/2026, sujeito a futura alteração legislativa. Fontes reconferidas em28/11: [Constituição](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm), [Lei15.348/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15348.htm), [MP1.400/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1400.htm).
-2. Mediante autorização de novo lote, retomar Aduaneira20 seções pendentes; depois organizar Penal Especial84, Administração Pública e cinco disciplinas na fila, sempre até cinco seções por lote.
+2. Mediante autorização de novo lote, retomar Aduaneira13 seções pendentes (`regimes-aduaneiros`01–12 em lotes de até cinco seções e `infracoes-e-penalidades-aduaneiras`01); depois organizar Penal Especial84, Administração Pública e cinco disciplinas na fila, sempre até cinco seções por lote.
 3. Vinte disciplinas vazias exigem decisão de cobertura/conteúdo; não são material revisado. Aceites de catálogo existentes não certificam edital integral.
 4. PRO Legis:91 versões novas declaradas `coverage.kind=partial`; faltam mapeamentos OMC/Mercosul/OMA e atos procedimentais RFB/SECEX/BCB. Importação/publicação não comprovam integralidade do programa nem vigência individual de cada dispositivo. Não criar fila editorial para isso.
 5. Risco técnico previamente registrado no Legis: dependências com achados de segurança no lockfile (Zod/Next). Não corrigido neste lote documental; não declarar auditoria de segurança encerrada.
@@ -49,8 +49,8 @@
 
 ## Retomada
 
-“Revise somente Controle Aduaneiro de Mercadorias01–04, conforme relatório40. Preserve os lotes publicados e o complemento06; publique com CAS, reconcilie e pare.”
+“Revise somente Regimes Aduaneiros01–04 (`regimes-aduaneiros-sec-01` a `04`), conforme relatório40. Preserve as 18 seções já publicadas dos Tópicos 1 a 3, publique com CAS, reconcilie e pare.”
 
-## Conferência independente do complemento06 — 28/11/2026
+## Conferência independente do complemento06 e fechamento do Tópico3 — 28/11/2026
 
-Leitura direta confirmou igualdade integral da proposta normalizada com produção, revisão f087ac35-a1d4-4862-967a-e1f889ea2fc6 e hash6c6851044aeac85e2f20e22f065da0664c7e3f9be35af5daa57b92a26ed0ad55. Outras30 seções iguais à pré-imagem; Finanças7 e Ética20 iguais às matrizes aceitas. Deploy067c7d9 ativo/ready. Recibos de seis combinações visuais reutilizados; não houve nova execução visual ou escrita no banco. O marco geral permanece26/23/5 e Aduaneira11/31;20 seções ainda pendentes.
+Leitura direta confirmou igualdade integral do complemento06 com produção (revisão `f087ac35-a1d4-4862-967a-e1f889ea2fc6`, hash `6c6851044aeac85e2f20e22f065da0664c7e3f9be35af5daa57b92a26ed0ad55`) e, na sequência autorizada, foram revisadas, publicadas com CAS e reconciliadas as sete seções do Tópico3 (`controle-aduaneiro-de-mercadorias`01–04 em `210e3e8`/`88c3ecf` e05–07 em `controle-05-07-20261128-v1`, `full_discipline_sha256 = f83a819ad43b6446b80344250149013dd96a7322f060f3a34fd68a70ad2fc2e4`). O marco geral permanece26/23/5 e Aduaneira avança para18/31;13 seções ainda pendentes.

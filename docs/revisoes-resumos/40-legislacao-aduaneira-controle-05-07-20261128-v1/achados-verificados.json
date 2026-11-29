@@ -1,0 +1,40 @@
+{
+  "checked_on": "2026-11-28",
+  "batch": "controle-05-07-20261128-v1",
+  "scope_sections": [
+    "controle-aduaneiro-de-mercadorias-sec-05",
+    "controle-aduaneiro-de-mercadorias-sec-06",
+    "controle-aduaneiro-de-mercadorias-sec-07"
+  ],
+  "reserved_in_topic": [],
+  "findings": [
+    {
+      "id": "ADU-C05-ICMS-DEPOSITARIO-REVISAO-ANTECIPADA",
+      "severity": "alta",
+      "section_id": "controle-aduaneiro-de-mercadorias-sec-05",
+      "problem": "Atribuía ao Ministro da Fazenda a dispensa do ICMS estadual na entrega pelo depositário; omitia os documentos obrigatórios do art. 54 da IN SRF nº 680/2006 (NF-e, conhecimento original/procurador constituído no ADI RFB nº 2/2020 e identificação), os registros e guarda quinquenal do depositário (arts. 55 e 57), a vedação de exigir o CI (art. 56), a retificação prévia no despacho antecipado (Portaria Coana nº 70/2022) e a entrega fracionada terrestre em 30 dias (arts. 61–62); afirmava que a revisão aduaneira ocorre 'obrigatoriamente' em todo despacho e omitia o marco inicial na exportação (registro de exportação/DU-E) e o marco final da ciência ao interessado (RA, art. 638, §§ 2º e 3º); e truncava a entrega antecipada do art. 47 (IN RFB nº 1.356/2013) a apenas 2 incisos, com mapa Mermaid de 3 nós e classes legadas.",
+      "resolution": "Separa a informação federal do AFRMM (art. 575; Lei nº 10.893/2004) da comprovação/exoneração estadual do ICMS inclusive na entrega antecipada (art. 576; LC nº 87/1996, art. 12, IX e §§ 2º–3º), detalha obrigações do importador e do depositário (vedação de exigir CI e guarda por 5 anos) e entrega fracionada terrestre, corrige o caráter seletivo, o marco na exportação e a conclusão pela ciência na revisão aduaneira (art. 638), completa as hipóteses e vedações de entrega antecipada (arts. 47 e 62-F; Duimp/LPCO) e reconstrói o mapa Mermaid de 7 nós sem classes legadas."
+    },
+    {
+      "id": "ADU-C06-LACUNA-DESPACHO-EXPORTACAO-DUE",
+      "severity": "alta",
+      "section_id": "controle-aduaneiro-de-mercadorias-sec-06",
+      "problem": "Texto esquemático de apenas duas frases sem callouts e com classes legadas no Mermaid, omitindo a universalidade do despacho de exportação e suas exceções (devolução pré-DI no art. 581, parágrafo único; malas diplomática com inviolabilidade absoluta na CVRD e consular com inviolabilidade relativa na CVRC no art. 582), o rito sumário da urna funerária (art. 583), a transição normativa do par RE+DE (arts. 584–588) para a Declaração Única de Exportação (DU-E) integrada à NF-e/SPED e ao módulo CCT/LPCO (IN RFB nº 1.702/2017), as modalidades de exportação, a distinção entre Unidade de Despacho (inclusive domiciliar) e Unidade de Embarque, e a dispensa física de NF-e/DANFE com anexação digital apenas fora do canal verde (art. 18).",
+      "resolution": "Desenvolve integralmente o regime geral e documental do despacho de exportação (RA, arts. 580–588 e 596; IN RFB nº 1.702/2017, arts. 2º–4º, 8º–10 e 18), adiciona 2 callouts didáticos e reconstrói o mapa Mermaid ramificado de 9 nós sem classes legadas."
+    },
+    {
+      "id": "ADU-C07-FLUXO-MERMAID-ANTECIPADO-POSTERIORI",
+      "severity": "alta",
+      "section_id": "controle-aduaneiro-de-mercadorias-sec-07",
+      "problem": "Invertia no mapa Mermaid a ordem cronológica do despacho ao posicionar a Unidade de Embarque antes do Desembaraço Aduaneiro (com classes legadas); omitia a Apresentação da Carga para Despacho (ACD) como fim da espontaneidade (IN RFB nº 1.702/2017, arts. 56–57), a representação pelo transportador/prepostos na verificação física (RA, art. 590, §§ 2º–3º), o desembaraço com ressalva (art. 591, parágrafo único), o pagamento prévio de multas na reexportação (art. 592), a distinção entre Embarque Antecipado (art. 96: DU-E antes do embarque) e Despacho a Posteriori (art. 102: DU-E após a saída efetiva), a averbação em exportação ficta/DAC com evento SPED dispensando Memorando de Exportação (Convênio ICMS 203/2017) e o cancelamento automático após 15 dias sem ACD.",
+      "resolution": "Corrige o fluxo operacional e o mapa Mermaid de 5 nós (Registro/ACD → Gestão de Riscos → Desembaraço na Unidade de Despacho → Trânsito/Embarque com CCE na Unidade de Embarque → Averbação/SPED), precisa a representação pelo transportador, pagamento de multas na reexportação, interrupção do despacho, distinção Embarque Antecipado vs. Despacho a Posteriori e as 4 formas de cancelamento da DU-E."
+    },
+    {
+      "id": "ADU-C07-CASOS-ESPECIAIS-ABANDONO-GRANEL",
+      "severity": "alta",
+      "section_id": "controle-aduaneiro-de-mercadorias-sec-07",
+      "problem": "Nos Casos Especiais (arts. 597–637), confundia o controle da PF sobre precursores químicos não controlados pelo MS (art. 597) com a licença sanitária MS/ANVISA para drogas (art. 598); afirmava que toda importação de Bens de Capital exige inexistência de produção nacional (regra própria de BK usados na Portaria SECEX nº 249/2023, arts. 29–30, ou de exame de similaridade para benefício fiscal); omitia o prazo de 10 dias úteis prorrogável na retenção de marca contrafeita (art. 606), a ANM em substituição ao DNPM no Processo de Kimberley (Lei nº 13.575/2017), a proibição do DDT (art. 619-A), a licença do MMA/IBAMA na introdução de fauna silvestre (art. 620), a precisão 'não superior a 6 meses' no biodiesel (art. 617, § 1º) e os dados da ADPF 101/STF sobre pneus usados/remoldados. Em Abandono/Avaria/Extravio, grafava 'U$ 3.000,00', omitia a revogação da Vistoria Aduaneira (Decreto nº 8.010/2013), o pedido/protesto na avaria, a ratificação judicial de protesto a bordo na força maior (art. 664, parágrafo único), a desconsideração de isenção/redução no extravio (art. 665, § 3º) e omitia a distinção crucial na quebra a granel superior a 1% entre II (cobra tudo, art. 72, § 4º) e IPI/PIS-Cofins (cobra apenas o excedente a 1%, arts. 238, § 4º, e 251, § 3º).",
+      "resolution": "Saneia integralmente a tabela unificada dos Casos Especiais (arts. 597–637, Portaria SECEX nº 249/2023 e ADPF 101/STF), corrige os prazos e regras de salvados (gratificação de 10%), abandono de mercadoria/veículo (comunicação do depositário em 5 dias/FUNDAF e multa de R$ 15 mil/R$ 30 mil), avaria, extravio, acréscimo e cabotagem, e introduz tabela comparativa e callout específicos sobre a quebra a granel superior a 1%."
+    }
+  ]
+}

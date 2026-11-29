@@ -14,16 +14,26 @@
   "active_sections": 2053,
   "empty_disciplines": 20,
   "aduaneira": {
-    "published_sections": 11,
+    "published_sections": 18,
     "total_sections": 31,
-    "unreviewed_sections": 20,
+    "unreviewed_sections": 13,
     "pending_findings": [],
     "resolved_findings": [
       "ADU-06-CF-NOVENTENA",
       "ADU-06-GAS-VIGENCIA"
     ],
     "current_sec06_revision_id": "f087ac35-a1d4-4862-967a-e1f889ea2fc6",
-    "next_scope": "controle-aduaneiro-de-mercadorias-sec-01 a sec-04; não iniciado"
+    "topic3_complete_revisions": {
+      "controle-aduaneiro-de-mercadorias-sec-01": "40082ccb-4fea-4d5c-83cf-8ec8cc95a3c4",
+      "controle-aduaneiro-de-mercadorias-sec-02": "fcd7b5b4-d4f0-494a-8daa-eae394c63d78",
+      "controle-aduaneiro-de-mercadorias-sec-03": "13f9fe2c-77f7-4d33-9fd6-c9125eff184e",
+      "controle-aduaneiro-de-mercadorias-sec-04": "97297c0f-55c3-408a-b2dc-28a2bccba5b0",
+      "controle-aduaneiro-de-mercadorias-sec-05": "60767d9b-4232-4a0a-9d68-ffb75d317487",
+      "controle-aduaneiro-de-mercadorias-sec-06": "4ca13550-f811-442e-9279-8ca2422f2288",
+      "controle-aduaneiro-de-mercadorias-sec-07": "1671d1d5-52b8-48a5-92ef-401f643f80fd"
+    },
+    "full_discipline_sha256": "f83a819ad43b6446b80344250149013dd96a7322f060f3a34fd68a70ad2fc2e4",
+    "next_scope": "regimes-aduaneiros-sec-01 a sec-04; não iniciado"
   },
   "penal_especial": {
     "read_sections": 28,
@@ -35,10 +45,10 @@
   "deploys": [
     {
       "site": "proresumos",
-      "id": "6b0b0a0df3cd4e046e424141",
+      "id": "6b0b7a01ab0c3bc99429a73d",
       "state": "ready",
-      "commit": "e639f17dd3eae0e9bb1821831e551e48df4a90e7",
-      "published_at": "2026-11-28T17:08:15.012Z"
+      "commit": "88c3ecf8f131715824edc0dd6f69f82fdc91552a",
+      "published_at": "2026-11-29T01:05:39.386Z"
     },
     {
       "site": "pro-legis-mvp",
@@ -573,7 +583,7 @@
         "empty_topics": 0
       },
       "evidence_file": "40-legislacao-aduaneira.md",
-      "evidence_sha256": "5f4c249c840cd64462f2005240b6b95aaa8a777f29b518db900a1aec990ae584",
+      "evidence_sha256": "18389438f55cddd56140acc2465f4cf6618beb8908a04794ea1591bf425b3713",
       "individual_report_exists": true
     },
     {
@@ -782,5 +792,16 @@
       "commit": "067c7d963dc8735c1ce93cdbea5d011089ab4091"
     },
     "content_sha256": "6c6851044aeac85e2f20e22f065da0664c7e3f9be35af5daa57b92a26ed0ad55"
+  },
+  "controle_05_07_publication": {
+    "checked_at": "2026-11-29T02:37:12.158Z",
+    "batch": "controle-05-07-20261128-v1",
+    "manifest_sha256": "d50d748de1686fbc786e4a708406ad6d1e81b6fad2ed45e761af72d4bdc6da65",
+    "after_controle_05_07_sha256": "c8d04a6387dca7a0227f017f9d97189d0da8d2eef532cae573efbeac991692a3",
+    "after_topic3_complete_sha256": "b0abe936535ffe47fcf4fef25e1e9712126e1c2f7ad7103c0df0c1f801a1c6d6",
+    "full_discipline_sha256": "f83a819ad43b6446b80344250149013dd96a7322f060f3a34fd68a70ad2fc2e4",
+    "preserved_outside_scope": 28,
+    "financas_preserved": 7,
+    "ethics_preserved": 20
   }
 }

@@ -1,0 +1,104 @@
+{
+  "date": "2026-11-28",
+  "sources_checked_on": "2026-11-28",
+  "status": "revisado_publicado_reconciliado_parcial",
+  "discipline": "Legislação Aduaneira",
+  "report": "40-legislacao-aduaneira.md",
+  "topic_id": "controle-aduaneiro-de-mercadorias",
+  "topic_title": "Controle Aduaneiro de Mercadorias",
+  "reviewed_sections": [
+    "controle-aduaneiro-de-mercadorias-sec-05",
+    "controle-aduaneiro-de-mercadorias-sec-06",
+    "controle-aduaneiro-de-mercadorias-sec-07"
+  ],
+  "changed_sections": [
+    "controle-aduaneiro-de-mercadorias-sec-05",
+    "controle-aduaneiro-de-mercadorias-sec-06",
+    "controle-aduaneiro-de-mercadorias-sec-07"
+  ],
+  "unchanged_reviewed_sections": [],
+  "remaining_in_topic": [],
+  "topic_complete": true,
+  "components": {
+    "texts_reviewed": 3,
+    "texts_changed": 3,
+    "callouts_reviewed_original": 5,
+    "callouts_total_final": 7,
+    "callouts_changed": 7,
+    "maps_reviewed": 3,
+    "maps_changed": 3,
+    "tables_reviewed_original": 1,
+    "tables_total_final": 2,
+    "tables_changed": 2,
+    "formulas_reviewed": 0,
+    "formulas_changed": 0,
+    "mnemonics_reviewed": 0,
+    "mnemonics_changed": 0,
+    "quant_charts_reviewed": 0,
+    "flashcards": 0
+  },
+  "manifest_sha256": "d50d748de1686fbc786e4a708406ad6d1e81b6fad2ed45e761af72d4bdc6da65",
+  "after_controle_05_07_sha256": "c8d04a6387dca7a0227f017f9d97189d0da8d2eef532cae573efbeac991692a3",
+  "after_topic3_complete_sha256": "b0abe936535ffe47fcf4fef25e1e9712126e1c2f7ad7103c0df0c1f801a1c6d6",
+  "full_discipline_sha256": "f83a819ad43b6446b80344250149013dd96a7322f060f3a34fd68a70ad2fc2e4",
+  "revisions": [
+    {
+      "section_id": "controle-aduaneiro-de-mercadorias-sec-05",
+      "content_unit_id": "4d903530-5cc8-4420-8eeb-d45ba7723172",
+      "previous_revision_id": "d02e0753-c202-4cf2-a97d-85672a31e48f",
+      "current_revision_id": "60767d9b-4232-4a0a-9d68-ffb75d317487",
+      "content_sha256": "ddd5289cc8ef8a40d4f9d1d8f3db68711601748704ea65f407cb9bc98ae30030"
+    },
+    {
+      "section_id": "controle-aduaneiro-de-mercadorias-sec-06",
+      "content_unit_id": "987e3eb1-6c0b-4bd6-904c-fc9ac6ead73a",
+      "previous_revision_id": "4ba5708f-8874-43e9-b7d5-fa285e7cf7d3",
+      "current_revision_id": "4ca13550-f811-442e-9279-8ca2422f2288",
+      "content_sha256": "ed85cab748abbaf2ff4205ce3e95237bdcbc406137efe4e197c582c3a1d063e4"
+    },
+    {
+      "section_id": "controle-aduaneiro-de-mercadorias-sec-07",
+      "content_unit_id": "d63565f1-0e8f-4e69-b86b-e3095fc9694f",
+      "previous_revision_id": "3c8c7aea-69f4-45f4-9f3e-742a608f331a",
+      "current_revision_id": "1671d1d5-52b8-48a5-92ef-401f643f80fd",
+      "content_sha256": "496ca5bc28cd458bdf53e1f3d81864132885d113d6b312a009d4f67e6db83c3f"
+    }
+  ],
+  "preserved_outside_scope_revision_ids": 28,
+  "topic1_jurisdicao_5_preserved": true,
+  "topic2_tributos_6_preserved": true,
+  "topic3_controle_01_04_preserved": true,
+  "financas7_contents_and_revisions_preserved": true,
+  "financas_report_sha256": "0883f25aaf8fc3f731f94786ac4f25a138be2a01eeeac007962a0e03293979ea",
+  "ethics20_contents_and_revisions_preserved": true,
+  "ethics_report_sha256": "60b7d2d035a5734a01457ef5a1778fbf0e6bbc0ca9f3bda3399663af72d5881b",
+  "bindings_preserved": true,
+  "dry_run_sections": 7,
+  "scope_review_sections": 3,
+  "validation": {
+    "content_tests_passed_reused": 44,
+    "malicious_mermaid_rejected": 4,
+    "negative_cas_rows": 0,
+    "visual_combinations_effective": 18,
+    "zoom_overlay": 18,
+    "reconciled": true
+  },
+  "application": "três CAS sequenciais existentes por identidade/revisão esperada (createStore.cas + apply) com pré-imagem integral de 31 seções, preflight final, diário sincronizado (aplicacao.jsonl) e reconciliação independente; não constitui transação única entre as três seções",
+  "active_version": "controle-05-07-20261128-v1",
+  "application_changes": false,
+  "student_check": "dispensado; visual local não é smoke autenticado",
+  "cumulative_reviewed": 18,
+  "total_active_sections": 31,
+  "remaining_unreviewed": [
+    "regimes-aduaneiros (12 seções)",
+    "infracoes-e-penalidades-aduaneiras (1 seção)"
+  ],
+  "discipline_complete": false,
+  "queue_status": "[~] parcial (18/31 seções revisadas/publicadas/reconciliadas; Tópicos 1, 2 e 3 completos: 5/5 + 6/6 + 7/7; restam 13 seções nos Tópicos 4 e 5)",
+  "queue_counts": {
+    "accepted": 26,
+    "partial": 23,
+    "not_started": 5
+  },
+  "stop": true
+}
