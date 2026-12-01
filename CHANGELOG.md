@@ -1296,3 +1296,6 @@ O plano das 54 disciplinas registra o aceite de Direito Tributário e Direito Pe
 - Tornada explícita a seleção de ambiente do PayPal e adicionado preflight que impede executar sandbox financeiro com credenciais de produção.
 
 - Corrigido o posicionamento do botão de recolher/expandir o menu desktop, mantendo-o dentro da área visual do menu.
+
+## 2026-11-30 — Legislação Aduaneira
+- Seção Infrações e Penalidades Aduaneiras 01 corrigida, publicada no banco com CAS e reconciliada. Cobertura 31/31; preservados 30 conteúdos externos, vínculos, Finanças 7/7 e Ética 20/20. Tabelas convertidas em linhas responsivas para corrigir overflow mobile; seis cenários visuais aprovados. Aceite da disciplina permanece parcial porque o critério canônico de tabela não foi comprovado após a conversão. Nenhum deploy da aplicação.
