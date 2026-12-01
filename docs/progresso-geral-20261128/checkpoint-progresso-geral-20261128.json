@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-01",
-  "checked_at": "2026-12-01T01:04:20-03:00",
+  "checked_at": "2026-12-01T01:08:19-03:00",
   "scope": "resolve_table_visual_pending_infracoes_aduaneiras_sec_01",
   "database_writes": 2,
   "counts": {
@@ -137,7 +137,7 @@
       "bindings_preserved": true,
       "finances_sections": 7,
       "ethics_sections": 20,
-      "application_deploy": "not run for database content correction; no application source changed",
+      "application_deploy": "automatic production deployment caused by documentation push b377e79; ready, deploy 6b0e47ccb94c39c27fb7feec, published 2026-12-01T04:08:19.481Z UTC; database content publication was separate; no application source changed",
       "discipline_acceptance": "accepted_version; content remains faithful as prose and the real table component passed a separate two-table fixture in all required themes/viewports",
       "coverage": "31/31 reviewed, published and reconciled",
       "table_pendence_resolution": {
@@ -703,7 +703,7 @@
         "empty_topics": 0
       },
       "evidence_file": "40-legislacao-aduaneira.md",
-      "evidence_sha256": "ec47a6f988b83d228f2806a72a3916c3adfd2bb4675c2795d07ea44ad7d9551a",
+      "evidence_sha256": "e31e627c8627375345ebbd67291ba4170fb174f8386f482a8102f6e38325de82",
       "individual_report_exists": true,
       "acceptance_scope": "31/31 sections, current catalog version"
     },
@@ -925,4 +925,4 @@
     "financas_preserved": 7,
     "ethics_preserved": 20
   }
-}\n
+}
