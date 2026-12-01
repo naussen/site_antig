@@ -1,3 +1,7 @@
+## 2026-12-01 — Legislação Aduaneira: pendência visual de Infrações 01 encerrada
+
+- Confirmado que as tabelas da proposta eram draft-only; o conteúdo publicado e o original não continham tabelas e a informação comparativa está preservada em prosa. Corrigido, por espaçamento em torno das barras, o texto indivisível do art.735 que causava overflow móvel. Validação do leitor real: 24 casos Light/Dark/Sepia × 375/1200 para conteúdo publicado e fixture real de duas tabelas, células integralmente conferidas, rolagem interna de233px no celular, zero overflow de página; zoom/overlay do mapa em6 casos. CAS de uma linha e reconciliação: revisão `f044634f-858b-434f-9979-ca10f657b66d`, manifesto `d05af79a06b6ad1a8ce61e07d498cfb82a25cf2f54663ae45ba47cc19cdf2261`; preservadas outras30 seções, vínculos, Finanças7/7 e Ética20/20. Cobertura31/31; aceite da versão registrado; não houve alteração de código ou deploy da aplicação.
+
 ## 2026-11-29 — Legislação Aduaneira: Regimes Aduaneiros09–12 concluídos
 
 - Publicadas quatro seções com proteção CAS; tópico Regimes concluído em12/12. Reconciliação confirmou30/31 seções da disciplina, vínculos e 27 revisões externas preservados, além de Finanças7/7 e Ética20/20. Apenas Infrações01 permanece pendente. Publicação no banco; nenhum deploy da aplicação.

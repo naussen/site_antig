@@ -625,3 +625,29 @@ Corrigidos a moeda de `U$ 10.000` para reais e os enquadramentos sancionadores, 
 Dry-run: zero escritas; CAS negativo: zero linhas e snapshot intacto. CAS positivo: 1 linha confirmada; recibo `aplicacao-recibo-retificacao-v3.json`. Reconciliação: 5 tópicos/31 seções, conteúdo e revisão correspondentes ao recibo, 30 seções externas inalteradas, vínculos idênticos, Finanças 7/7 e Ética 20/20 intactas. Hash integral final `bf814b3908efec9be13a8ff564e62118b8c9a2115206a1412a9105d5b82b2707`. Seis renders finais Light/Dark/Sepia em 375/1200 px aprovados, incluindo zoom e overlay do Mermaid. Publicação do conteúdo ocorreu no banco; **não houve deploy da aplicação**.
 
 Artefatos e fontes detalhados: `orquestracao-03-54/saneamento-onda-7/40-legislacao-aduaneira/infracoes-01-20261130/`. Seção concluída; nenhum outro tópico iniciado.
+
+## Retificação visual — 01/12/2026 — pendência de tabelas
+
+A conclusão parcial acima foi baseada em uma validação que não comprovava a tabela no componente real. Esta retificação substitui somente essa conclusão visual: a validação integral da seção e os achados jurídicos publicados em 30/11 não foram reaplicados.
+
+### Diagnóstico e decisão editorial
+
+O conteúdo publicado antes desta retificação não tinha tabelas; a seção original também não tinha tabelas. As duas matrizes existiram apenas na proposta intermediária e foram convertidas em prosa antes da publicação. A comparação de consequências, rito e competência (RA, arts. 676–679, 688–689, 700, 735 e 774, 777–783) e a comparação dos parâmetros de insignificância (Temas 157, 1.218 e 1.143/STJ e AgRg no REsp 2.184.785/PR) permanecem no texto, com seus limites e exceções explicados nos parágrafos subsequentes. Não é necessária uma tabela para recuperar informação ausente; restaurá-las apenas por contagem duplicaria conteúdo.
+
+A causa do overflow mobile não era uma tabela nem o mapa Mermaid. O teste sem mapa manteve os mesmos 64 px de overflow no estado anterior. A medição direta localizou o texto indivisível `registro/licença/autorização/credenciamento/habilitação` no parágrafo sobre o art. 735. Foi publicada uma alteração de apresentação, inserindo espaços em torno das barras (`registro / licença / autorização / credenciamento / habilitação`), sem alterar palavras, enumeração ou sentido jurídico.
+
+### Validação do leitor e do componente real
+
+O componente efetivo `MarkdownViewer` foi montado no harness do leitor, com CSS e componentes de produção. O conteúdo atualmente publicado foi renderizado sem tabelas para verificar a página; em fixture separada foram renderizadas as duas tabelas da proposta, com comparação exata das células esperadas. Foram aprovadas 24 combinações (conteúdo publicado, conteúdo publicado sem mapa, fixture de tabelas e fixture sem mapa × Light/Dark/Sepia × 375/1200 px). Todas registraram zero overflow horizontal da página. Em 375 px, cada wrapper de tabela ficou limitado à área do artigo (343 px úteis; limites x=12–363), manteve 576 px de conteúdo interno e rolou 233 px; as células foram lidas/comparadas integralmente pelo DOM. Em 1200 px, não houve corte nem overflow de página. O mapa recebeu zoom e overlay em cada combinação do conteúdo publicado. A métrica usa `documentElement.scrollWidth` e `body.scrollWidth`, sem descontar overflow interno de componente.
+
+A aprovação distingue explicitamente: **a seção publicada não contém tabelas**, enquanto **o componente real de tabelas foi efetivamente validado** com fixture; não se afirma que tabelas existentes na seção foram validadas. A correção removeu a causa do overflow também no fixture.
+
+### Publicação e reconciliação
+
+Pré-imagem capturada antes da escrita: revisão `1d118438-dd46-4d83-8fa2-c5104390406d`, conteúdo `21827b42ddce24d2cbc3f9acc23494af463d7edba0ef9455ed4d22b6c0921e09`, 5 tópicos/31 seções; vínculos `f0a4bb740f9e8c3f9c05404fd6a6824bbdcea7c6d82564681e48da32657061e1`, Finanças Públicas 7 seções e Ética 20. Dry-run: zero escritas, uma operação prevista. Teste negativo CAS: zero linhas e snapshot inalterado. Manifesto `d05af79a06b6ad1a8ce61e07d498cfb82a25cf2f54663ae45ba47cc19cdf2261`; CAS positivo: uma linha confirmada, revisão `f044634f-858b-434f-9979-ca10f657b66d`, conteúdo `42db9883c605058e661b66d3a8333e1a47525f33cf2c3c87d9740bf08dcd0e06`. Reconciliação confirmou somente esta seção alterada; outras 30 seções, vínculos, Finanças 7/7 e Ética 20/20 preservados. Hash integral atual da disciplina: `7b594d27bc835dcf5d5033748940f4aaea1a821b3024470e9f7faafba7cff49a`.
+
+Fontes jurídicas não foram reaplicadas nesta retificação de formatação: permanecem as fontes primárias e julgados já registrados acima, conferidos em 30/11/2026; nenhuma proposição legal foi alterada. Publicação de conteúdo somente no banco. Nenhum código da aplicação foi alterado; não houve deploy da aplicação.
+
+**Critérios da disciplina comprovados para a versão e o escopo registrados: aceite integral da Legislação Aduaneira.** A conferência com conta de aluno permanece dispensada conforme o plano geral. Cobertura: 31/31 revisadas/publicadas/reconciliadas; Regimes 12/12; Infrações 01 concluída. Nenhuma revisão adicional foi iniciada.
+
+Evidências desta resolução em `orquestracao-03-54/saneamento-onda-7/40-legislacao-aduaneira/infracoes-01-20261130/`: `tabelas-v1-preimagem.json`, `tabelas-v1-preservacao.json`, `tabelas-v1-dry-run.json`, `tabelas-v1-cas-negativo.json`, `tabelas-v1-aplicacao.jsonl`, `tabelas-v1-recibo-final.json`, `tabelas-v1-reconciliacao.json`, `auditoria-conteudo-tabelas-v1.json`, `auditoria-tabelas-visual-v14.json` e capturas `auditoria-tabelas-capturas-v14/`.

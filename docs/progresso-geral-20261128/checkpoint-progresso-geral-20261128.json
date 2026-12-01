@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "date": "2026-11-30",
-  "checked_at": "2026-12-01T00:03:00-03:00",
-  "scope": "review_and_publish_infracoes_aduaneiras_sec_01",
-  "database_writes": 1,
+  "date": "2026-12-01",
+  "checked_at": "2026-12-01T01:04:20-03:00",
+  "scope": "resolve_table_visual_pending_infracoes_aduaneiras_sec_01",
+  "database_writes": 2,
   "counts": {
-    "accepted_version": 26,
-    "partial": 23,
+    "accepted_version": 27,
+    "partial": 22,
     "queued": 5
   },
-  "accepted_disciplines_percent": 48.1,
+  "accepted_disciplines_percent": 50,
   "active_topics": 543,
   "active_sections": 2053,
   "empty_disciplines": 20,
@@ -32,8 +32,8 @@
       "controle-aduaneiro-de-mercadorias-sec-06": "4ca13550-f811-442e-9279-8ca2422f2288",
       "controle-aduaneiro-de-mercadorias-sec-07": "1671d1d5-52b8-48a5-92ef-401f643f80fd"
     },
-    "full_discipline_sha256": "bf814b3908efec9be13a8ff564e62118b8c9a2115206a1412a9105d5b82b2707",
-    "next_scope": "none; stop after infracoes-e-penalidades-aduaneiras-sec-01",
+    "full_discipline_sha256": "7b594d27bc835dcf5d5033748940f4aaea1a821b3024470e9f7faafba7cff49a",
+    "next_scope": "none; stop after table issue resolution for infracoes-e-penalidades-aduaneiras-sec-01",
     "regimes_01_04_revisions": {
       "regimes-aduaneiros-sec-01": "1f986dcf-d0ce-4cfa-90d0-3adf1f8a8c5b",
       "regimes-aduaneiros-sec-02": "8d6031e0-1e63-4a59-9b88-6a07bc5d6fc3",
@@ -113,16 +113,16 @@
       "writes": 4
     },
     "infracoes_01_publication": {
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "batch": "infracoes-01-20261130",
       "section_id": "infracoes-e-penalidades-aduaneiras-sec-01",
-      "previous_revision_id": "9fd241dd-804a-4342-b661-7b55e8f08aea",
-      "current_revision_id": "1d118438-dd46-4d83-8fa2-c5104390406d",
-      "manifest_sha256": "1b841b63777631d2ddcd7eaa1fa953322e66b09e66af2f5406436cfca38c9635",
-      "receipt": "C:\\PRO\\revisoes-resumos\\orquestracao-03-54\\saneamento-onda-7\\40-legislacao-aduaneira\\infracoes-01-20261130\\aplicacao-recibo-retificacao-v3.json",
-      "reconciliation": "C:\\PRO\\revisoes-resumos\\orquestracao-03-54\\saneamento-onda-7\\40-legislacao-aduaneira\\infracoes-01-20261130\\reconciliacao-retificacao-v3.json",
-      "visual_validation": "C:\\PRO\\revisoes-resumos\\orquestracao-03-54\\saneamento-onda-7\\40-legislacao-aduaneira\\infracoes-01-20261130\\validacao-visual-retificacao-v15.json",
-      "visual_cases": 6,
+      "previous_revision_id": "1d118438-dd46-4d83-8fa2-c5104390406d",
+      "current_revision_id": "f044634f-858b-434f-9979-ca10f657b66d",
+      "manifest_sha256": "d05af79a06b6ad1a8ce61e07d498cfb82a25cf2f54663ae45ba47cc19cdf2261",
+      "receipt": "C:\\PRO\\revisoes-resumos\\orquestracao-03-54\\saneamento-onda-7\\40-legislacao-aduaneira\\infracoes-01-20261130\\tabelas-v1-recibo-final.json",
+      "reconciliation": "C:\\PRO\\revisoes-resumos\\orquestracao-03-54\\saneamento-onda-7\\40-legislacao-aduaneira\\infracoes-01-20261130\\tabelas-v1-reconciliacao.json",
+      "visual_validation": "C:\\PRO\\revisoes-resumos\\orquestracao-03-54\\saneamento-onda-7\\40-legislacao-aduaneira\\infracoes-01-20261130\\auditoria-tabelas-visual-v14.json",
+      "visual_cases": 24,
       "visual_viewports": [
         375,
         1200
@@ -137,10 +137,23 @@
       "bindings_preserved": true,
       "finances_sections": 7,
       "ethics_sections": 20,
-      "application_deploy": "not performed; database content publication only",
-      "discipline_acceptance": "partial; canonical acceptance criterion not satisfied: table component was replaced with responsive text after mobile overflow, so table validation requirement is unmet",
-      "coverage": "31/31 reviewed and reconciled"
-    }
+      "application_deploy": "not run for database content correction; no application source changed",
+      "discipline_acceptance": "accepted_version; content remains faithful as prose and the real table component passed a separate two-table fixture in all required themes/viewports",
+      "coverage": "31/31 reviewed, published and reconciled",
+      "table_pendence_resolution": {
+        "published_section_contains_tables": false,
+        "tables_were_proposal_only": true,
+        "all_comparative_information_preserved_in_prose": true,
+        "table_fixture_count": 2,
+        "table_cells_checked_exactly": true,
+        "visual_cases": 24,
+        "page_overflow_px_max": 0,
+        "mobile_table_horizontal_scroll_px": 233,
+        "map_zoom_overlay_cases": 6,
+        "root_cause": "unbreakable slash-separated list in art. 735 paragraph; spaced slash separators now wrap naturally"
+      }
+    },
+    "acceptance": "accepted_version"
   },
   "penal_especial": {
     "read_sections": 28,
@@ -683,15 +696,16 @@
     {
       "id": "40",
       "discipline": "Legislação Aduaneira",
-      "status": "partial",
+      "status": "accepted_version",
       "active_catalog": {
         "topics": 5,
         "sections": 31,
         "empty_topics": 0
       },
       "evidence_file": "40-legislacao-aduaneira.md",
-      "evidence_sha256": "87a1b2e137b04c58a3ebd3576c38afcbc228ae16dc9358e1ccfe68ced9fbaf22",
-      "individual_report_exists": true
+      "evidence_sha256": "ec47a6f988b83d228f2806a72a3916c3adfd2bb4675c2795d07ea44ad7d9551a",
+      "individual_report_exists": true,
+      "acceptance_scope": "31/31 sections, current catalog version"
     },
     {
       "id": "41",
@@ -911,4 +925,4 @@
     "financas_preserved": 7,
     "ethics_preserved": 20
   }
-}
+}\n

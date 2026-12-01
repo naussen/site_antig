@@ -1,17 +1,17 @@
 # Progresso geral — conferência de 28/11/2026
 
-## Atualização — 29/11/2026
+## Atualização — 01/12/2026
 
-A revisão de Regimes Aduaneiros09–12 foi publicada e reconciliada: a disciplina40 alcançou30/31 seções, Regimes está completo12/12 e somente Infrações01 permanece pendente. Publicação no banco; sem deploy da aplicação. O checkpoint conserva os recibos CAS e hashes.
+A resolução visual da seção Infrações e Penalidades Aduaneiras01 foi publicada no banco com CAS e reconciliada: Legislação Aduaneira alcançou31/31 seções e aceite integral para a versão revisada do catálogo. O leitor real passou em24 combinações Light/Dark/Sepia × 375/1200; a fixture validou duas tabelas e a página não teve overflow. Nenhuma revisão jurídica foi reaplicada; não houve alteração de código nem deploy da aplicação.
 
 ## Resultado comprovado
 
-**PRO Resumos:26/54 disciplinas com aceite da versão do catálogo (48,1%),23 parciais e5 na fila.** O percentual mede disciplinas com aceite registrado; não mede cobertura de edital nem qualidade integral de todos os materiais. Consulta administrativa somente leitura confirmou543 tópicos ativos e2.053 seções em54 disciplinas. Vinte disciplinas continuam sem seções ativas.
+**PRO Resumos:27/54 disciplinas com aceite da versão do catálogo (50,0%),22 parciais e5 na fila.** O percentual mede disciplinas com aceite registrado; não mede cobertura de edital nem qualidade integral de todos os materiais. Consulta administrativa somente leitura confirmou543 tópicos ativos e2.053 seções em54 disciplinas. Vinte disciplinas continuam sem seções ativas.
 
 | Grupo | Situação e limite |
 |---|---|
-|26 aceitas|01,02,03,06,07,09,11,12,15,17–23,25–28,30,34–36,39,47. Aceites individuais preservados para suas fotografias/escopos.|
-|23 parciais|20 disciplinas sem seções,04 Administração Pública,40 Legislação Aduaneira e45 Legislação Penal Especial.|
+|27 aceitas|01,02,03,06,07,09,11,12,15,17–23,25–28,30,34–36,39,40,47. Aceites individuais preservados para suas fotografias/escopos.|
+|22 parciais|20 disciplinas sem seções,04 Administração Pública e45 Legislação Penal Especial.|
 |5 na fila|48 Matemática(2 seções),49 Matemática Financeira(2),50 Microeconomia(27),51 Português(37),52 Raciocínio Lógico(6):74 seções existentes. A adição de Português em dry-run continua proposta, não publicação.|
 
 ## Divergências corrigidas nos controles
@@ -19,7 +19,7 @@ A revisão de Regimes Aduaneiros09–12 foi publicada e reconciliada: a discipli
 - **03,07 e15:** fila/plano ainda parciais, mas relatórios e recibo `cobertura-macros-20261123/reconciliacao.json` já registravam aceite do catálogo. Incorporados os aceites existentes, sem novo aceite jurídico ou reaplicação. Populações atuais56,31 e185 seções coincidem com os recibos. Macros vazios redundantes de07/15 não geram resumo duplicado.
 - **04:** substituída indicação genérica de tópicos vazios por lacunas especializadas efetivas: JMU, RISTM e CONAB.43 seções e três introduções já publicadas não esgotam os programas normativos.
 - **45:** corrigido status de não iniciada para parcial. Relatório, registro-leitura-28, diários CAS e reconciliação apoio comprovam28/112 lidas,18 seções distintas corrigidas em19 operações; restam84 para leitura e decisão de seis macros. Não confundir19 operações com19 seções distintas.
-- **40:**30/31 seções publicadas e reconciliadas; Regimes Aduaneiros01–12 completo (12/12), e somente Infrações e Penalidades Aduaneiras01 pendente. Lotes de Regimes01–04,05–08 e09–12 concluídos; o último publicou quatro seções por CAS e preservou as retificações finais da08. Os achados dirigidos da seção06 foram sanados (editorial d4e77b6; site067c7d9). Finanças7/7 e Ética20/20 preservadas. A disciplina 40 continua parcial; contagens globais26/23/5 permanecem.
+- **40:**31/31 seções publicadas/reconciliadas, Regimes12/12 e Infrações01 concluída; aceite integral para a versão revisada do catálogo. A pendência de tabela foi resolvida sem restaurar tabelas ao texto publicado: informação permaneceu em prosa, o componente real passou em fixture com duas tabelas, e a causa do overflow (lista slash-separada no parágrafo do art.735) foi corrigida por espaçamento. 24 combinações visuais passaram, zero overflow. 30 seções externas, vínculos, Finanças7/7 e Ética20/20 preservados; contagens gerais27/22/5. Publicação no banco; nenhum código/deploy da aplicação.
 
 ## Correções publicadas e fases de execução
 
@@ -61,4 +61,9 @@ Leitura direta confirmou igualdade integral do complemento06 com produção (rev
 
 ## Atualização final — Legislação Aduaneira — 01/12/2026
 
-A seção Infrações e Penalidades Aduaneiras 01 foi publicada no banco com CAS e reconciliada. Cobertura editorial da disciplina: 31/31. Finanças Públicas (7/7), Ética (20/20), 30 seções externas ao alvo e vínculos foram preservados. Regimes 01–12 não foram reaplicados. A disciplina continua parcial na fila porque o requisito canônico de validar tabela após a correção não ficou demonstrado: as tabelas foram convertidas em linhas responsivas para eliminar o overflow móvel. O tópico Regimes está concluído em 12/12; Infrações 01 conclui esta seção e o trabalho para aqui. O contador geral segue 26 aceitas, 23 parciais e 5 na fila; publicação no banco não corresponde a deploy, que não ocorreu.
+A seção Infrações e Penalidades Aduaneiras 01 foi publicada no banco com CAS e reconciliada. Cobertura editorial da disciplina: 31/31; Regimes 12/12. A pendência visual foi resolvida e o aceite integral da versão revisada do catálogo foi registrado. As duas tabelas existiram apenas na proposta intermediária; as informações comparativas estão preservadas na prosa. O MarkdownViewer real passou com fixture de duas tabelas, integridade de células, rolagem horizontal interna no celular e zero overflow da página nas 24 combinações exigidas. O overflow anterior vinha de um parágrafo com sequência sem espaços de barras, corrigido por formatação. Finanças Públicas (7/7), Ética (20/20), 30 seções externas e vínculos foram preservados. Regimes 01–12 não foram reaplicados. Totais: 27 aceitas, 22 parciais e 5 na fila. Conteúdo publicado no banco; nenhum código foi alterado ou deploy da aplicação feito. A seção foi encerrada e não se iniciou outra revisão.
+
+
+## Fechamento visual — Legislação Aduaneira — 01/12/2026
+
+A revisão da disciplina permanece fechada em 31/31 seções. A proposta intermediária de tabelas não correspondia ao conteúdo publicado nem ao texto original; comparação e limites seguem explicados na prosa. O componente MarkdownViewer foi validado com duas tabelas em fixture, células comparadas integralmente e rolagem interna móvel de 233 px, sem cortes fora do wrapper ou overflow da página. A correção textual de formatação foi publicada em `infracoes-e-penalidades-aduaneiras-sec-01`, revisão `f044634f-858b-434f-9979-ca10f657b66d`, reconciliada sob manifesto `d05af79a06b6ad1a8ce61e07d498cfb82a25cf2f54663ae45ba47cc19cdf2261`. A matriz visual teve 24/24 casos aprovados (três temas, 375/1200 px, publicado e fixtures); fontes jurídicas conferidas em 30/11/2026 não foram reaplicadas pois o delta não alterou proposições. Estado geral: 27 aceitas, 22 parciais, 5 na fila. Publicação no banco; nenhum código da aplicação foi alterado e nenhum deploy foi realizado para esta correção.
