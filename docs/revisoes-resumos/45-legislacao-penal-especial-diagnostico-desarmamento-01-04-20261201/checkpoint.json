@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-01",
+  "status": "diagnostico_concluido_recorte_registrado_sem_aplicacao",
+  "discipline": "Legislação Penal Especial",
+  "report": "45-legislacao-penal-especial.md",
+  "topic_id": "lei-10-826-03-estatuto-do-desarmamento",
+  "topic_title": "Lei 10.826/03 – Estatuto do Desarmamento",
+  "paired_empty_macro_topic": "estatuto-do-desarmamento-lei-10826",
+  "section_ids": [
+    "lei-10-826-03-estatuto-do-desarmamento-sec-01",
+    "lei-10-826-03-estatuto-do-desarmamento-sec-02",
+    "lei-10-826-03-estatuto-do-desarmamento-sec-03",
+    "lei-10-826-03-estatuto-do-desarmamento-sec-04"
+  ],
+  "remaining_in_topic": [
+    {
+      "section_id": "lei-10-826-03-estatuto-do-desarmamento-sec-05",
+      "content_unit_id": "1d8ea680-9a6c-49a4-90e2-120fc18a01f6",
+      "stable_key": "crime-conduta-e-pena-e-observacao",
+      "title": "Crime, Conduta e Pena, e Observação",
+      "sort_order": 4,
+      "current_revision_id": "7272362a-75a0-45a2-b451-c3f86751490d",
+      "content_sha256": "95e4c79a74219602471bdced787baf2ce8e0560209f198d52d27e75c767f5908"
+    },
+    {
+      "section_id": "lei-10-826-03-estatuto-do-desarmamento-sec-06",
+      "content_unit_id": "1dfa9bee-3ce5-440f-b109-24ec73a6e6c8",
+      "stable_key": "aumento-da-pena",
+      "title": "Aumento da Pena",
+      "sort_order": 5,
+      "current_revision_id": "d489b623-9424-4eae-9c17-7dbe6b134b11",
+      "content_sha256": "7a8d0163228f5c13c2dc5cffcfc9bcd8d01fda71e114241897ce524cd57d3055"
+    }
+  ],
+  "rationale": "Conforme a ordem de prioridade documentada em PROGRESSO_GERAL_2026-11-28.md (após encerrar Legislação Aduaneira em 31/31, retomar Legislação Penal Especial com 84 seções pendentes, seguida de Administração Pública e das 5 disciplinas na fila, sempre em lotes de até 5 seções), o primeiro tópico pendente por sort_order (sort_order = 1) na disciplina 45 é lei-10-826-03-estatuto-do-desarmamento (6 seções ativas). Como 6 seções excedem o teto de 5 por lote, selecionaram-se as seções 01–04 (Sinarm vs. Sigma, registro/aquisição/CRAF/comercialização, porte funcional, porte de particulares/subsistência/CAC/segurança de estrangeiros e tipos penais dos arts. 12, 14 e 16), reservando-se as seções 05–06 (arts. 13, 15, 17, 18, hediondez, majorantes dos arts. 19, 20 e 21-A, apreensão/doação do art. 25 e BNPB do art. 34-A) para o lote seguinte.",
+  "components": {
+    "texts": 4,
+    "callouts": 5,
+    "maps": 1,
+    "tables": 2,
+    "formulas": 0,
+    "quant_charts": 0,
+    "flashcards": 0,
+    "mnemonics": 0
+  },
+  "database_writes": 0,
+  "content_changes": 0,
+  "reviewed_and_accepted_sections_cumulative": 28,
+  "diagnosed_not_reviewed_sections_this_batch": 4,
+  "remaining_undisposed_sections_after_this_batch": 80,
+  "total_active_topics": 36,
+  "total_empty_macro_topics": 6,
+  "total_active_sections": 112,
+  "selected_revisions": [
+    {
+      "section_id": "lei-10-826-03-estatuto-do-desarmamento-sec-01",
+      "content_unit_id": "76408f9f-f031-4c51-bef6-fcffcf6dc98e",
+      "stable_key": "do-registro",
+      "title": "Do Registro",
+      "sort_order": 0,
+      "current_revision_id": "295ebd33-9d80-4640-9417-82ebe45782d5",
+      "content_sha256": "ab35a46374e20db739a8945be1cb298b0375478dc2159da7b931376fbf4675a7"
+    },
+    {
+      "section_id": "lei-10-826-03-estatuto-do-desarmamento-sec-02",
+      "content_unit_id": "30484793-d21d-4d51-bdf8-e8007c959179",
+      "stable_key": "do-porte",
+      "title": "Do Porte",
+      "sort_order": 1,
+      "current_revision_id": "27f333fd-c144-477f-9395-73a0da9618f4",
+      "content_sha256": "2781fcac8633efd89ad7de65c2c3069cb9a5a532a5fba59c0e62394a4aa012be"
+    },
+    {
+      "section_id": "lei-10-826-03-estatuto-do-desarmamento-sec-03",
+      "content_unit_id": "bb2afc99-2b85-410a-8e62-4a1397b1d769",
+      "stable_key": "autorizacao-do-porte-para-particulares",
+      "title": "Autorização do Porte para Particulares",
+      "sort_order": 2,
+      "current_revision_id": "6ddb82cf-1f53-4692-a996-3c7b96be9e66",
+      "content_sha256": "c70bdf20e13436f1508feec58f8556bd5fb38d76f561b0e750cb77ba64151ca2"
+    },
+    {
+      "section_id": "lei-10-826-03-estatuto-do-desarmamento-sec-04",
+      "content_unit_id": "5effa69f-dc8d-49ea-a414-a4950286b35f",
+      "stable_key": "do-s-crim-es-e-das-p-enas",
+      "title": "Do S Crim Es e das P Enas",
+      "proposed_clean_title": "Dos Crimes e das Penas",
+      "sort_order": 3,
+      "current_revision_id": "595e5c96-74a8-4a27-b495-446b5306427c",
+      "content_sha256": "8f8a571dc98d8006ca55a11da0357137dde380b104dcfe5d1cbeb234aca16af7"
+    }
+  ],
+  "full_discipline_sha256": "4b69428826475408d6578cf333e6ab5e9b846d20f3a865e3ee23d8962a9692f8",
+  "previous_45_batches_preserved": {
+    "read_sections": 28,
+    "corrected_distinct_sections": 18,
+    "cas_operations": 19,
+    "last_manifest_sha256": "1a55c99a1a26768c85a3400fca9e754d9766399624e245b08db09bccbfff987c",
+    "all_84_pending_equal_to_initial_snapshot": true
+  },
+  "aduaneira_acceptance_preserved": {
+    "topics": 5,
+    "sections": 31,
+    "infracoes_01_revision_id": "f044634f-858b-434f-9979-ca10f657b66d",
+    "full_discipline_sha256": "7b594d27bc835dcf5d5033748940f4aaea1a821b3024470e9f7faafba7cff49a",
+    "all_31_preserved": true
+  },
+  "financas_acceptance_preserved": {
+    "sections": 7,
+    "all_contents_and_revisions_equal": true
+  },
+  "ethics_acceptance_preserved": {
+    "sections": 20,
+    "all_contents_and_revisions_equal": true
+  },
+  "queue_counts_unchanged": {
+    "accepted_version": 27,
+    "partial": 22,
+    "queued": 5
+  },
+  "next_action": "Revisar exclusivamente lei-10-826-03-estatuto-do-desarmamento-sec-01 a sec-04 conforme achados.json e fontes.json, publicar com proteção CAS, validar visualmente 24 combinações + zoom/overlay, reconciliar as 112 seções e parar antes de sec-05 e sec-06."
+}

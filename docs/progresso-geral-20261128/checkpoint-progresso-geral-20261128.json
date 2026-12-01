@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "date": "2026-12-01",
-  "checked_at": "2026-12-01T01:08:19-03:00",
-  "scope": "resolve_table_visual_pending_infracoes_aduaneiras_sec_01",
-  "database_writes": 2,
+  "checked_at": "2026-12-01T19:42:21-03:00",
+  "scope": "diagnostico_legislacao_penal_especial_desarmamento_01_04",
+  "database_writes": 0,
   "counts": {
     "accepted_version": 27,
     "partial": 22,
@@ -160,7 +160,43 @@
     "total_sections": 112,
     "corrected_distinct_sections": 18,
     "cas_operations": 19,
-    "pending_sections": 84
+    "pending_sections": 84,
+    "full_discipline_sha256": "4b69428826475408d6578cf333e6ab5e9b846d20f3a865e3ee23d8962a9692f8",
+    "diagnosed_next_batch": {
+      "checked_at": "2026-12-01T22:42:21Z",
+      "batch": "diagnostico-desarmamento-01-04-20261201",
+      "topic_id": "lei-10-826-03-estatuto-do-desarmamento",
+      "paired_empty_macro_topic": "estatuto-do-desarmamento-lei-10826",
+      "section_ids": [
+        "lei-10-826-03-estatuto-do-desarmamento-sec-01",
+        "lei-10-826-03-estatuto-do-desarmamento-sec-02",
+        "lei-10-826-03-estatuto-do-desarmamento-sec-03",
+        "lei-10-826-03-estatuto-do-desarmamento-sec-04"
+      ],
+      "reserved_remaining_in_topic": [
+        "lei-10-826-03-estatuto-do-desarmamento-sec-05",
+        "lei-10-826-03-estatuto-do-desarmamento-sec-06"
+      ],
+      "revisions": {
+        "lei-10-826-03-estatuto-do-desarmamento-sec-01": "295ebd33-9d80-4640-9417-82ebe45782d5",
+        "lei-10-826-03-estatuto-do-desarmamento-sec-02": "27f333fd-c144-477f-9395-73a0da9618f4",
+        "lei-10-826-03-estatuto-do-desarmamento-sec-03": "6ddb82cf-1f53-4692-a996-3c7b96be9e66",
+        "lei-10-826-03-estatuto-do-desarmamento-sec-04": "595e5c96-74a8-4a27-b495-446b5306427c"
+      },
+      "components": {
+        "texts": 4,
+        "callouts": 5,
+        "maps": 1,
+        "tables": 2,
+        "formulas": 0,
+        "quant_charts": 0,
+        "flashcards": 0,
+        "mnemonics": 0
+      },
+      "database_writes": 0,
+      "content_changes": 0,
+      "checkpoint_file": "docs/revisoes-resumos/45-legislacao-penal-especial-diagnostico-desarmamento-01-04-20261201/checkpoint.json"
+    }
   },
   "deploys": [
     {
@@ -769,7 +805,7 @@
         "empty_topics": 6
       },
       "evidence_file": "45-legislacao-penal-especial.md",
-      "evidence_sha256": "dd6468af6163f836771b49547e1d29097ff35994c1c1a753d2e53b1db22fd822",
+      "evidence_sha256": "e9e0de30b4c77c4fdfa397a33f642f7d58e68d24f86ec41ed017f97c00006f87",
       "individual_report_exists": true
     },
     {
