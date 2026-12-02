@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-02",
+  "objective": "Revisão e publicação exclusiva do Estatuto do Desarmamento 05–06",
+  "database_publication": {
+    "status": "published_and_reconciled",
+    "topic_id": "lei-10-826-03-estatuto-do-desarmamento",
+    "scope": [
+      "lei-10-826-03-estatuto-do-desarmamento-sec-05",
+      "lei-10-826-03-estatuto-do-desarmamento-sec-06"
+    ],
+    "manifest_sha256": "396b29fd522c43b4a020755a8286e877f9555cea6c541372299212d7d2debf62",
+    "preimage_at": "2026-12-02T03:41:54.034Z",
+    "preimage_discipline_sections": 112,
+    "dry_run": {
+      "status": "passed",
+      "path": "C:/PRO/revisoes-resumos/orquestracao-03-54/saneamento-onda-7/45-legislacao-penal-especial/desarmamento-05-06-20261202/dry-run.txt",
+      "scope_note": "Importador simulou payload de tópico com seis seções; escrita efetuada somente via manifesto CAS de duas operações."
+    },
+    "negative_cas": {
+      "tested_at": "2026-12-02T03:46:23.623Z",
+      "ok": true,
+      "section_id": "lei-10-826-03-estatuto-do-desarmamento-sec-05",
+      "expected_revision_id_used": "00000000-0000-0000-0000-000000000000",
+      "actual_revision_id": "7272362a-75a0-45a2-b451-c3f86751490d",
+      "rows_affected": 0,
+      "state_unchanged": true
+    },
+    "receipt": [
+      {
+        "section_id": "lei-10-826-03-estatuto-do-desarmamento-sec-05",
+        "status": "confirmed",
+        "rows_affected": 1,
+        "revision_id": "8fc03e23-c226-4637-959f-3712aa1f9eb4"
+      },
+      {
+        "section_id": "lei-10-826-03-estatuto-do-desarmamento-sec-06",
+        "status": "confirmed",
+        "rows_affected": 1,
+        "revision_id": "904021a2-9576-4fa6-a1d2-d72b3e23be0a"
+      }
+    ],
+    "reconciliation": {
+      "ok": true,
+      "topics": 36,
+      "sections": 112,
+      "outside_scope_preserved": 110,
+      "all_revision_ids_verified": true,
+      "bindings_unchanged": true,
+      "empty_macro_preserved": true,
+      "aduaneira": 31,
+      "financas": 7,
+      "ethics": 20,
+      "full_discipline_sha256": "c2ccbb5f4edf3ad4b7f921f04494f9469ac78a5740263ad88780a74b98cc5f1b"
+    }
+  },
+  "review": {
+    "components": {
+      "sections": 2,
+      "texts": 2,
+      "callouts_reviewed": 4,
+      "callouts_final": 5,
+      "maps_reviewed": 1,
+      "maps_fixed": 1,
+      "tables_reviewed": 1,
+      "tables_final": 1,
+      "table_shape": {
+        "rows": 5,
+        "columns": 4
+      },
+      "formulas": 0,
+      "flashcards": 0,
+      "mnemonics": 0
+    },
+    "corrections": [
+      "Art. 13: pena e destinatários do dever de cautela/comunicação em 24 horas explicitados.",
+      "Art. 15: pena e subsidiariedade; efeito da ADI 3.112 individualizado para o parágrafo único.",
+      "Arts. 17–18: penas vigentes, equiparações e condição probatória para agente policial disfarçado incluídas.",
+      "Hediondez dos arts. 16, § 2º, 17 e 18 separada da vedação à fiança; art. 21 e prisão cautelar tratados à luz da ADI 3.112.",
+      "Arts. 19, 20 e 21-A distinguidos por crimes, condições e frações; Lei 15.358/2026 refletida.",
+      "Arts. 25 e 34-A atualizados, incluindo destinação de armas ligadas ao tráfico e gestão do BNPB pela perícia oficial.",
+      "Mapa Mermaid corrigido; tabela inverídica substituída por quadro comparativo normativo."
+    ],
+    "reforma_tributaria": "não aplicável ao tema e às seções revisadas"
+  },
+  "sources": [
+    {
+      "title": "Lei nº 10.826/2003, texto compilado",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+      "devices": [
+        "arts. 13, 15, 17–21-A, 25 e 34-A"
+      ],
+      "checked_at": "2026-12-02",
+      "note": "Texto compilado consultado; art. 21 confrontado com controle concentrado do STF."
+    },
+    {
+      "title": "Lei nº 8.072/1990, texto compilado",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8072.htm",
+      "devices": [
+        "art. 1º, parágrafo único, II–IV",
+        "art. 2º, II"
+      ],
+      "checked_at": "2026-12-02"
+    },
+    {
+      "title": "Constituição da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "devices": [
+        "art. 5º, XLIII"
+      ],
+      "checked_at": "2026-12-02"
+    },
+    {
+      "title": "STF, ADI 3.112/DF — acórdão e notícia institucional do julgamento",
+      "url": "https://noticias.stf.jus.br/postsnoticias/supremo-declara-inconstitucionalidade-de-tres-dispositivos-do-estatuto-do-desarmamento/",
+      "devices": [
+        "arts. 14, parágrafo único; 15, parágrafo único; 21 da Lei nº 10.826/2003"
+      ],
+      "checked_at": "2026-12-02",
+      "status": "julgada; inconstitucionalidades declaradas pelo Plenário"
+    },
+    {
+      "title": "STJ, Súmula 668",
+      "url": "https://scon.stj.jus.br/SCON/sumstj/toc.jsp?livre=%40num%3D668",
+      "devices": [
+        "art. 16, § 1º, IV, Lei nº 10.826/2003",
+        "art. 1º da Lei nº 8.072/1990"
+      ],
+      "checked_at": "2026-12-02",
+      "status": "enunciado aprovado pela Terceira Seção em 18/04/2024; DJe 22/04/2024"
+    },
+    {
+      "title": "STJ, Tema Repetitivo 596",
+      "url": "https://scon.stj.jus.br/SCON/pesquisar.jsp?b=ACOR&fr=veja&i=1&livre=%28%27RESP%27+INPATH%28CLAP%29+AND+%271311408%27+INPATH%28NUM%29%29",
+      "devices": [
+        "art. 32 da Lei nº 10.826/2003"
+      ],
+      "checked_at": "2026-12-02",
+      "status": "trânsito em julgado; referência apenas contextual, sem alteração desta seção"
+    }
+  ],
+  "visual_validation": {
+    "status": "passed",
+    "published_content_matched_by_reconciliation": true,
+    "cases": 12,
+    "passed": 12,
+    "failed": 0,
+    "themes": [
+      "light",
+      "dark",
+      "sepia"
+    ],
+    "widths_px": [
+      375,
+      1200
+    ],
+    "table_cases": 6,
+    "table_cell_integrity": true,
+    "map_zoom_overlay_cases": 6,
+    "page_overflow_cases": 12,
+    "screenshots": "C:/PRO/revisoes-resumos/orquestracao-03-54/saneamento-onda-7/45-legislacao-penal-especial/desarmamento-05-06-20261202/capturas"
+  },
+  "progress": {
+    "discipline": "Legislação Penal Especial",
+    "reviewed": 34,
+    "total": 112,
+    "pending": 78,
+    "status": "partial",
+    "accepted": false,
+    "topic_sections_reviewed": 6,
+    "topic_total": 6,
+    "global_counts": {
+      "accepted": 27,
+      "partial": 22,
+      "queued": 5
+    }
+  },
+  "application_deploy": {
+    "application_code_changed": false,
+    "deploy_performed": false,
+    "deploy_status": "not checked as this task published database content and documentation push is pending"
+  },
+  "operational_receipts": {
+    "preimagem.json": {
+      "path": "C:/PRO/revisoes-resumos/orquestracao-03-54/saneamento-onda-7/45-legislacao-penal-especial/desarmamento-05-06-20261202/preimagem.json",
+      "sha256": "ff4cd0b84e5d66e27b4b4551eaf12143b6a6daa97d2f9c35ab7e9fe13407ecc6"
+    },
+    "dry-run.txt": {
+      "path": "C:/PRO/revisoes-resumos/orquestracao-03-54/saneamento-onda-7/45-legislacao-penal-especial/desarmamento-05-06-20261202/dry-run.txt",
+      "sha256": "f84e60872011787e6fc5063b1d3f4b04726e5ee6ffd44adf09e52e8649e09d42"
+    },
+    "manifesto.json": {
+      "path": "C:/PRO/revisoes-resumos/orquestracao-03-54/saneamento-onda-7/45-legislacao-penal-especial/desarmamento-05-06-20261202/manifesto.json",
+      "sha256": "311be8b537c79ab005453bc1862c48e906fbae831dbb5d3e40d9719935f03bc2"
+    },
+    "concorrencia-negativo.json": {
+      "path": "C:/PRO/revisoes-resumos/orquestracao-03-54/saneamento-onda-7/45-legislacao-penal-especial/desarmamento-05-06-20261202/concorrencia-negativo.json",
+      "sha256": "c09549de3a227ed47f580d6db5355af9c274c800e5cc3cc1abc6f795ca36353f"
+    },
+    "aplicacao.jsonl": {
+      "path": "C:/PRO/revisoes-resumos/orquestracao-03-54/saneamento-onda-7/45-legislacao-penal-especial/desarmamento-05-06-20261202/aplicacao.jsonl",
+      "sha256": "073cda312a92c76f13fcbc79a5d67fbb24035c3bd81a8edf7bb1ae21414bc570"
+    },
+    "aplicacao-recibo.json": {
+      "path": "C:/PRO/revisoes-resumos/orquestracao-03-54/saneamento-onda-7/45-legislacao-penal-especial/desarmamento-05-06-20261202/aplicacao-recibo.json",
+      "sha256": "71e7b5bd2506349fde4d39f858c96b6dfff3804b3339e17de84502103d9946ce"
+    },
+    "reconciliacao.json": {
+      "path": "C:/PRO/revisoes-resumos/orquestracao-03-54/saneamento-onda-7/45-legislacao-penal-especial/desarmamento-05-06-20261202/reconciliacao.json",
+      "sha256": "a764026954169ac5a49828b2de97f9332804d25ea992d3511e7a95e524ade51e"
+    },
+    "visual-publicado-visual.json": {
+      "path": "C:/PRO/revisoes-resumos/orquestracao-03-54/saneamento-onda-7/45-legislacao-penal-especial/desarmamento-05-06-20261202/visual-publicado-visual.json",
+      "sha256": "80345d537f4dfd8d72a928bf58b5540dbdb8ffa847898d6feecdccb700c788d6"
+    },
+    "fontes.json": {
+      "path": "C:/PRO/revisoes-resumos/orquestracao-03-54/saneamento-onda-7/45-legislacao-penal-especial/desarmamento-05-06-20261202/fontes.json",
+      "sha256": "9c02c32c735bdb6013bcc8b439aea377282900a1979e3b5bd52661a3ee2a2ef4"
+    }
+  }
+}

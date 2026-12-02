@@ -1,3 +1,9 @@
+## 2026-12-02 — Penal Especial: Estatuto do Desarmamento 05–06 concluído
+
+- Corrigidas penas e efeitos jurisprudenciais dos arts. 13, 15, 17 e 18; diferenciadas hediondez, fiança e liberdade provisória; atualização das majorantes dos arts. 19, 20 e 21-A, destinação do art. 25 e BNPB. Mermaid corrigido e tabela jurídica inválida substituída por comparação das hipóteses legais.
+- Duas operações CAS publicadas e reconciliadas; 110 seções externas, vínculos, Aduaneira 31/31, Finanças 7/7, Ética 20/20 e macro vazio preservados. Validação visual pós-publicação: 12/12 casos.
+- Penal Especial: 34/112 revisadas, 78 pendentes, disciplina parcial. Evidência em `docs/progresso-geral-20261128/evidencias/desarmamento-05-06-20261202.json`; publicação no banco, sem alteração da aplicação/deploy.
+
 ## 2026-12-01 — Legislação Penal Especial: Estatuto do Desarmamento 01–04 concluído
 
 - Quatro seções publicadas e reconciliadas por CAS; título OCR da sec-04 corrigido para “Dos Crimes e das Penas”. Revisões `87d311e9-6ada-4575-956e-7f83c7f6033e`, `d052d827-4120-4547-a5b3-4b8acd61c426`, `f8da65dc-013e-49f9-80c5-17f68c8654ae` e `a2ad2593-0e70-41bc-ad4e-37d7a29e019c`. Validação no leitor real:24/24 Light/Dark/Sepia × 375/1200, 300 comparações de células, rolagem horizontal testada, zero overflow da página e zoom/overlay do mapa em6 casos. Reconciliação confirmou112 seções, vínculos e preservação externa, inclusive 05–06, Aduaneira31/31, Finanças7/7 e Ética20/20. Penal Especial:32/112 revisadas,80 pendentes, permanece parcial. Fontes oficiais, dispositivos, estados jurisprudenciais, pré-imagem, dry-run, CAS negativo, recibos e hashes: `docs/progresso-geral-20261128/evidencias/desarmamento-01-04-20261201.json`. Publicação no banco; deploy da aplicação não realizado por esta publicação.

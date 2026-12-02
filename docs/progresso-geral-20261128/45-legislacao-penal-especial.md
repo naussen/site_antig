@@ -1,3 +1,15 @@
+## Publicação e reconciliação — Estatuto do Desarmamento 05–06 — 02/12/2026 — parcial [~]
+
+As seções 05–06 foram examinadas integralmente e publicadas por duas operações CAS sob o manifesto `396b29fd522c43b4a020755a8286e877f9555cea6c541372299212d7d2debf62`. A seção 05 corrigiu penas dos arts. 13, 15, 17 e 18, qualificações hediondas e efeitos da ADI 3.112; o Mermaid foi corrigido. A seção 06 substituiu a tabela materialmente incorreta por quadro comparativo dos arts. 19, 20 e 21-A, e atualizou destinação do art. 25 e BNPB (art. 34-A). Revisões atuais: `8fc03e23-c226-4637-959f-3712aa1f9eb4` (05) e `904021a2-9576-4fa6-a1d2-d72b3e23be0a` (06).
+
+Reconciliação ao vivo: 36 tópicos/112 seções conferidos; conteúdo, revisões e vínculos reconciliados; 110 seções fora do lote preservadas. Aduaneira 31/31, Finanças 7/7, Ética 20/20 e macro vazio preservados. O tópico preenchido do Estatuto está revisado em 6/6 seções. Penal Especial: **34/112 revisadas, 78 pendentes**; segue parcial e sem aceite. A decisão sobre o tópico macro vazio permanece pendente e fora desta publicação.
+
+Leitor real: 12/12 combinações (05–06 × Light/Dark/Sepia × 375/1200 px), sem overflow de página; tabela com 5 linhas e 4 colunas, sem células vazias ou cortes; zoom/overlay do mapa aprovado nas seis combinações da seção 05. Evidência, fontes oficiais com dispositivos e data, manifesto, recibos, pré-imagem, dry-run, CAS negativo, reconciliação e imagens: [evidência 05–06](evidencias/desarmamento-05-06-20261202.json). Os recibos operacionais completos estão em `C:\PRO\revisoes-resumos\orquestracao-03-54\saneamento-onda-7\45-legislacao-penal-especial\desarmamento-05-06-20261202\`.
+
+Fontes jurídicas conferidas em 02/12/2026. Lei nº 10.826/2003, arts. 13, 15, 17–21-A, 25 e 34-A; Lei nº 8.072/1990, art. 1º, parágrafo único, II–IV, e art. 2º, II; CF, art. 5º, XLIII; STF, ADI 3.112 (julgada: inconstitucionalidade dos parágrafos únicos dos arts. 14 e 15 e do art. 21); STJ, Súmula 668 (Terceira Seção, 18/04/2024, DJe 22/04/2024). Links completos constam no JSON de evidência. Reforma tributária não é pertinente às seções.
+
+Publicação no banco concluída. Não houve alteração de código nem deploy da aplicação. O estado do deploy será conferido após o push documental.
+
 # Legislação Penal Especial
 
 ## Publicação reconciliada — Estatuto do Desarmamento 01–04 — 01/12/2026 — parcial [~]

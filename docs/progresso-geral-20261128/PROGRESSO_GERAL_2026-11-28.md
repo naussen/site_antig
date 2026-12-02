@@ -1,8 +1,12 @@
 # Progresso geral — conferência de 28/11/2026
 
+## Atualização de 02/12/2026 — Penal Especial 05–06 publicado
+
+As duas seções finais do tópico Estatuto do Desarmamento foram revisadas, publicadas por CAS e reconciliadas. Matriz visual pós-publicação: 12/12 casos Light/Dark/Sepia × 375/1200 px; tabela 5×4 sem células vazias/cortes; zoom/overlay do mapa em seis casos; nenhum overflow. Penal Especial: 34/112 revisadas, 78 pendentes; permanece parcial. Evidência: `evidencias/desarmamento-05-06-20261202.json`. Contagens gerais mantidas: 27 aceitas, 22 parciais e 5 na fila. Tópico preenchido concluído em 6/6; decisão sobre o rótulo macro vazio continua pendente.
+
 ## Atualização de 01/12/2026 — Penal Especial 01–04 publicado
 
-Quatro seções do Estatuto do Desarmamento foram publicadas e reconciliadas. A validação independente no leitor real passou em24/24 combinações Light/Dark/Sepia × 375/1200 px, com 300 comparações de células, rolagem horizontal testada, sem overflow da página e zoom/overlay do mapa. Legislação Penal Especial permanece parcial:32/112 revisadas,80 pendentes. Evidência: `evidencias/desarmamento-01-04-20261201.json`. Contagens globais inalteradas:27 aceitas,22 parciais,5 na fila.
+Quatro seções do Estatuto do Desarmamento foram publicadas e reconciliadas. A validação independente no leitor real passou em24/24 combinações Light/Dark/Sepia × 375/1200 px, com 300 comparações de células, rolagem horizontal testada, sem overflow da página e zoom/overlay do mapa. Legislação Penal Especial permanece parcial:34/112 revisadas,78 pendentes. Evidência: `evidencias/desarmamento-05-06-20261202.json`. Contagens globais inalteradas:27 aceitas,22 parciais,5 na fila.
 
 ### Diagnóstico pré-publicação — Legislação Penal Especial (Estatuto do Desarmamento 01–04) — 01/12/2026
 
@@ -26,7 +30,7 @@ A resolução visual da seção Infrações e Penalidades Aduaneiras01 foi publi
 
 - **03,07 e15:** fila/plano ainda parciais, mas relatórios e recibo `cobertura-macros-20261123/reconciliacao.json` já registravam aceite do catálogo. Incorporados os aceites existentes, sem novo aceite jurídico ou reaplicação. Populações atuais56,31 e185 seções coincidem com os recibos. Macros vazios redundantes de07/15 não geram resumo duplicado.
 - **04:** substituída indicação genérica de tópicos vazios por lacunas especializadas efetivas: JMU, RISTM e CONAB.43 seções e três introduções já publicadas não esgotam os programas normativos.
-- **45:** corrigido status de não iniciada para parcial. Relatório, registro-leitura-28, diários CAS e reconciliação apoio comprovam28/112 lidas,18 seções distintas corrigidas em19 operações; restam84 para leitura e decisão de seis macros. Não confundir19 operações com19 seções distintas.
+- **45:** parcial. Atualização de02/12 confirma34/112 revisadas,24 seções distintas corrigidas em25 operações CAS; Estatuto do Desarmamento concluído em6/6, restam78 seções e decisão documentada sobre o macro vazio. Não confundir operações CAS com seções distintas.
 - **40:**31/31 seções publicadas/reconciliadas, Regimes12/12 e Infrações01 concluída; aceite integral para a versão revisada do catálogo. A pendência de tabela foi resolvida sem restaurar tabelas ao texto publicado: informação permaneceu em prosa, o componente real passou em fixture com duas tabelas, e a causa do overflow (lista slash-separada no parágrafo do art.735) foi corrigida por espaçamento. 24 combinações visuais passaram, zero overflow. 30 seções externas, vínculos, Finanças7/7 e Ética20/20 preservados; contagens gerais27/22/5. Publicação no banco; nenhum código/deploy da aplicação.
 
 ## Correções publicadas e fases de execução
@@ -35,9 +39,9 @@ A resolução visual da seção Infrações e Penalidades Aduaneiras01 foi publi
 |---|---|
 |ARM/AFO|Aceites23/11 e116/116 refutações tratadas;84 seções reconciliadas. Não reaplicar.|
 |Ondas1–6|Recibos das ondas e relatórios individuais sustentam os aceites; Tributário23 tópicos/327 seções e Penal7/108 incorporam adições. Algumas validações visuais históricas foram amostrais, não censo visual.|
-|Onda7 aceita|Estatística11/11; Informática55/55; Macroeconomia20/20; Ética20/20; Finanças7/7. Aceites e conciliações cadastrais preservados.|
+|Onda7 aceita|Estatística11/11; Informática55/55; Macroeconomia20/20; Ética20/20; Finanças7/7. Penal Especial45 permanece parcial (34/112), sem aceite integral.|
 |Aduaneira40|30/31 seções publicadas e reconciliadas: Jurisdição01–05, Tributos01–06, Controle01–07 e Regimes01–12 completos. Apenas Infrações01 pendente; Finanças7/7 e Ética20/20 preservadas.|
-|Penal Especial45|Pacotes lei8137, BTN, segurança e apoio já aplicados; último manifesto `1a55c99a1a26768c85a3400fca9e754d9766399624e245b08db09bccbfff987c`, reconciliação112 revisões. Não usar fotografia inicial como estado vigente.|
+|Penal Especial45|34/112 revisadas,24 distintas corrigidas em25 CAS; Estatuto do Desarmamento6/6 concluído, macro vazio aguardando decisão. Hash vivo `c2ccbb5f4edf3ad4b7f921f04494f9469ac78a5740263ad88780a74b98cc5f1b`; reconciliação112 revisões. Não usar fotografia inicial como estado vigente.|
 |Falhas Netlify|Auditoria dos105 deploys retidos e34 logs de falha identificou quatro causas já corrigidas; não repetir deploys antigos. Ver `docs/AUDITORIA_FALHAS_NETLIFY_2026-11-28.md` no site. Histórico vermelho permanece histórico.|
 |PRO Legis|91 normas novas importadas; recibo posterior confirma106 leis publicadas,107 versões publicadas e95.501 fragmentos preservados. Fluxo editorial removido conforme autorização expressa: importações novas publicam atomicamente, preservando autenticação/RLS/auditoria. Não reinstalar revisão editorial.|
 |Rótulos técnicos Legis|Código00c0a5e publicado: omitidos rótulos como “Bloco3 da fonte oficial” na apresentação e contexto de notas; texto oficial, IDs, hashes e referências internas permanecem no banco. Não houve limpeza destrutiva do corpus.|
