@@ -1936,6 +1936,13 @@ body {
   .markdown-content tbody tr:hover td:first-child {
     background: color-mix(in srgb, var(--accent-soft) 72%, var(--bg-card));
   }
+
+  .markdown-content table:has(:is(th, td):nth-child(3)) :is(th, td):first-child {
+    position: static;
+    left: auto;
+    z-index: auto;
+    box-shadow: none;
+  }
 }
 
 /* =============================================================================
