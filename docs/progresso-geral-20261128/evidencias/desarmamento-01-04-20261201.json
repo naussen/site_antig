@@ -305,7 +305,6 @@
       1200
     ],
     "sections": 4,
-    "rendered_table_cells_compared_per_mobile_combo": 45,
     "table_scrolling": "Playwright horizontal wheel reached the final cell; page width stayed equal to viewport",
     "mobile_scroll_max_px": {
       "sec02": 233,
@@ -314,7 +313,26 @@
     "map_zoom_overlay_combinations": 6,
     "no_page_overflow": true,
     "screenshots_relative_path": "../../../revisoes-resumos/orquestracao-03-54/saneamento-onda-7/45-legislacao-penal-especial/desarmamento-01-04-20261201/auditoria-independente-20261201/capturas",
-    "visual_receipt_relative_path": "../../../revisoes-resumos/orquestracao-03-54/saneamento-onda-7/45-legislacao-penal-especial/desarmamento-01-04-20261201/auditoria-independente-20261201/render-input-visual.json"
+    "visual_receipt_relative_path": "../../../revisoes-resumos/orquestracao-03-54/saneamento-onda-7/45-legislacao-penal-especial/desarmamento-01-04-20261201/auditoria-independente-20261201/render-input-visual.json",
+    "table_cell_comparisons": {
+      "all_combinations": 300,
+      "mobile_375px": 150,
+      "table_cases": 12
+    },
+    "mobile_table_scroll_checks": [
+      {
+        "section": "sec-02",
+        "max_scroll_px": 233,
+        "observed_scroll_left_px": 227,
+        "last_cell_visible": true
+      },
+      {
+        "section": "sec-04",
+        "max_scroll_px": 274,
+        "observed_scroll_left_px": 268,
+        "last_cell_visible": true
+      }
+    ]
   },
   "review_progress": {
     "before": 28,
@@ -326,7 +344,7 @@
     "accepted": false
   },
   "limitations": [
-    "Site deploy was not performed by database content publication. The upcoming documentation-only Git push with skip CI will be checked separately.",
-    "The editorial checkout has pre-existing unrelated modifications; only explicitly scoped files will be staged if its history is committed."
+    "The editorial checkout has pre-existing unrelated modifications; only explicitly scoped files will be staged if its history is committed.",
+    "No application deploy was invoked. Documentation push used [skip ci]. Netlify CLI deploy:list exited with code 2, so an independent production-deploy status could not be verified in this run."
   ]
 }
