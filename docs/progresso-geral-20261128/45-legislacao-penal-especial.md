@@ -20,7 +20,7 @@ SELECT vivo confirmou 36 tópicos e 112 seções; conteúdo, revisões e víncul
 
 O leitor real passou em 24/24 combinações (quatro seções × três temas × 375/1200 px); foram comparadas 300 ocorrências de células renderizadas com o Markdown, exercitada a rolagem horizontal até a última célula e testado zoom/overlay do mapa nas seis combinações da seção 01. Sem overflow da página ou erro de renderização. Fontes com URLs, dispositivos, estados processuais e data; imagens, recibos, pré-imagem, dry-run, CAS negativo e hashes: [evidência independente](evidencias/desarmamento-01-04-20261201.json).
 
-Publicação de conteúdo no banco concluída. Não houve deploy da aplicação nesta publicação. Próximo passo: revisar apenas 05–06; a disciplina segue parcial.
+Publicação de conteúdo no banco concluída. Não houve deploy da aplicação nesta publicação. No checkpoint de 01/12, o próximo passo era revisar 05–06, concluído no registro atual acima. A disciplina segue parcial; decisão sobre o macro vazio pendente antes de novo lote.
 
 ### Diagnóstico pré-publicação de 01/12/2026 (fotografia histórica) — Tópico `lei-10-826-03-estatuto-do-desarmamento` (seções 01–04) — parcial `[~]`
 
