@@ -1,6 +1,16 @@
 # Legislação Penal Especial
 
-## Diagnóstico vigente de 01/12/2026 — Tópico `lei-10-826-03-estatuto-do-desarmamento` (seções 01–04) — parcial `[~]`
+## Publicação reconciliada — Estatuto do Desarmamento 01–04 — 01/12/2026 — parcial [~]
+
+Quatro seções foram publicadas por quatro operações CAS sob o manifesto `65996900a8487f818a3772b5c9022ef06ad11bffa41bd11e306eed39870f1472`. A seção 04 recebeu o título correto **Dos Crimes e das Penas**. A revisão jurídica não identificou necessidade de retificação posterior. Revisões: `87d311e9-6ada-4575-956e-7f83c7f6033e`, `d052d827-4120-4547-a5b3-4b8acd61c426`, `f8da65dc-013e-49f9-80c5-17f68c8654ae` e `a2ad2593-0e70-41bc-ad4e-37d7a29e019c`.
+
+SELECT vivo confirmou 36 tópicos e 112 seções; conteúdo, revisões e vínculos reconciliados. As 108 seções externas, 05–06, as 28 anteriores, o macro vazio, Legislação Aduaneira 31/31 (Infrações 01 preservada), Finanças 7/7 e Ética 20/20 permanecem intactas. Resultado da disciplina: **32/112 revisadas, 80 pendentes, parcial e sem aceite**.
+
+O leitor real passou em 24/24 combinações (quatro seções × três temas × 375/1200 px); foram comparadas 300 ocorrências de células renderizadas com o Markdown, exercitada a rolagem horizontal até a última célula e testado zoom/overlay do mapa nas seis combinações da seção 01. Sem overflow da página ou erro de renderização. Fontes com URLs, dispositivos, estados processuais e data; imagens, recibos, pré-imagem, dry-run, CAS negativo e hashes: [evidência independente](evidencias/desarmamento-01-04-20261201.json).
+
+Publicação de conteúdo no banco concluída. Não houve deploy da aplicação nesta publicação. Próximo passo: revisar apenas 05–06; a disciplina segue parcial.
+
+### Diagnóstico pré-publicação de 01/12/2026 (fotografia histórica) — Tópico `lei-10-826-03-estatuto-do-desarmamento` (seções 01–04) — parcial `[~]`
 
 **Diagnóstico somente leitura (`0` escritas no banco e `0` alterações de conteúdo)** do próximo recorte prioritário após o aceite integral de Legislação Aduaneira (`31/31`, incluída `infracoes-e-penalidades-aduaneiras-sec-01` na revisão `f044634f-858b-434f-9979-ca10f657b66d`). Conforme a ordem documentada em `PROGRESSO_GERAL_2026-11-28.md` (retomar `45 — Legislação Penal Especial` antes de `04 — Administração Pública` e das `5` disciplinas na fila), o primeiro tópico pendente por `sort_order` (`sort_order = 1`) é **`lei-10-826-03-estatuto-do-desarmamento`** (*Lei 10.826/03 – Estatuto do Desarmamento*), com **`6` seções ativas** (acima do teto de `5` seções por lote).
 

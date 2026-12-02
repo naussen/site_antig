@@ -1,0 +1,332 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-01",
+  "objective": "Revisão e publicação restrita às seções 01–04 do tópico Estatuto do Desarmamento",
+  "database_publication": {
+    "status": "published_and_reconciled",
+    "scope": [
+      "lei-10-826-03-estatuto-do-desarmamento-sec-01",
+      "lei-10-826-03-estatuto-do-desarmamento-sec-02",
+      "lei-10-826-03-estatuto-do-desarmamento-sec-03",
+      "lei-10-826-03-estatuto-do-desarmamento-sec-04"
+    ],
+    "operations": [
+      {
+        "op_id": "lei-10-826-03-estatuto-do-desarmamento-sec-01",
+        "status": "confirmed",
+        "rowsAffected": 1,
+        "revision_after": "87d311e9-6ada-4575-956e-7f83c7f6033e"
+      },
+      {
+        "op_id": "lei-10-826-03-estatuto-do-desarmamento-sec-02",
+        "status": "confirmed",
+        "rowsAffected": 1,
+        "revision_after": "d052d827-4120-4547-a5b3-4b8acd61c426"
+      },
+      {
+        "op_id": "lei-10-826-03-estatuto-do-desarmamento-sec-03",
+        "status": "confirmed",
+        "rowsAffected": 1,
+        "revision_after": "f8da65dc-013e-49f9-80c5-17f68c8654ae"
+      },
+      {
+        "op_id": "lei-10-826-03-estatuto-do-desarmamento-sec-04",
+        "status": "confirmed",
+        "rowsAffected": 1,
+        "revision_after": "a2ad2593-0e70-41bc-ad4e-37d7a29e019c"
+      }
+    ],
+    "manifest_sha256": "65996900a8487f818a3772b5c9022ef06ad11bffa41bd11e306eed39870f1472",
+    "preimage_captured_at": "2026-12-01T23:24:31.630Z",
+    "preimage_discipline_sha256": "175f5189b7fc5c030456d43efa77aec846fb691564819f62272b8042232181ff",
+    "dry_run": {
+      "status": "passed",
+      "file": "../dry-run.txt",
+      "note": "A simulação do pacote import apontou tópico inteiro com 6 seções; escrita efetiva ocorreu pelo manifesto CAS com exatamente 4 operações permitidas."
+    },
+    "negative_cas": {
+      "status": "passed",
+      "section_id": "lei-10-826-03-estatuto-do-desarmamento-sec-01",
+      "expected_revision_id": "00000000-0000-0000-0000-000000000000",
+      "rows_affected": 0,
+      "state_unchanged": true
+    },
+    "reconciliation": {
+      "topics": 36,
+      "sections": 112,
+      "all_sections_equal_live_state": true,
+      "protected_outside_scope": 108,
+      "previous_28_preserved": true,
+      "sections_05_06_preserved": true,
+      "other_78_pending_preserved": true,
+      "empty_macro_preserved": true,
+      "bindings_preserved": true,
+      "all_112_revisions_equal_live_state": true,
+      "full_discipline_sha256": "a3f25f7c4e3ddbeb534521fe1d9b7580dce23a732cb0cab69bfb8885eab35956",
+      "aduaneira": {
+        "sections": 31,
+        "infractions01_revision": "f044634f-858b-434f-9979-ca10f657b66d",
+        "preserved": true
+      },
+      "financas": {
+        "sections": 7,
+        "preserved": true
+      },
+      "ethics": {
+        "sections": 20,
+        "preserved": true
+      },
+      "discipline_protected_outside_recorte": true,
+      "live_database_reconciliation_checked_at": "2026-12-01-local"
+    }
+  },
+  "section_revisions": [
+    {
+      "section_id": "lei-10-826-03-estatuto-do-desarmamento-sec-01",
+      "title": "Do Registro",
+      "stable_key": "do-registro",
+      "content_unit_id": "76408f9f-f031-4c51-bef6-fcffcf6dc98e",
+      "previous_revision_id": "295ebd33-9d80-4640-9417-82ebe45782d5",
+      "current_revision_id": "87d311e9-6ada-4575-956e-7f83c7f6033e",
+      "content_sha256": "f8eeda78c32951bb71188d130161ed071b4f50ea572767c745609ed2df4b152d"
+    },
+    {
+      "section_id": "lei-10-826-03-estatuto-do-desarmamento-sec-02",
+      "title": "Do Porte",
+      "stable_key": "do-porte",
+      "content_unit_id": "30484793-d21d-4d51-bdf8-e8007c959179",
+      "previous_revision_id": "27f333fd-c144-477f-9395-73a0da9618f4",
+      "current_revision_id": "d052d827-4120-4547-a5b3-4b8acd61c426",
+      "content_sha256": "7e592fcaba15d410592cce7420f642ae3ce8732e5243f8ca09b28d7a24ea7195"
+    },
+    {
+      "section_id": "lei-10-826-03-estatuto-do-desarmamento-sec-03",
+      "title": "Autorização do Porte para Particulares",
+      "stable_key": "autorizacao-do-porte-para-particulares",
+      "content_unit_id": "bb2afc99-2b85-410a-8e62-4a1397b1d769",
+      "previous_revision_id": "6ddb82cf-1f53-4692-a996-3c7b96be9e66",
+      "current_revision_id": "f8da65dc-013e-49f9-80c5-17f68c8654ae",
+      "content_sha256": "0ca010ef69abc380113561eb945d29bf9133347ca3946d1877e1b3d4c13c6783"
+    },
+    {
+      "section_id": "lei-10-826-03-estatuto-do-desarmamento-sec-04",
+      "title": "Dos Crimes e das Penas",
+      "stable_key": "do-s-crim-es-e-das-p-enas",
+      "content_unit_id": "5effa69f-dc8d-49ea-a414-a4950286b35f",
+      "previous_revision_id": "595e5c96-74a8-4a27-b495-446b5306427c",
+      "current_revision_id": "a2ad2593-0e70-41bc-ad4e-37d7a29e019c",
+      "content_sha256": "a6a76b4c73479a0bec2da5a32bf26b04c8463226dec22b91d3b25f09edafa3ab"
+    }
+  ],
+  "content_review": {
+    "sections": 4,
+    "callouts": 5,
+    "tables": 2,
+    "mermaid_maps": 1,
+    "correction": "sec-04 title corrected to Dos Crimes e das Penas; IDs, stable keys, order and links preserved",
+    "juridical_retification_after_publication": false,
+    "legal_effects_note": "No reform-tax content in this four-section scope; applicable current laws and regulations were assessed as of the check date."
+  },
+  "sources": {
+    "checked_on": "2026-12-01",
+    "primary_sources": [
+      {
+        "url": "https://www2.camara.leg.br/legin/fed/lei/2003/lei-10826-22-dezembro-2003-490580-normaatualizada-pl.html",
+        "http_status": 200,
+        "use": "Lei nº 10.826, de 22/12/2003 (Estatuto do Desarmamento — texto atualizado na Câmara até 2026, incluindo Leis nº 10.867/2004, nº 10.884/2004, nº 11.118/2005, nº 11.501/2007, nº 11.706/2008, nº 11.922/2009, nº 12.694/2012, nº 12.993/2014, nº 13.500/2017, nº 13.870/2019, nº 13.886/2019, nº 13.964/2019, nº 14.967/2024, nº 15.306/2025 e nº 15.358/2026, além das anotações oficiais da ADI nº 3.112-1, DOU 10/05/2007; ADC nº 38/2015, ADI nº 5.538/2016 e ADI nº 5.948/2018, DOU 11/03/2021; ADI nº 5.157/2014, DOU 12/12/2024; e ADIs nº 6.119/2019, nº 6.139/2019 e nº 6.466/2020): arts. 1º a 18, 21, 21-A, 23, 24, 27, 28, 30 e 32."
+      },
+      {
+        "url": "https://www2.camara.leg.br/legin/fed/decret/2023/decreto-11615-21-julho-2023-794460-normaatualizada-pe.html",
+        "http_status": 200,
+        "use": "Decreto nº 11.615, de 21/07/2023 (regulamento vigente da Lei nº 10.826/2003, texto atualizado na Câmara com as alterações do Decreto nº 12.345, de 30/12/2024): arts. 2º a 7º (Sinarm vs. Sigma; armas da Abin cadastradas no Sinarm sob matrícula funcional no art. 7º, § 9º; acordo de migração das atribuições de CACs para a Polícia Federal no art. 6º), arts. 11 a 29 (classificação de uso permitido, restrito e proibido; comprovação concreta e não presumida da efetiva necessidade e limite geral de até 2 armas de defesa pessoal e 50 munições/arma/ano no art. 15, §§ 2º e 3º; prazos de validade do CRAF no art. 24 e regra de transição do art. 80), arts. 30 a 45 (porte de trânsito/guia de tráfego com arma desmuniciada) e arts. 46 a 60 (porte de defesa pessoal, vedações do art. 51, diplomatas e segurança de dignitários estrangeiros no art. 52, porte funcional nos arts. 53 a 56 — vedação de porte fora de serviço às carreiras sem previsão expressa no art. 55, § 4º — e guardas municipais nos arts. 57 a 60)."
+      },
+      {
+        "url": "https://www2.camara.leg.br/legin/fed/decret/2024/decreto-12345-30-dezembro-2024-796845-publicacaooriginal-173992-pe.html",
+        "http_status": 200,
+        "use": "Decreto nº 12.345, de 30/12/2024: altera o Decreto nº 11.615/2023 e adequa a terminologia regulamentar ('órgão fiscalizador' / 'órgão responsável pela emissão do CR') para a assunção operacional pela Polícia Federal."
+      },
+      {
+        "url": "https://www2.camara.leg.br/legin/fed/lei/2024/lei-14967-9-setembro-2024-796214-publicacaooriginal-172963-pl.html",
+        "http_status": 200,
+        "use": "Lei nº 14.967, de 09/09/2024 (Estatuto da Segurança Privada): dá nova redação ao caput do art. 7º da Lei nº 10.826/2003, abrangendo profissionais de segurança privada dos prestadores de serviços e das empresas e dos condomínios edilícios possuidores de serviços orgânicos de segurança privada."
+      },
+      {
+        "url": "https://www2.camara.leg.br/legin/fed/lei/2025/lei-15306-22-dezembro-2025-798535-publicacaooriginal-177512-pl.html",
+        "http_status": 200,
+        "use": "Lei nº 15.306, de 22/12/2025: dá nova redação ao art. 6º, VI, da Lei nº 10.826/2003 para contemplar os integrantes das polícias legislativas referidas no art. 27, § 3º (Assembleias Legislativas dos Estados e CLDF), no art. 51, IV (Câmara dos Deputados), e no art. 52, XIII (Senado Federal), da Constituição Federal."
+      },
+      {
+        "url": "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15358-24-marco-2026-798846-publicacaooriginal-178585-pl.html",
+        "http_status": 200,
+        "use": "Lei nº 15.358, de 24/03/2026: acrescenta o art. 21-A à Lei nº 10.826/2003 (causa de aumento de pena de 2/3 nos crimes dos arts. 12, 14 e 16 se praticados em concurso com crime da Lei nº 11.343/2006, diretamente ligados ao comércio ilícito de entorpecentes ou se o artefato tiver sido utilizado para assegurar o sucesso da mercancia)."
+      },
+      {
+        "url": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8072-25-julho-1990-372192-normaatualizada-pl.html",
+        "http_status": 200,
+        "use": "Lei nº 8.072, de 25/07/1990 (Lei dos Crimes Hediondos atualizada na Câmara até agosto de 2026): art. 1º, parágrafo único, II, III e IV — restringindo a hediondez no art. 16 da Lei nº 10.826/2003 exclusivamente ao crime de posse ou porte ilegal de arma de fogo de uso PROIBIDO (art. 16, § 2º)."
+      },
+      {
+        "url": "https://www.gov.br/pf/pt-br/assuntos/armas",
+        "http_status": 200,
+        "use": "Polícia Federal — Portal Oficial de Controle de Armas de Fogo (Gov.br): comprovação do procedimento administrativo vigente dividido entre 'Sinarm - Defesa Pessoal' e 'Sinarm - CAC (Portal PF)' para controle de armas, registros e guias de tráfego de caçadores excepcionais, atiradores desportivos e colecionadores pela Polícia Federal."
+      },
+      {
+        "url": "https://www.gov.br/pf/pt-br/assuntos/armas/normativos/legislacao",
+        "http_status": 200,
+        "use": "Polícia Federal — Legislação de Armas (atualizada em 03/11/2026): atos administrativos que disciplinam a execução operacional pela PF a partir de julho de 2025 — Portaria DG/PF nº 19.040, de 27/06/2025 (cronograma de início dos serviços aos CACs na PF), IN DG/PF nº 311, de 27/06/2025, alterada pela IN DG/PF nº 322, de 23/12/2025 (disciplina de colecionamento, tiro desportivo e caça), IN DG/PF nº 310, de 10/06/2025 (porte funcional das guardas municipais mediante TAD), Portarias Conjuntas COLOG/C Ex e DPA/PF nº 1/2024 e nº 2/2025 (aquisição de uso restrito e transferência entre Sigma e Sinarm) e Portaria DG/PF nº 19.109, de 22/10/2026 (Sistema DPA-BASE)."
+      },
+      {
+        "url": "https://www.gov.br/pf/pt-br/assuntos/armas/porte-de-arma",
+        "http_status": 200,
+        "use": "Polícia Federal — Porte de Arma de Fogo (Defesa Pessoal): requisitos procedimentais do art. 10 da Lei nº 10.826/2003 e do Decreto nº 11.615/2023."
+      }
+    ],
+    "jurisprudence": [
+      {
+        "court": "STF",
+        "case": "ADI 3.112",
+        "status": "final",
+        "holding": "unconstitutionality of sole paragraphs of arts. 14 and 15 and art. 21",
+        "url": "https://portal.stf.jus.br/peticaoInicial/verPeticaoInicial.asp?base=ADI&numProcesso=3112"
+      },
+      {
+        "court": "STF",
+        "case": "ADC 38 and ADIs 5.538/5.948",
+        "status": "final",
+        "holding": "population-limit expressions in art. 6, III and IV invalidated",
+        "url": "https://www2.camara.leg.br/legin/fed/lei/2003/lei-10826-22-dezembro-2003-490580-normaatualizada-pl.html"
+      },
+      {
+        "court": "STF",
+        "case": "ADI 5.157",
+        "status": "final",
+        "judgment_date": "2024-12-09",
+        "holding": "50% ceiling in art. 7-A §2 invalidated",
+        "url": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADI&numeroProcesso=5157"
+      },
+      {
+        "court": "STF",
+        "case": "ADIs 6.119, 6.139 and 6.466",
+        "status": "final_merits",
+        "judgment_date": "2023-07-03",
+        "holding": "effective need requires concrete demonstration; no generic presumption",
+        "url": "https://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?idDocumento=771333075"
+      },
+      {
+        "court": "STF",
+        "case": "ADI 6.985",
+        "status": "final_unanimous_2022-02-25",
+        "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=6244195",
+        "holding": "invalidated the Alagoas law granting a weapon carry privilege to state attorneys for federal competence reasons"
+      },
+      {
+        "court": "STF",
+        "case": "Tema 1.483, RE 1.616.922/RE 1.616.090",
+        "status": "final_and_transited",
+        "merits_date": "2026-09-26",
+        "transit_date": "2026-11-12",
+        "holding": "new CR/CRAF validity periods apply to prior certificates subject to transition rules",
+        "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=7655938&numeroProcesso=1616922&numeroTema=1483"
+      },
+      {
+        "court": "STJ",
+        "case": "Súmula 513",
+        "status": "current_summula",
+        "date": "2014-06-11",
+        "holding": "temporary abolitio criminis for possession with erased serial ended 2005-10-23",
+        "url": "https://www.stj.jus.br/docs_internet/SumulasSTJ.pdf#page=2215"
+      },
+      {
+        "court": "STJ",
+        "case": "Súmula 668",
+        "status": "current_summula",
+        "date": "2024-04-18",
+        "holding": "permitted-use possession/carry with erased marking is not heinous",
+        "url": "https://scon.stj.jus.br/SCON/pesquisar.jsp?b=SUMU&sumula=668"
+      },
+      {
+        "court": "STJ",
+        "case": "danger-abstract jurisprudence",
+        "status": "current_case_law",
+        "holding": "unloaded/dismantled arms or ammunition alone generally remain within abstract-danger doctrine; insignificance is exceptional and case-specific",
+        "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2024/15092024-Porte--posse--crime-os-delitos-relacionados-as-armas-de-fogo--segundo-o-STJ.aspx"
+      }
+    ]
+  },
+  "visual_validation": {
+    "real_reader_component_checkout": "C:/PRO/worktrees/questoes-experiencia-20261122",
+    "component_provenance": [
+      {
+        "path": "src/components/study/markdown-viewer.tsx",
+        "same": true,
+        "published_sha256": "d8a79049ba3153c0c03f666986dfd3d21d12cdbb638423667ef47e6003e28570",
+        "visual_sha256": "d8a79049ba3153c0c03f666986dfd3d21d12cdbb638423667ef47e6003e28570"
+      },
+      {
+        "path": "src/components/study/callout-block.tsx",
+        "same": true,
+        "published_sha256": "da0b0983221d5007f1504755ce64e2df63b8a0db97bfe42890e2451b40114e3f",
+        "visual_sha256": "da0b0983221d5007f1504755ce64e2df63b8a0db97bfe42890e2451b40114e3f"
+      },
+      {
+        "path": "src/components/study/mermaid-viewer.tsx",
+        "same": true,
+        "published_sha256": "d80569b6ae13f0d39603d5fe6a28a15d62ccdd4b4600466d7752302baedeea23",
+        "visual_sha256": "d80569b6ae13f0d39603d5fe6a28a15d62ccdd4b4600466d7752302baedeea23"
+      },
+      {
+        "path": "src/components/study/mnemonic-card.tsx",
+        "same": true,
+        "published_sha256": "8d8393bd8f5d42dbb15b92e5c0d5dd91a5931350b7bef1c0185ad7fee5194500",
+        "visual_sha256": "8d8393bd8f5d42dbb15b92e5c0d5dd91a5931350b7bef1c0185ad7fee5194500"
+      },
+      {
+        "path": "src/lib/mermaid/security.mjs",
+        "same": true,
+        "published_sha256": "69748ee9b360757b8a6d6a49cb25a3c5ca37b99f545fe0990ab71881541f06d6",
+        "visual_sha256": "69748ee9b360757b8a6d6a49cb25a3c5ca37b99f545fe0990ab71881541f06d6"
+      },
+      {
+        "path": "src/app/globals.css",
+        "same": true,
+        "published_sha256": "85cda61a0deeade6a007d201559b38c0118a6ec0e168dcd3961ae10fdd251fa3",
+        "visual_sha256": "85cda61a0deeade6a007d201559b38c0118a6ec0e168dcd3961ae10fdd251fa3"
+      }
+    ],
+    "combinations": 24,
+    "passed": 24,
+    "themes": [
+      "light",
+      "dark",
+      "sepia"
+    ],
+    "widths_px": [
+      375,
+      1200
+    ],
+    "sections": 4,
+    "rendered_table_cells_compared_per_mobile_combo": 45,
+    "table_scrolling": "Playwright horizontal wheel reached the final cell; page width stayed equal to viewport",
+    "mobile_scroll_max_px": {
+      "sec02": 233,
+      "sec04": 274
+    },
+    "map_zoom_overlay_combinations": 6,
+    "no_page_overflow": true,
+    "screenshots_relative_path": "../../../revisoes-resumos/orquestracao-03-54/saneamento-onda-7/45-legislacao-penal-especial/desarmamento-01-04-20261201/auditoria-independente-20261201/capturas",
+    "visual_receipt_relative_path": "../../../revisoes-resumos/orquestracao-03-54/saneamento-onda-7/45-legislacao-penal-especial/desarmamento-01-04-20261201/auditoria-independente-20261201/render-input-visual.json"
+  },
+  "review_progress": {
+    "before": 28,
+    "total": 112,
+    "added": 4,
+    "reviewed": 32,
+    "pending": 80,
+    "discipline_status": "partial",
+    "accepted": false
+  },
+  "limitations": [
+    "Site deploy was not performed by database content publication. The upcoming documentation-only Git push with skip CI will be checked separately.",
+    "The editorial checkout has pre-existing unrelated modifications; only explicitly scoped files will be staged if its history is committed."
+  ]
+}

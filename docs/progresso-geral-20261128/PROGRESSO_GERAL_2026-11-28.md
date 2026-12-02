@@ -1,6 +1,10 @@
 # Progresso geral — conferência de 28/11/2026
 
-## Diagnóstico — Legislação Penal Especial (Estatuto do Desarmamento 01–04) — 01/12/2026
+## Atualização de 01/12/2026 — Penal Especial 01–04 publicado
+
+Quatro seções do Estatuto do Desarmamento foram publicadas e reconciliadas. A validação independente no leitor real passou em24/24 combinações Light/Dark/Sepia × 375/1200 px, com 300 comparações de células, rolagem horizontal testada, sem overflow da página e zoom/overlay do mapa. Legislação Penal Especial permanece parcial:32/112 revisadas,80 pendentes. Evidência: `evidencias/desarmamento-01-04-20261201.json`. Contagens globais inalteradas:27 aceitas,22 parciais,5 na fila.
+
+### Diagnóstico pré-publicação — Legislação Penal Especial (Estatuto do Desarmamento 01–04) — 01/12/2026
 
 Concluído diagnóstico somente leitura (`0` escritas no banco e `0` alterações de conteúdo) do próximo recorte prioritário após o aceite integral de Legislação Aduaneira (`31/31`, preservada a revisão `f044634f-858b-434f-9979-ca10f657b66d` de Infrações `01`): **`45 — Legislação Penal Especial`**, tópico `lei-10-826-03-estatuto-do-desarmamento` (`sort_order = 1`, `6` seções ativas), selecionando as **`4` primeiras seções (`lei-10-826-03-estatuto-do-desarmamento-sec-01` a `sec-04`)** e reservando `sec-05` e `sec-06` para o lote seguinte (após o qual será decidida a conciliação do rótulo macro vazio `estatuto-do-desarmamento-lei-10826`). Confirmadas no Supabase as `36` tópicos / `112` seções ativas (`full_discipline_sha256 = 4b69428826475408d6578cf333e6ab5e9b846d20f3a865e3ee23d8962a9692f8`), a preservação das `28` seções já lidas/publicadas (`18` distintas corrigidas em `19` CAS sob `1a55c99a1a26768c85a3400fca9e754d9766399624e245b08db09bccbfff987c`), a paridade `84/84` das seções pendentes com a fotografia inicial de `18/11/2026`, e a preservação de Finanças (`7/7`) e Ética (`20/20`). Examinados integralmente `4` textos, `5` callouts, `1` mapa Mermaid e `2` tabelas contra fontes primárias em `01/12/2026` (`Lei 10.826/2003` atualizada com `Leis 14.967/2024`, `15.306/2025` e `15.358/2026`; `Decreto 11.615/2023` e `Decreto 12.345/2024`; `Lei 8.072/1990`; Portal PF/Sinarm-CAC; precedentes STF/STJ). Contagens globais inalteradas: **`27` aceitas, `22` parciais e `5` na fila**.
 
