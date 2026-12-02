@@ -2,7 +2,7 @@
 
 - Corrigidas penas e efeitos jurisprudenciais dos arts. 13, 15, 17 e 18; diferenciadas hediondez, fiança e liberdade provisória; atualização das majorantes dos arts. 19, 20 e 21-A, destinação do art. 25 e BNPB. Mermaid corrigido e tabela jurídica inválida substituída por comparação das hipóteses legais.
 - Duas operações CAS publicadas e reconciliadas; 110 seções externas, vínculos, Aduaneira 31/31, Finanças 7/7, Ética 20/20 e macro vazio preservados. Validação visual pós-publicação: 12/12 casos.
-- Penal Especial: 34/112 revisadas, 78 pendentes, disciplina parcial. Evidência em `docs/progresso-geral-20261128/evidencias/desarmamento-05-06-20261202.json`; publicação no banco, sem alteração da aplicação/deploy.
+- Penal Especial: 34/112 revisadas, 78 pendentes, disciplina parcial. Evidência em `docs/progresso-geral-20261128/evidencias/desarmamento-05-06-20261202.json`; banco publicado separadamente. Push documental `0128900` em `main`; consulta Netlify não mostrou deploy desse commit. Último deploy observado `ready`: `6b0e48e` (`ba8c505`, 01/12).
 
 ## 2026-12-01 — Legislação Penal Especial: Estatuto do Desarmamento 01–04 concluído
 

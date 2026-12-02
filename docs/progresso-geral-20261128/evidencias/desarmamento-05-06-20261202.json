@@ -177,8 +177,15 @@
   },
   "application_deploy": {
     "application_code_changed": false,
-    "deploy_performed": false,
-    "deploy_status": "not checked as this task published database content and documentation push is pending"
+    "database_publication_is_deploy": false,
+    "documentation_push_commit": "0128900126ea40459fc2e7412bc423cb7f57904a",
+    "deploy_for_target_commit_observed": false,
+    "latest_production_deploy_id": "6b0e48e0684c4ad864928e33",
+    "latest_production_state": "ready",
+    "latest_production_commit": "ba8c505906fae33bca13152c436c15f3c9cf9bb4",
+    "latest_published_at": "2026-12-01T04:12:57.418Z",
+    "checked_on": "2026-12-02",
+    "source": "Netlify CLI API listSiteDeploys"
   },
   "operational_receipts": {
     "preimagem.json": {

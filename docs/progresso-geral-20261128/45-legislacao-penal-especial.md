@@ -8,7 +8,7 @@ Leitor real: 12/12 combinações (05–06 × Light/Dark/Sepia × 375/1200 px), s
 
 Fontes jurídicas conferidas em 02/12/2026. Lei nº 10.826/2003, arts. 13, 15, 17–21-A, 25 e 34-A; Lei nº 8.072/1990, art. 1º, parágrafo único, II–IV, e art. 2º, II; CF, art. 5º, XLIII; STF, ADI 3.112 (julgada: inconstitucionalidade dos parágrafos únicos dos arts. 14 e 15 e do art. 21); STJ, Súmula 668 (Terceira Seção, 18/04/2024, DJe 22/04/2024). Links completos constam no JSON de evidência. Reforma tributária não é pertinente às seções.
 
-Publicação no banco concluída. Não houve alteração de código nem deploy da aplicação. O estado do deploy será conferido após o push documental.
+Publicação no banco concluída, separada do deploy. O commit documental `0128900126ea40459fc2e7412bc423cb7f57904a` foi enviado a `main`. Consulta Netlify após o push não mostrou deploy desse commit; o deploy de produção mais recente observado permaneceu `ready` em `6b0e48e0684c4ad864928e33`, commit `ba8c505906fae33bca13152c436c15f3c9cf9bb4` de01/12/2026.
 
 # Legislação Penal Especial
 
