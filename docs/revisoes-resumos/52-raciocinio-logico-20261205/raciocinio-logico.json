@@ -1,0 +1,128 @@
+{
+  "topic_id": "raciocinio-logico",
+  "topic_title": "Raciocínio Lógico",
+  "discipline": "Raciocínio Lógico",
+  "sections": [
+    {
+      "section_id": "raciocinio-logico-sec-01",
+      "content_unit_id": "8b85c4fd-4df1-4064-b1f1-101358dbfd1a",
+      "stable_key": "raciocinio-logico",
+      "title": "Raciocínio Lógico",
+      "content_markdown": "| Proposição Categórica | Representação / Relação entre Conjuntos | Negação Lógica | Conversão |\n| :--- | :--- | :--- | :--- |\n| **Todo P é Q** | O conjunto P está contido no conjunto Q. | \"Algum P não é Q\" ou \"Pelo menos um P não é Q\". | A conversão não é válida em geral. |\n| **Algum P é Q** | A interseção de P e Q é não vazia. | \"Nenhum P é Q\". | \"Algum P é Q\" é equivalente a \"Algum Q é P\". |\n| **Nenhum P é Q** | A interseção de P e Q é vazia. | \"Algum P é Q\" ou \"Existe pelo menos um P que é Q\". | \"Nenhum P é Q\" é equivalente a \"Nenhum Q é P\". |\n| **Algum P não é Q** | Pelo menos um elemento de P está fora de Q. | \"Todo P é Q\". | A conversão não é válida em geral. |\n\n```mermaid\ngraph TD\n    A[Lógica proposicional] --> B[Proposições e conectivos]\n    A --> C[Tabelas e equivalências]\n    D[Lógica de predicados] --> E[Quantificadores e diagramas]\n    F[Argumentação] --> G[Validade e formas de inferência]\n```\n",
+      "callouts": [],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "raciocinio-logico-sec-02",
+      "content_unit_id": "2154a0d9-50d0-46e8-92b7-b1e4b280b9a0",
+      "stable_key": "proposicoes",
+      "title": "Proposições",
+      "content_markdown": "Uma proposição é uma sentença declarativa de sentido completo à qual se pode atribuir um valor lógico: verdadeiro (V) ou falso (F). Exemplos:\n* $p$: a bola é azul.\n* $q$: $1+1=2$.\n* $r$: $2>3$.\n\n**Sentenças abertas** contêm variável livre e, sem atribuir valor à variável ou quantificá-la, não expressam uma proposição com valor lógico determinado. Exemplo: $x+2=3$; seu valor depende do valor atribuído a $x$. Atribuir um valor do domínio ou ligar a variável com um quantificador permite obter uma proposição. Se houver várias variáveis livres, é preciso fazer isso para todas.\n\nPerguntas, ordens e exclamações que apenas expressam uma reação não são sentenças declarativas e, por isso, não são proposições na lógica proposicional clássica. Isso não as torna, por si só, sentenças abertas: a expressão “sentença aberta” é usada aqui para fórmulas com variáveis livres. Fragmentos sem verbo também não são automaticamente sentenças abertas.\n\nUma frase como “Ele foi o melhor jogador em 2005” pode depender de contexto para identificar o referente de “ele”. Essa ambiguidade contextual não é, por si só, o mesmo que uma variável livre em uma fórmula lógica.\n",
+      "callouts": [],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "raciocinio-logico-sec-03",
+      "content_unit_id": "824547e6-3445-4f80-8fc5-38f4ccaaa40b",
+      "stable_key": "proposicao-simples-x-composta",
+      "title": "Proposição Simples X Composta",
+      "content_markdown": "## Proposição simples e proposição composta\n\nNa lógica proposicional, uma proposição simples é tratada como unidade, sem decomposição por conectivos lógicos no modelo adotado. Uma proposição composta é formada pela combinação de proposições por conectivos, como negação ($\\neg$), conjunção ($\\wedge$), disjunção ($\\vee$) e condicional ($\\rightarrow$). A quantidade de verbos ou de orações na frase, isoladamente, não determina essa classificação; é necessário analisar a estrutura e o sentido que se pretende formalizar.\n\nPor exemplo, “Ana estuda e Bia trabalha” pode ser formalizada como $p \\wedge q$, embora cada oração tenha um verbo. Já a contagem de verbos, por si só, não prova que uma frase seja composta.\n\n### Item oficial do CESPE/CEBRASPE\n\n> **(CESPE/MTE/AFT/2013, item 40)** A sentença “O crescimento do mercado informal, com empregados sem carteira assinada, é uma consequência do número excessivo de impostos incidentes sobre a folha de pagamentos” pode ser corretamente representada, como uma proposição composta, na forma $P\\rightarrow Q$, em que $P$ e $Q$ sejam proposições simples convenientemente escolhidas.\n\nO gabarito definitivo oficial marcou o item como **ERRADO**. Esse resultado é próprio do item e não estabelece uma regra geral baseada na quantidade de verbos. A formalização depende da decomposição semântica pretendida; uma relação causal expressa em linguagem natural não deve ser identificada automaticamente com o condicional material $P\\rightarrow Q$.\n",
+      "callouts": [],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "raciocinio-logico-sec-07",
+      "content_unit_id": "7147d8c7-e982-521c-85dc-f5485ae5f70c",
+      "stable_key": "negacao-e-escopo",
+      "title": "Negação e Escopo",
+      "content_markdown": "A negação lógica de uma proposição $p$ é representada por $\\neg p$ e tem valor lógico oposto ao de $p$. Na linguagem natural, a forma de expressar essa negação depende do enunciado e do escopo: não existe uma regra geral segundo a qual basta inserir “não” imediatamente antes do verbo principal.\n\n| $p$ | $\\neg p$ |\n| :---: | :---: |\n| V | F |\n| F | V |\n\nEm $\\neg(p\\wedge q)$, a negação tem escopo sobre toda a conjunção. Em $(\\neg p)\\wedge q$, afeta apenas $p$. Se $p$ for verdadeira e $q$ falsa, a primeira fórmula é verdadeira e a segunda é falsa.\n",
+      "callouts": [],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "raciocinio-logico-sec-04",
+      "content_unit_id": "0c25cafc-ddf1-4b94-80ea-2549d3c8825b",
+      "stable_key": "tabelas-verdade",
+      "title": "Tabelas Verdade",
+      "content_markdown": "| $p$ | $q$ | $p\\wedge q$ | $p\\vee q$ | $p\\oplus q$ | $p\\to q$ | $p\\leftrightarrow q$ |\n| :-: | :-: | :-: | :-: | :-: | :-: | :-: |\n| V | V | V | V | F | V | V |\n| V | F | F | V | V | F | F |\n| F | V | F | V | V | V | F |\n| F | F | F | F | F | V | V |\n\n## Tabelas-verdade de fórmulas compostas\n\n\nUma fórmula com uma única proposição simples já admite tabela-verdade, com duas linhas. A tabela inicial acima, por exemplo, já apresenta conectivos binários com apenas duas proposições simples, $P$ e $Q$. O número de linhas completas depende do número $n$ de proposições simples distintas: $2^n$ linhas. Para $n=4$, são $2^4=16$ linhas.\n\nPara interpretar uma fórmula, resolva primeiro os parênteses e siga a convenção de precedência abaixo, salvo quando a fórmula usar parênteses para indicar outra associação:\n\n1. Negação ($\\neg$)\n2. Conjunção ($\\wedge$)\n3. Disjunção inclusiva ou exclusiva ($\\vee$ / $\\oplus$)\n4. Condicional ($\\rightarrow$)\n5. Bicondicional ($\\leftrightarrow$)\n\nPara conectivos de mesma precedência, use parênteses quando a associação puder alterar a leitura.\n\n## Tautologia, contradição e contingência\n\n* **Tautologia:** fórmula verdadeira em todas as linhas da tabela-verdade.\n* **Contingência:** fórmula verdadeira em algumas linhas e falsa em outras.\n* **Contradição:** fórmula falsa em todas as linhas da tabela-verdade.\n",
+      "callouts": [],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "raciocinio-logico-sec-08",
+      "content_unit_id": "1c517818-3a7a-5d10-848c-246ee6ad67e8",
+      "stable_key": "conectivos-e-condicoes",
+      "title": "Conectivos e Condições",
+      "content_markdown": "### Leituras possíveis em linguagem natural\n\n* **$P \\wedge Q$ (conjunção):** “P e Q”. “Mas” pode funcionar como conjunção, conforme o contexto.\n* **$P \\vee Q$ (disjunção inclusiva):** “P ou Q”, admitindo que ambas sejam verdadeiras.\n* **$P \\oplus Q$ (disjunção exclusiva):** “ou P ou Q, mas não ambos”.\n* **$P \\rightarrow Q$ (condicional material):** “se P, então Q”. Expressões como “sempre que”, “quando” e “toda vez que” podem indicar uma relação condicional, conforme o contexto.\n* **$P \\leftrightarrow Q$ (bicondicional):** “P se e somente se Q”; equivale à conjunção de $P \\rightarrow Q$ e $Q \\rightarrow P$.\n\n“P apenas se Q” expressa o condicional $P \\rightarrow Q$: Q é condição necessária para P, não uma bicondicional. Expressões como “assim como”, isoladamente, não determinam um conectivo lógico; a formalização depende da frase completa e do contexto.\n\n**Dica:** analise o sentido da frase antes de escolher conectivos. Simplificar a redação pode ajudar, desde que a paráfrase preserve a relação afirmada.\n\nExemplo:\n> “O aumento do endividamento das famílias brasileiras, principalmente aquelas de baixa renda, se deve à crise que passamos nos últimos 3 anos e à falta de planejamento financeiro”.\n\nUma leitura possível, se o enunciado afirma ambas as causas, é: “o endividamento aumentou devido à crise **e** devido à falta de planejamento”. A formalização deve preservar o sentido do enunciado.\n\n## Condição necessária e condição suficiente\n\nNa condicional $P \\rightarrow Q$:\n* $P$ é condição suficiente para $Q$;\n* $Q$ é condição necessária para $P$.\n\nNa bicondicional $P \\leftrightarrow Q$, cada lado é condição necessária e suficiente para o outro.\n",
+      "callouts": [],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "raciocinio-logico-sec-09",
+      "content_unit_id": "c74f2fe1-60fd-5965-905e-52fb626c626e",
+      "stable_key": "equivalencias-logicas",
+      "title": "Equivalências Lógicas",
+      "content_markdown": "* $\\neg(p \\rightarrow q) \\equiv p \\wedge \\neg q$.\n  * **MANÉ:** mantém a primeira e nega a segunda.\n* $(p \\rightarrow q) \\equiv \\neg p \\vee q$.\n  * **NEMA:** nega a primeira ou mantém a segunda.\n* $\\neg(p \\wedge q) \\equiv (\\neg p \\vee \\neg q)$.\n* $(p \\rightarrow q) \\equiv (\\neg q \\rightarrow \\neg p)$ (contraposição).\n* $\\neg(p \\vee q) \\equiv (\\neg p \\wedge \\neg q)$.\n\n\n\nDuas fórmulas são logicamente equivalentes quando têm o mesmo valor em todas as linhas da tabela-verdade. Por exemplo, a contrapositiva de $p\\to q$ é $\\neg q\\to\\neg p$. A recíproca $q\\to p$ pode ter valor diferente.\n",
+      "callouts": [],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "raciocinio-logico-sec-05",
+      "content_unit_id": "3e358537-4203-48f2-8a66-8a0131b86396",
+      "stable_key": "proposicoes-categoricas-diagramas-logicos",
+      "title": "Proposições Categóricas / Diagramas Lógicos",
+      "content_markdown": "### Todo\n* **Negação:** a negação de “Todo P é Q” é “Algum P não é Q” (ou “Pelo menos um P não é Q”).\n* **Representação:** o conjunto P está contido no conjunto Q.\n* **Direcionalidade:** A conversão de “Todo P é Q” em “Todo Q é P” não é válida em geral. Por exemplo, “todo cruzeirense é campeão” e “todo campeão é cruzeirense” expressam relações diferentes entre os conjuntos; o exemplo ilustra a forma lógica, sem afirmar que qualquer uma das frases seja verdadeira.\n\n### Algum\n* **Negação:** a negação de “Algum P é Q” é “Nenhum P é Q”.\n* **Direcionalidade:** “Algum P é Q” equivale a “Algum Q é P”, pois ambas afirmam que existe ao menos um elemento na interseção dos conjuntos P e Q.\n\n### Nenhum\n* **Negação:** a negação de “Nenhum P é Q” é “Algum P é Q” (ou “Existe pelo menos um P que é Q”).\n* **Direcionalidade:** “Nenhum P é Q” equivale a “Nenhum Q é P”.\n* **Representação:** os conjuntos P e Q não têm elementos em comum.\n\n### Algum P não é Q\n\nHá pelo menos um elemento de $P$ fora de $Q$. Sua negação é “Todo P é Q”.\n\nNa lógica clássica, “Todo P é Q” não afirma que exista algum $P$. Se $P$ estiver vazio, a inclusão continua válida e “Algum P é Q” é falsa.\n\n### Negação e antônimos\n\nA negação lógica contradiz a proposição inteira; não se obtém necessariamente trocando uma palavra por seu antônimo. Por exemplo, a negação de “Está quente” é “Não está quente”, que não implica “Está frio”: pode estar morno. “Quente” e “frio” são termos; isoladamente, não são proposições.\n",
+      "callouts": [],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "raciocinio-logico-sec-06",
+      "content_unit_id": "3d98ef08-4bd4-4479-94c2-2672812e3d62",
+      "stable_key": "logica-de-argumentacao",
+      "title": "Lógica de Argumentação",
+      "content_markdown": "### Argumento\n\nUm argumento reúne uma ou mais premissas apresentadas em apoio a uma conclusão.\n\n* **P1:** Se ontem fez sol, então fui à praia ontem.\n* **P2:** Ontem fez sol.\n* **Conclusão:** Logo, fui à praia ontem.\n\n#### Validade dedutiva\n\nUm argumento dedutivo é válido quando não existe interpretação em que todas as premissas sejam verdadeiras e a conclusão seja falsa. Ele é inválido se existe ao menos uma interpretação desse tipo, chamada contraexemplo. Validade é uma propriedade da relação entre premissas e conclusão, não uma constatação de que todas sejam efetivamente verdadeiras. Um argumento válido com premissas verdadeiras é sólido.\n\n* Uma proposição pode ser classificada como verdadeira ou falsa; um argumento dedutivo é avaliado como válido ou inválido.\n* Uma premissa pode ser repetida como conclusão: de $p$ conclui-se validamente $p$, embora a repetição não acrescente informação.\n\n### Argumentos dedutivos\n\nNa dedução, as premissas são apresentadas como garantia da conclusão: se as premissas forem verdadeiras e a inferência for válida, a conclusão também será verdadeira. Essa avaliação não se limita à lógica proposicional; há sistemas dedutivos para diferentes linguagens e estruturas.\n\n* **Exemplo:**\n  * Todo ser humano é racional.\n  * Todos os homens são seres humanos.\n  * Logo, todos os homens são racionais.\n\nA validade do exemplo decorre da forma da inferência; ela não substitui a avaliação da verdade das premissas. A lógica proposicional é um dos sistemas usados para analisar validade, não o único.\n\n### Dilema construtivo\n\nSe $a \\rightarrow b$, $c \\rightarrow d$ e $a \\vee c$ são verdadeiras, então $b \\vee d$ é verdadeira. A inferência pode ser lida pelas premissas e conclusão:\n\n* Premissa 1: $a \\rightarrow b$.\n* Premissa 2: $c \\rightarrow d$.\n* Premissa 3: $a \\vee c$.\n* **Conclusão:** $b \\vee d$.\n\nA conclusão decorre por casos: se $a$ for verdadeira, $b$ será verdadeira; se $c$ for verdadeira, $d$ será verdadeira. Como ao menos uma de $a$ ou $c$ é verdadeira, ao menos um de $b$ ou $d$ será verdadeira.\n",
+      "callouts": [],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "graph TD\n    A[Argumento] --> B[Premissas]\n    A --> C[Conclusão]\n    A --> D[Formas de inferência]\n    D --> E[Dedução]\n    D --> F[Indução]\n    D --> G[Abdução]"
+    },
+    {
+      "section_id": "raciocinio-logico-sec-10",
+      "content_unit_id": "b85c4cab-0eb2-5513-a3ff-11bbd2fa776b",
+      "stable_key": "argumentos-indutivos",
+      "title": "Argumentos Indutivos",
+      "content_markdown": "Em um argumento indutivo, as premissas oferecem algum grau de apoio à conclusão, mas não a garantem dedutivamente. A força desse apoio depende das evidências disponíveis.\n\n* **Exemplo:** comprei três carros de uma concessionária e todos apresentaram defeito. Isso pode apoiar uma suspeita sobre outros carros vendidos ali, mas três casos não garantem a generalização; a amostra pode ser insuficiente ou não representar os demais veículos.\n\nUma conclusão indutiva pode ser razoável sem ser certa. Avalia-se o quanto as premissas apoiam a conclusão, em vez de exigir necessidade lógica.\n",
+      "callouts": [],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "raciocinio-logico-sec-11",
+      "content_unit_id": "f9369f42-5f5d-5414-9599-c7b95973870d",
+      "stable_key": "abducao",
+      "title": "Abdução",
+      "content_markdown": "Abdução é uma inferência que propõe a melhor explicação disponível para as evidências. A conclusão não é garantida logicamente pelas premissas e deve ser considerada à luz das alternativas e das evidências. A simplicidade, por vezes associada à Navalha de Occam, pode ser um critério de comparação entre explicações; isoladamente, não prova que a explicação escolhida seja verdadeira.\n\n* **Exemplo:** encontrar o assento do sofá ainda quente pode sugerir que alguém esteve ali há pouco, mas não prova essa hipótese; outras explicações também podem ser consideradas.\n",
+      "callouts": [],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    }
+  ]
+}
