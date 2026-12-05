@@ -1,3 +1,8 @@
+## 2026-12-05 — Auditoria de Matemática
+
+- Revisadas as duas seções ativas. Corrigidos o exemplo de Cramer, hipóteses de proporcionalidade, trigonometria e combinatória, e a formatação de fórmulas e tabelas de Matemática Básica.
+- Site autenticado conferido em desktop e celular nos três temas. Ensaio local do material corrigido aprovado em 12 casos. Três tópicos seguem sem seções e a atualização do conteúdo no banco aguarda importação administrativa.
+
 ## 2026-12-02 — Penal Especial: Estatuto do Desarmamento 05–06 concluído
 
 - Corrigidas penas e efeitos jurisprudenciais dos arts. 13, 15, 17 e 18; diferenciadas hediondez, fiança e liberdade provisória; atualização das majorantes dos arts. 19, 20 e 21-A, destinação do art. 25 e BNPB. Mermaid corrigido e tabela jurídica inválida substituída por comparação das hipóteses legais.
