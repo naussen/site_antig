@@ -37,3 +37,10 @@ O arquivo `matematica.json` mantém a seção 01 e altera apenas o texto da seç
 O arquivo é um pacote de importação do tópico Matemática. A publicação em `main` versiona o material. O site de produção lê o conteúdo importado no Supabase.
 
 A tentativa de simulação pelo comando documentado de importação parou por falta de configuração administrativa no processo. A publicação no site e a conferência autenticada do texto novo ficam pendentes. Na sessão administrativa autorizada, conferir os IDs das revisões ativas das duas seções. Se corresponderem aos registrados acima, rodar `npm run content -- import docs/revisoes-resumos/48-matematica-20261205/matematica.json --preserve-flashcards`, revisar a simulação, repetir com `--apply` sem usar `--replace` e testar novamente o leitor autenticado.
+
+## Subdivisão do material revisado
+
+O pacote agora tem nove seções: Matemática (introdução), Matemática Básica (aritmética, médias e progressão aritmética), Progressão Geométrica, Logaritmos e Funções, Regra de Três Simples e Composta, Equações de Primeiro e Segundo Grau, Matrizes e Determinantes, Sistemas Lineares, Geometria e Trigonometria e Combinações, Arranjos e Permutações.
+
+As duas seções existentes conservam seus identificadores e mapas. Os sete novos IDs são permanentes. A conferência textual confirmou a preservação dos parágrafos, das fórmulas e das tabelas do material revisado, com alterações em títulos e limites de seção. Notas e progresso das seções antigas permanecem vinculados aos IDs existentes. Realces de trechos movidos podem precisar ser refeitos, pois seu texto passou para outra seção. Conferir esses vínculos no ambiente autorizado antes da publicação no site. A importação continua sujeita ao procedimento e à conferência de revisões acima.
+As nove seções passaram em 54 verificações locais no Chrome, nos três temas e em 375 e 1200 px. Passaram também os 49 testes de conteúdo e a simulação local do contrato com preservação de flashcards.

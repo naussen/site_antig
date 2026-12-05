@@ -1,7 +1,7 @@
 ## 2026-12-05 — Auditoria de Matemática
 
 - Revisadas as duas seções ativas. Corrigidos o exemplo de Cramer, hipóteses de proporcionalidade, trigonometria e combinatória, e a formatação de fórmulas e tabelas de Matemática Básica.
-- Site autenticado conferido em desktop e celular nos três temas. Ensaio local do material corrigido aprovado em 12 casos. Três tópicos seguem sem seções e a atualização do conteúdo no banco aguarda importação administrativa.
+- Site autenticado conferido em desktop e celular nos três temas. Ensaio local do material corrigido aprovado em 12 casos. O pacote revisado foi subdividido em nove seções, preservando os dois IDs existentes. Três tópicos seguem sem seções e a atualização do conteúdo no banco aguarda importação administrativa.
 
 ## 2026-12-02 — Penal Especial: Estatuto do Desarmamento 05–06 concluído
 
