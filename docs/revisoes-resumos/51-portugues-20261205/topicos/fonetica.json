@@ -1,0 +1,90 @@
+{
+  "topic_id": "fonetica",
+  "topic_title": "Fonética",
+  "discipline": "Português",
+  "sections": [
+    {
+      "section_id": "fonetica-sec-01",
+      "content_unit_id": "e037d366-87bd-4537-a07d-d5c57019a617",
+      "stable_key": "divisao-silabica-e-classificacao-tonica",
+      "title": "Divisão Silábica e Classificação Tônica",
+      "content_markdown": "### Classificação tônica\n\nA estruturação fonética da Língua Portuguesa baseia-se na premissa de que **toda sílaba possui obrigatoriamente pelo menos uma vogal**. A classificação das palavras ocorre de acordo com a posição da sílaba tônica (a sílaba pronunciada com maior intensidade):\n\n*   **Proparoxítona:** a tonicidade recai na antepenúltima sílaba.\n*   **Paroxítona:** a tonicidade recai na penúltima sílaba.\n*   **Oxítona:** a tonicidade recai na última sílaba.\n\n### Encontros Vocálicos Fundamentais\n\n*   **Ditongo:** junção de uma vogal e uma semivogal que permanecem unidas na mesma sílaba após a divisão silábica.\n*   **Hiato:** sequência de duas vogais que se separam em sílabas distintas na divisão silábica.\n* Ditongo em *pai*, hiato em *sa-ú-de* e tritongo em *Pa-ra-guai* ilustram como os sons vocálicos se agrupam na sílaba.",
+      "callouts": [
+        {
+          "text": "Não existe sílaba sem vogal na Língua Portuguesa. A vogal é a base indispensável de toda e qualquer sílaba.",
+          "type": "info",
+          "title": "Regra Fundamental da Sílaba"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "fonetica-sec-02",
+      "content_unit_id": "d551ef97-578e-4aef-8655-2150fe7efa4d",
+      "stable_key": "principio-geral-e-regras-de-ouro-da-acentuacao",
+      "title": "Regras gerais de acentuação",
+      "content_markdown": "A acentuação gráfica segue regras convencionais de representação da tonicidade e de distinção de formas, sistematizadas no Acordo Ortográfico.\n\n### Proparoxítonas, oxítonas e paroxítonas\n\n| Regra | Grupo Alvo | Diretriz de Acentuação | Exemplos e Observações |\n| :--- | :--- | :--- | :--- |\n| **Regra 1** | Proparoxítonas | **Todas** são acentuadas. | Regra geral: todas as proparoxítonas são acentuadas. |\n| **Regra 2** | Oxítonas | **Acentuam-se** as terminadas em: *-a(s)*, *-e(s)*, *-o(s)*, *-em(ens)*. | Regra geral das oxítonas. |\n| **Regra 3** | Paroxítonas | **Não se acentuam** as terminadas em: *-a(s)*, *-e(s)*, *-o(s)*, *-em(ens)*. | Síntese parcial; há terminações de paroxítonas que recebem acento e regras especiais. |\n\nA presença de duas letras vocálicas no final não determina, por si só, a acentuação. Por exemplo, *bactéria*, *série* e *necessário* são acentuadas. O Acordo Ortográfico admite classificar como proparoxítonas aparentes palavras terminadas nas sequências pós-tônicas indicadas na Base XI, 1º, b; a análise escolar de ditongo crescente também aparece em materiais didáticos. Declare a convenção classificatória usada e não transforme a sequência VV numa regra automática.",
+      "callouts": [
+        {
+          "text": "A terminação gráfica real determina a regra de acentuação, e não apenas o som. A palavra 'órfã', por exemplo, não termina na vogal 'a', mas sim na vogal nasal 'ã', o que justifica sua acentuação como paroxítona.",
+          "type": "warning",
+          "title": "Terminação Gráfica vs. Som"
+        },
+        {
+          "text": "Bactéria, série e necessário são acentuadas. A Base XI, 1º, b, do Acordo Ortográfico admite a classificação de certas terminações pós-tônicas como proparoxítonas aparentes; explicite a convenção adotada.",
+          "type": "info",
+          "title": "Sequências pós-tônicas"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TD\n    base[\"Acentuação\"] --> n0[\"Proparoxítonas: lâmpada\"]\n    base[\"Acentuação\"] --> n1[\"Oxítonas: café e também\"]\n    base[\"Acentuação\"] --> n2[\"Paroxítonas: fácil e tórax\"]\n    base[\"Acentuação\"] --> n3[\"Sequências pós-tônicas: série\"]"
+    },
+    {
+      "section_id": "fonetica-sec-03",
+      "content_unit_id": "49fa4714-5935-464f-808d-bde06b9cd701",
+      "stable_key": "regras-especiais",
+      "title": "Regras Especiais",
+      "content_markdown": "1.  **Monossílabos Tônicos:** Acentuam-se os terminados em **-a(s)**, **-e(s)**, **-o(s)**. \n    *   *Exemplos:* Chá, fé, só, pé.\n2.  **Ditongos abertos tônicos:** Nos monossílabos tônicos, conservar o acento em formas como *céu*, *réis* e *dói*. Nas palavras oxítonas, acentuam-se os ditongos abertos grafados *-éi, -éu, -ói*, conforme a Base VIII, 1º, d: *anéis*, *chapéu*, *herói*. Nas paroxítonas, a Base IX, 3º, retira o acento dos ditongos *ei* e *oi* da sílaba tônica, como em *ideia*, *geleia*, *assembleia*, *boia* e *heroico*. Essa regra não inclui *eu* e não afasta acento exigido por outra regra geral; a ABL registra, por exemplo, *Méier* e *destróier* entre os paroxítonos terminados em *-r* que conservam acento.\n3.  **Regra do hiato:** Acentuam-se as vogais **i** e **u** tônicas quando, em hiato, são precedidas por vogal com a qual não formam ditongo e não constituem sílaba com a consoante seguinte, salvo **s**, conforme Base X, 1º (exemplos: *saúde*, *país*). Aplicam-se as ressalvas da Base X, 2º, para casos em que a vogal integra sílaba com **nh, l, m, n, r** ou **z**. Quando precedidas por ditongo, as paroxítonas não recebem esse acento (Base X, 4º: *feiura*, *baiuca*); as oxítonas recebem-no se **i/u** estiver em posição final ou seguido de **s** (Base X, 5º: *Piauí*, *tuiuiú*).\n4.  **Circunflexo em formas com vogais dobradas:** O Acordo dispensa o circunflexo nas formas especificadas na Base IX, 7º e 8º, como *creem*, *deem*, *leem*, *veem*, *voo* e *enjoo*. A regra não significa que todo acento de qualquer palavra com vogais dobradas foi eliminado.\n5.  **Acento diferencial:** É obrigatório em pares como *pôde/pode* e *pôr/por* e na distinção de número em *tem/têm*, *vem/vêm* e derivados. Em casos como *fôrma/forma*, o acento é facultativo; em antigos pares como *para/pára* e *pelo/pêlo*, foi abolido.",
+      "callouts": [
+        {
+          "text": "O Acordo retirou o acento dos ditongos abertos ei e oi na sílaba tônica de palavras paroxítonas (Base IX, 3º), como ideia e boia. A regra não inclui eu e não afasta acento exigido por outra regra geral. Em oxítonas, os ditongos abertos -éi, -éu e -ói são acentuados conforme a Base VIII, 1º, d.",
+          "type": "warning",
+          "title": "Ditongos Abertos em Paroxítonas"
+        },
+        {
+          "text": "Em paroxítonas, o i/u tônico do hiato perde o acento quando precedido de ditongo (Base X, 4º; feiura, baiuca). Em oxítonas, o acento é mantido quando i/u fica em posição final ou seguido de s (Base X, 5º; Piauí, tuiuiú). A regra geral do hiato tem outras condições e exceções.",
+          "type": "warning",
+          "title": "Hiato Precedido de Ditongo"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "fonetica-sec-04",
+      "content_unit_id": "0743c9d6-39f8-4028-a1d6-16057faaaff6",
+      "stable_key": "uso-do-hifen",
+      "title": "Uso do Hífen",
+      "content_markdown": "O hífen atua na divisão silábica, na ligação de pronomes oblíquos átonos e na formação de palavras compostas por prefixação ou justaposição.\n\n### Guia de Prefixos e Hífen\n\n| Prefixo Termina Em | Segunda Palavra Inicia Com | Regra de Aplicação | Exemplos |\n| :--- | :--- | :--- | :--- |\n| **Vogal** | Vogal Diferente | **Não usa hífen** | autoestrada, antiaéreo, coautor, semiaberto |\n| **Vogal** | Vogal Igual | **Usa hífen** | anti-inflamatório, contra-ataque, micro-ondas, micro-ônibus |\n| **Vogal** | Consoante diferente de h, r ou s | **Não usa hífen** | geopolítica, microcomputador, anteprojeto |\n| **Vogal** | Consoante R ou S | **Não usa hífen** (Dobra-se a consoante) | antirrábico, biorritmo, minissaia, cosseno, microssistema |\n| **Prefixos (regra geral)** | **h inicial no segundo elemento** | **Usa hífen** | anti-higiênico, super-homem |\n| **Consoante** | **Consoante Diferente** | **Não usa hífen** (exceto **h**; ver linha própria) | hipermercado, intermunicipal, superproteção |\n| **Consoante** | Consoante Igual | **Usa hífen** | inter-racial, sub-bibliotecário, super-resistente, super-romântico |\n| **Consoante** | Vogal | Em geral, sem hífen; ver circum- e pan- | hiperacidez, interescolar, superaquecimento, superinteressante |\n| **sub- / sob-** | Letra R | **Usa hífen** | sub-região, sub-regimento, sub-rogar |\n| **circum- / pan-** | M, N ou Vogal | **Usa hífen**; diante de **h**, ver linha própria (Base XVI, 1º, c) | circum-navegação, pan-americano |\n| **ex-, sem-, além-, aquém-, recém-, pós-, pré-, pró-** | Nos casos previstos na Base XVI | Usa hífen; ex- indica estado anterior e pós-, pré- e pró- são tônicos, antes de elemento com vida própria | ex-aluno, sem-terra, além-mar, aquém-mar, recém-casado, pós-graduação |\n\nA Base XVI, 1º, a, excepciona em geral formações com **des-** e **in-** quando o segundo elemento perdeu o **h**: *desumano*, *inumano*. Prefixos e formações específicos devem ser conferidos nas alíneas próprias.\n\n### Encadeamentos vocabulares e elementos de ligação\n\n*   **Encadeamentos vocabulares:** Utiliza-se o hífen para ligar palavras que se combinam ocasionalmente e não formam um vocábulo novo. Exemplos: *Rio-Niterói*, *Rio-São Paulo*.\n*   **Elementos de Ligação:** **Não se utiliza** hífen em locuções em geral, mesmo com elemento de ligação; há exceções consagradas como cor-de-rosa e compostos de espécies como joão-de-barro. Exemplos: *mão de obra*, *cão de guarda*, *dia a dia*, *cara a cara*. Sem elemento de ligação, muitos compostos consagrados usam hífen, como *cão-guia* e *beija-flor*; a grafia deve observar as regras e o uso lexical de cada formação.",
+      "callouts": [
+        {
+          "text": "O prefixo 'co-' aglutina-se diretamente com a segunda palavra, sem hífen, mesmo diante de vogal igual. Exemplos: coordenado, cooperação, coobrigado.",
+          "type": "warning",
+          "title": "Exceção do Prefixo CO-"
+        },
+        {
+          "text": "O prefixo 'vice-' exige obrigatoriamente o uso do hífen em qualquer situação. Exemplos: vice-presidente, vice-reitor.",
+          "type": "warning",
+          "title": "Exceção do Prefixo VICE-"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    }
+  ]
+}

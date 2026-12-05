@@ -1,0 +1,29 @@
+{
+  "topic_id": "consideracoes-iniciais",
+  "topic_title": "Considerações Iniciais",
+  "discipline": "Português",
+  "sections": [
+    {
+      "section_id": "consideracoes-iniciais-sec-01",
+      "content_unit_id": "cc500d03-a995-4c58-95c2-4f29faf1c5c6",
+      "stable_key": "introducao-e-analise-estatistica-de-relevancia",
+      "title": "Introdução e organização dos estudos",
+      "content_markdown": "A disciplina de Língua Portuguesa é um pilar fundamental na preparação para concursos públicos, estando presente na quase totalidade dos certames. Negligenciar seu estudo ou contar apenas com a familiaridade natural do idioma é um erro comum que leva à perda de pontos preciosos em armadilhas gramaticais. \n\nUma estratégia de estudo é resolver questões anteriores e observar o perfil da banca responsável pelo certame. Este material foi estruturado para funcionar como um guia objetivo, sintetizando as regras gramaticais mais complexas e recorrentes que costumam definir a aprovação em cenários de alta concorrência.\n\nA tabela a seguir organiza eixos de estudo de Língua Portuguesa e exemplos de conteúdos; ela não representa medição de frequência ou relevância.\n\n| Eixo de estudo | Exemplos de conteúdo |\n| :--- | :--- |\n| Interpretação e análise textual | compreensão, interpretação e reescrita de textos |\n| Morfologia | pronomes, conjunções, colocação pronominal e flexão verbal |\n| Sintaxe e pontuação | funções sintáticas e sinais de pontuação |\n| Semântica | relações de sentido, como sinonímia e antonímia |\n| Concordância e regência | concordância verbal e nominal, regência e crase |\n| Fonética e ortografia | acentuação gráfica e regras ortográficas |\n\nPara definir prioridades, consulte o edital e observe o perfil da banca responsável pelo certame, articulando o programa oficial com a resolução de questões correspondentes.",
+      "callouts": [
+        {
+          "text": "Resolva questões anteriores da banca do certame e use o edital para distribuir o estudo. A incidência observada em um conjunto específico de provas não deve ser generalizada sem informar a amostra e o método.",
+          "type": "info",
+          "title": "Direcionamento Estratégico"
+        },
+        {
+          "text": "Contar apenas com a familiaridade natural do idioma é um erro comum que leva à perda de pontos preciosos em armadilhas gramaticais.",
+          "type": "warning",
+          "title": "Armadilha de Familiaridade"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TB\n    inicio[\"Distribuição dos estudos\"]\n    eixo1[\"Interpretação e análise textual\"]\n    eixo2[\"Morfologia\"]\n    eixo3[\"Sintaxe e pontuação\"]\n    eixo4[\"Semântica\"]\n    eixo5[\"Concordância e regência\"]\n    eixo6[\"Fonética e ortografia\"]\n    inicio --> eixo1\n    inicio --> eixo2\n    inicio --> eixo3\n    inicio --> eixo4\n    inicio --> eixo5\n    inicio --> eixo6\n    class inicio readableRoot;\n    class eixo1,eixo2,eixo3,eixo4,eixo5,eixo6 readableProcess;"
+    }
+  ]
+}

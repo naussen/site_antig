@@ -1,3 +1,7 @@
+## 2026-12-05 — Auditoria de Português
+
+- Revisadas as 37 seções do catálogo e preparados 10 arquivos que totalizam 57 seções, com subdivisões de Morfologia, Sintaxe, Outros Tópicos e Redação Oficial e conteúdo para os quatro tópicos vazios. O pacote conserva os identificadores atuais. A importação administrativa e a publicação dos cartões revisados estão pendentes.
+
 ## 2026-12-05 — Segurança do Release gate
 
 - Atualizado o DOMPurify para 3.5.1 para corrigir os alertas de segurança que bloqueavam a auditoria de dependências de produção. O Mermaid exibe a mensagem de erro existente se a limpeza do diagrama não devolver um fragmento.

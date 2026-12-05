@@ -1,0 +1,280 @@
+{
+  "topic_id": "morfologia",
+  "topic_title": "Morfologia",
+  "discipline": "Português",
+  "sections": [
+    {
+      "section_id": "morfologia-sec-01",
+      "content_unit_id": "cbb60cba-8a89-42fe-9133-bb3bd62f2caa",
+      "stable_key": "adverbio",
+      "title": "Advérbio",
+      "content_markdown": "O advérbio é tradicionalmente classificado, no ensino gramatical, como palavra **invariável em gênero e número** que modifica o sentido de um verbo, de um adjetivo ou de outro advérbio. Em alguns usos, a mesma forma pode funcionar como advérbio ou adjetivo; a construção e a concordância ajudam a identificar a função.\n\n* **Relação com o verbo:** pode expressar circunstâncias, negação ou modalidade.\n* **Relação com adjetivo ou advérbio:** pode indicar intensidade ou outro valor, conforme a construção (*muito feliz*; *aqui perto*).\n\nA classificação do advérbio depende essencialmente do **contexto**, pois um mesmo termo pode apresentar diferentes ideias. As classificações tradicionais abaixo são rótulos didáticos; não são uma lista fechada, e alguns itens podem mudar de valor conforme a frase.\n\n* **Advérbios de afirmação:** sim, certamente, efetivamente, realmente, etc.\n* **Advérbios de dúvida:** acaso, porventura, possivelmente, provavelmente, quiçá, talvez, etc.\n* **Advérbios de intensidade:** bastante, bem, demais, mais, menos, pouco, muito, quanto, quão, quase, tanto, tão, etc.\n* **Advérbios de lugar:** abaixo, acima, adiante, aí, além, ali, aquém, aqui, atrás, através, cá, defronte, dentro, detrás, fora, junto, lá, longe, onde, perto, etc.\n* **Advérbios de modo:** assim, bem, debalde, depressa, devagar, mal, melhor, pior e muitos advérbios terminados em *-mente*. O sufixo, por si só, não define a classificação: compare *fielmente* (modo), *certamente* (afirmação) e *provavelmente* (dúvida).\n* **Advérbios de negação:** não.\n* **Advérbios de tempo:** agora, ainda, amanhã, anteontem, antes, breve, cedo, depois, então, hoje, já, jamais, logo, nunca, ontem, outrora, sempre, tarde, etc.\n\nUm advérbio também pode modificar o sentido da oração inteira: em ‘Infelizmente, a aula foi cancelada’, ele exprime a avaliação do falante.",
+      "callouts": [
+        {
+          "text": "A classificação semântica de um advérbio depende fundamentalmente do contexto em que está inserido, pois um mesmo vocábulo pode expressar diferentes circunstâncias a depender da frase.",
+          "type": "info",
+          "title": "Dependência de Contexto"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TD\n    A[Advérbio] --> B[Modifica Verbo]\n    A --> C[Modifica Adjetivo]\n    A --> D[Modifica outro Advérbio]\n    A --> F[Modifica a oração inteira]\n    B --> E[Expressa circunstâncias, negação ou modalidade]\n    C --> F[Pode indicar intensidade ou outro valor]\n    D --> G[Pode indicar intensidade ou outro valor]\n    class A readableRoot;\n    class B,C,D,E,F,G readableItem;"
+    },
+    {
+      "section_id": "morfologia-sec-02",
+      "content_unit_id": "85966330-f407-4984-a182-52324a8cc420",
+      "stable_key": "artigo",
+      "title": "Artigo",
+      "content_markdown": "O artigo antecede o substantivo e pode indicar referência definida (*o, a, os, as...*) ou indefinida (*um, uma, uns, umas*). No grupo nominal, o artigo e o substantivo apresentam concordância de gênero gramatical e número; o gênero gramatical não necessariamente corresponde ao sexo do referente.\n\n### Funções e Usos do Artigo\n* **Uso genérico:** o artigo definido singular pode apresentar uma espécie ou classe em sentido genérico, conforme o contexto: “O cão é mamífero”. O artigo, por si só, não acrescenta a quantificação “todos”.\n* **Realce ou identificação contextual:** em “ele é o cara”, o artigo integra um sintagma nominal definido e pode contribuir para o realce no contexto; não transforma “cara” em adjetivo.\n* **Substantivação:** em “o andar daquele cavalo”, o infinitivo *andar* é empregado como núcleo nominal. O artigo pode integrar esse uso, mas a simples proximidade entre artigo e palavra não garante, por si só, mudança de classe.\n\nO artigo definido admite leitura genérica em ‘O cão é mamífero’. Em ‘Ele é o cara’, o artigo dá realce à referência. Em ‘Um aluno chegou’, indica referência indefinida; em ‘Um aluno, não dois, chegou’, o contexto destaca a quantidade.",
+      "callouts": [
+        {
+          "text": "O artigo pode integrar a substantivação de uma forma quando, no contexto, ela é empregada como núcleo nominal, como em “o andar daquele cavalo”. A proximidade do artigo, por si só, não garante que qualquer palavra tenha mudado de classe.",
+          "type": "info",
+          "title": "Poder de Substantivação"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "morfologia-sec-03",
+      "content_unit_id": "6103c737-e4e6-4f65-ba97-9e9f17002299",
+      "stable_key": "substantivo",
+      "title": "Substantivo",
+      "content_markdown": "### Flexão de Substantivos Compostos\n\nA flexão de número dos substantivos compostos segue regras específicas de acordo com a classe gramatical de seus componentes:\n\n* **Regra Geral:** Quando o termo é formado por classes variáveis (substantivos, adjetivos, numerais e pronomes, com exceção de verbos), **ambos** os elementos variam.\n    * *couve-flor* (Substantivo + Substantivo) $\\rightarrow$ **couves-flores**\n    * *quinta-feira* (Numeral + Substantivo) $\\rightarrow$ **quintas-feiras**\n    * *alto-relevo* (Adjetivo + Substantivo) $\\rightarrow$ **altos-relevos**\n\n* **Regra 2:** Classes invariáveis e verbos **não** variam em número.\n    * *beija-flor* (Verbo + Substantivo) $\\rightarrow$ **beija-flores**\n    * *alto-falante* (Advérbio + Adjetivo) $\\rightarrow$ **alto-falantes**\n    * *ave-maria* (Interjeição + Substantivo) $\\rightarrow$ **ave-marias**\n\n* **Regra 3:** Palavras formadas pela estrutura **Substantivo 1 + Preposição + Substantivo 2**. Nesse caso, **apenas o primeiro substantivo** varia.\n    * *pé de moleque* $\\rightarrow$ **pés de moleque**\n    * *estrela-do-mar* $\\rightarrow$ **estrelas-do-mar**\n    * *pé-de-meia* $\\rightarrow$ **pés-de-meia**\n\n* **Regra 4:** Composto formado por **Substantivo + Substantivo em que o segundo termo especifica o primeiro**. **Apenas o primeiro elemento** passa para o plural.\n    * *caneta-tinteiro* $\\rightarrow$ **canetas-tinteiro**\n    * *salário-família* $\\rightarrow$ **salários-família**\n    * *banana-prata* $\\rightarrow$ **bananas-prata**",
+      "callouts": [
+        {
+          "text": "Verbos e advérbios são classes invariáveis na flexão dos substantivos compostos. Portanto, em palavras como 'beija-flor' e 'alto-falante', os termos 'beija' e 'alto' permanecem invariáveis no plural.",
+          "type": "warning",
+          "title": "Verbos e Advérbios em Compostos"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "morfologia-sec-04",
+      "content_unit_id": "c9e6292e-41ff-4f3b-975d-19be674e723d",
+      "stable_key": "adjetivo",
+      "title": "Adjetivo",
+      "content_markdown": "### Conceitos\nAdjetivo é a palavra que expressa uma qualidade ou característica do ser ou classifica um referente nominal, como em ‘Ela está triste’.\n\n#### Semântica do Adjetivo:\n\n##### Adjetivo relacional\nO adjetivo delimita domínio, origem ou outra relação: em justiça penal, penal delimita um ramo da justiça.\n* Exemplos: Justiça Penal; viajante argentino; teclado musical.\n\n##### Adjetivo qualificativo\nO qualificativo pode descrever algo observável (‘teclado musical’) ou trazer uma avaliação (‘teclado feio’).\n* Exemplos: Justiça injusta; viajante chato; teclado feio.\n\n1. O adjetivo explicativo apresenta uma característica sem delimitar um subconjunto.\n   * Exemplo: homem mortal (qualquer homem é mortal, logo, trata-se de um adjetivo dispensável, logo, de valor explicativo);\n2. O adjetivo restritivo delimita um subconjunto do referente.\n   * Exemplo: homem bom (existem homens bons e maus, portanto, nesse caso o adjetivo faz o papel de restringir a quais homens o interlocutor se refere);\n\nLocução adjetiva nada mais é do que uma expressão que tem valor de adjetivo. Geralmente apresenta-se na forma Preposição + Substantivo.\n* Exemplo: \"conheci um rapaz da Alemanha\" = \"conheci um rapaz alemão\".\nSintaticamente, a locução é um adjunto adnominal.\n\n### Sintagma Nominal\nQual o efeito da mudança na ordem de um sintagma nominal?\n\n#### Sintagma Nominal: SUBSTANTIVO + ADJETIVO\n\n* **Menino bom x Bom menino**\n    * Classe: não altera\n    * Sentido: não altera\n* **Menino pobre x Pobre menino**\n    * Classe: não altera\n    * Sentido: modifica\n    * Nota: Veja que a alteração faz uma frase objetiva (menino não ter dinheiro = pobre = FATO) passar para uma subjetiva (um menino coitado = OPINIÃO).\n* **Menino doente x Doente menino**\n    * Classe: não se altera; *doente* continua sendo adjetivo.\n    * Sentido e naturalidade: a anteposição pode produzir ênfase estilística, mas *doente menino* é uma construção pouco usual no português contemporâneo.",
+      "callouts": [
+        {
+          "text": "A posição do adjetivo pode alterar o sentido, a ênfase ou a naturalidade da expressão, mas não muda automaticamente a classe gramatical dos termos.",
+          "type": "warning",
+          "title": "Mudança de Classe e Sentido"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "morfologia-sec-05",
+      "content_unit_id": "59f4dea1-9287-4830-917b-6f562444496f",
+      "stable_key": "verbos",
+      "title": "Verbos",
+      "content_markdown": "### Modos e Tempos Verbais\n\n#### Imperativo\n\n##### Como identificar\n* **Afirmativo:**\n    * Nada tu\n    * Nade ele/você\n    * Nademos nós\n    * Nadai vós\n    * Nadem eles/vocês\n* **Negativo:**\n    * Não / nunca / jamais nades tu\n    * Não / nunca / jamais nade ele/você\n    * Não / nunca / jamais nademos nós\n    * Não / nunca / jamais nadeis vós\n    * Não / nunca / jamais nadem eles/vocês\n\n*(Exemplos com os verbos Nadar, Correr e Sair)*\n\n* **Nadar:**\n    * Nada tu / Nade ele (você) / Nademos nós / Nadai vós / Nadem eles (vocês)\n* **Correr:**\n    * Corre tu / Corra ele (você) / Corramos nós / Correi vós / Corram eles (vocês)\n* **Sair:**\n    * Sai tu / Saia ele (você) / Saiamos nós / Saí vós / Saiam eles (vocês)\n\n---\n\n#### Indicativo\n\n##### Presente\n* **Como identificar:** Hoje eu ___________ (nado | corro | saio)\n* **Qual sentido?**\n    * Fato que ocorre no momento da fala.\n    * Hábito/Rotina: \"eu ando e pedalo diariamente\".\n    * Fato permanente: \"a luz viaja a cerca de 300 mil km por segundo no vácuo\".\n    * Fato pontual: \"hoje ela está cansada\".\n    * [!] Futuro próximo: \"a prova inicia (=iniciará) à noite\".\n    * [!] Presente histórico: \"em 1945 termina (=terminou) a guerra\".\n\n##### Pretérito Perfeito\n* **Como identificar:** Ontem eu ___________ (nadei | corri | saí)\n* **Qual sentido?**\n    * Fato perfeitamente acabado no passado (antes da fala).\n    * Pretérito perfeito composto: indica, em geral, uma ação reiterada ou continuada que começou no passado e alcança o presente. Formação: presente do auxiliar ter e particípio. Há particípios regulares, como resolvido, e irregulares, como escrito. Exemplo: Tenho resolvido 250 exercícios por dia.\n\n##### Pretérito Imperfeito\n* **Como identificar:** Antigamente eu ___________ (nadava | corria | saía)\n* **Qual sentido?**\n    * Indica fatos repetidos, frequentes ou habituais no passado. Exemplo: \"Nós pulávamos corda sempre que possível\".\n    * Uma ação contínua que estava ocorrendo e outra ocorreu. Exemplo: \"Ele estava bebendo quando o copo caiu\".\n    * Ação planejada, esperada, que não se realizou. Exemplo: \"Ele pretendia dormir hoje, mas a cama quebrou\".\n\n##### Pretérito mais-que-perfeito\n* **Como identificar:** Terminação em -RA ou Tinha/Havia + Particípio\n* **Qual sentido?**\n    * Indica situação anterior a outro fato ou ponto de referência no passado.\n    * Exemplos:\n        * Já passara da meia-noite quando Ana chegou.\n        * Quando Ana chegou já tinha passado da meia-noite.\n\n##### Futuro do Presente\n* **Como identificar:** Amanhã eu ___________ (nadarei | correrei | sairei)\n* **Qual sentido?**\n    * Indica fato futuro ao momento da fala. Exemplo: Colherei os frutos do bom trabalho.\n    * Indica também fato futuro e certo. Exemplo: Amanhã pela manhã o sol nascerá.\n    * Pode indicar incerteza ou dúvida. Exemplo: Será que vai ter prova no próximo fim de semana?\n\n##### Futuro do Pretérito\n* **Como identificar:** Se eu fosse você eu _________ (nadaria | correria | sairia) / Terminação em -RIA\n* **Qual sentido?**\n    * Indica fato futuro em relação a outro fato ocorrido no passado. Exemplo: Nós sabíamos que ela viajaria.\n    * Pode expressar incerteza ou dúvida (característica comum em textos de jornais e revistas). Exemplo: Fulano estaria envolvido com esquemas ilegais.\n    * Expressa também polidez ou educação ao realizar pedidos. Exemplo: Você faria isso por mim?\n\n### Subjuntivo\n\n#### Presente\nEle quer que eu _________ (nade | corra | saia)  \nTerminação em -A/-E.\n* Indica possibilidade ou incerteza no tempo futuro ou presente.  \nExemplo: Espero que você pare de reclamar.  \n\n**Cuidado!**  \n* Quem se esforça conquista seus objetivos (indicativo – exprime certeza).\n* Quem se esforçar poderá conquistar seus objetivos (subjuntivo – exprime hipótese).\n\n#### Pretérito Imperfeito\nSe eu _________ (nadasse | corresse | saísse)  \nTerminação em -SSE.\n* Pode indicar hipótese ou situação simultânea ou posterior a um ponto passado, conforme o contexto.  \nExemplo: Acreditei que ela não fosse tão ruim.  \n* Indica também uma condição (hipótese) ou um desejo.  \nExemplo: Se eu estudasse mais, não teria fracassado.  \n\n#### Futuro\nQuando eu _________ (nadar | correr | sair)\n* Indica uma ação eventual ou uma hipótese situada no futuro.  \nExemplo: Quando você passar, darei seu presente.  \n\n**Cuidado! Verbos perigosos:**  \n\n| Infinitivo | Futuro do Subjuntivo |\n| :--- | :--- |\n| Propor | Propuser |\n| Entreter | Entretiver |\n| Ver | Vir |\n| Vir | Vier |\n| Fazer | Fizer |\n\n*Observação:* Essa mesma lógica de conjugação aplica-se aos verbos que derivam de *pôr*, *ter*, *ver* e *vir*.\n\n### Verbos de Ligação\n\n**Conceito:** São verbos que ligam uma característica ao sujeito, indicando um estado, e não uma ação realizada. Alguns exemplos são: *ser*, *estar*, *parecer*, *ficar*, *tornar-se*, *continuar*, *andar*, *permanecer*, entre outros. Eles podem indicar:\n* **Estado permanente:** Ele é feliz.\n* **Estado transitório:** Ele anda feliz.\n* **Estado aparente:** Ele parece feliz.\n* **Continuidade de um estado:** Ele continua feliz.\n* **Estado mutatório:** Ele ficou feliz.\n\n**Cuidado!** A classificação de um verbo como de ligação deve ser realizada sempre de acordo com o contexto, visto que o mesmo verbo pode atuar como de ligação ou como nocional (que indica uma ação).\nExemplos:\n* Ele anda triste (indica estado transitório; trata-se de Verbo de Ligação - VL).\n* Ele andou 15km ontem (verbo nocional; indica uma ação).\n\n### Verbos Impessoais\n\nHaver no sentido de existir, fazer em indicação de tempo decorrido e verbos de fenômeno meteorológico em sentido literal podem formar orações sem sujeito: ‘Há vagas’, ‘Faz dois anos’ e ‘Choveu ontem’. Veja também a seção Sujeito.\n\nAs formas cobradas no final dos cartões são retomadas em *Verbos irregulares e derivados*.",
+      "callouts": [
+        {
+          "text": "Verbos derivados de TER, VER e VIR frequentemente são conjugados de forma incorreta em provas. Lembre-se: 'eles detiveram' (e não deteram), 'eles reviram' (e não reveram) e 'ele interveio' (e não interviu).",
+          "type": "warning",
+          "title": "Armadilha de Derivação Verbal"
+        },
+        {
+          "text": "É expressamente proibido realizar a ênclise diretamente a verbos no particípio (terminações em -ado/-ido). Exemplo incorreto: 'Tinha emprestado-lhe'. O correto é 'Tinha-lhe emprestado'.",
+          "type": "warning",
+          "title": "Proibição de Ênclise com Particípio"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "morfologia-sec-13",
+      "content_unit_id": "cf5c5f49-c793-55ca-9277-03ea8f9b177a",
+      "stable_key": "morfologia-sec-13",
+      "title": "Verbos irregulares e derivados",
+      "content_markdown": "#### Verbo Pôr e Seus Derivados\n* Entrepor, Supor, Compor, Repor, Opor, Transpor, Interpor, Dispor, Impor, Sobrepor.\nTodos esses derivados são conjugados exatamente como o verbo *pôr*.  \nExemplo: Eles transpuseram (e não *transporam*) o Rio São Francisco.\n\n#### Aprazer\nÉ um verbo irregular. Entre suas formas mais cobradas estão *aprouve*, *aprouvesse* e *aprouver*.\nExemplos:\n* Caso a proposta aprouvesse aos diretores\n* Quando as condições aprouverem à equipe\n* Se os termos lhes aprouvessem\n\n#### Reaver\nHá peculiaridades nos seguintes casos:\n* Presente do indicativo: conjugado apenas no nós e no vós\n* Imperativo afirmativo: apenas no vós\n* Presente subjuntivo e imperativo negativo: não conjuga\n\n#### Requerer\nÉ conjugado assim como o verbo BEBER, com adição de um \"i\" nos presentes do indicativo e subjuntivo, desta forma:\n* Eu requeiro uma questão de ordem, excelência.\n* Ele quer que eu requeira uma nova prova.\n\n### Derivação Verbal e Terminações\n\n#### -VIR (Provir, Intervir, Convir, Advir, Sobrevir)\nConjugados como o verbo VIR. Exemplo: Ele interveio (e não *interviu*).\n\n#### -VER (Rever, Antever, Prever, Entrever)\nSão conjugados como o verbo VER. Exemplo: Eles reviram (e não *reveram*) o projeto.\n\n#### -TER (Deter, Entreter, Manter, Obter, Reter, Abster, Conter, Ater, Suster)\nConjugado como o verbo TER. Exemplo: Os policiais detiveram (e não *deteram*) os bandidos.\n\n#### -IAR (Regulares, exceto Mediar, Ansiar, Remediar, Intermediar, Incendiar, Odiar)\nSão conjugados assim como o verbo PASSEAR.",
+      "callouts": [],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "morfologia-sec-11",
+      "content_unit_id": "72b4f76f-649c-5774-b5a4-47cfd64fff91",
+      "stable_key": "morfologia-sec-11",
+      "title": "Pronomes indefinidos e pessoais",
+      "content_markdown": "### Pronomes indefinidos\n\nReferem-se a pessoas, coisas ou quantidades de maneira vaga. Podem acompanhar o nome (‘algumas vagas’) ou substituí-lo (‘alguém chegou’). A função depende do contexto: em ‘certa notícia’, certa indica referência indefinida; em ‘a notícia certa’, tem valor adjetivo.\n\n### Pronomes Pessoais\n\n| RETOS (Sujeito) | OBLÍQUOS Átonos (Complementos) | OBLÍQUOS Tônicos (Preposicionados) |\n| :--- | :--- | :--- |\n| Eu | Me | Mim, comigo |\n| Tu | Te | Ti, contigo |\n| Ele | Se, o, a, lhe | Si, ele, ela |\n| Nós | Nos | Nós, conosco |\n| Vós | Vos | Vós, convosco |\n| Eles | Se, os, as, lhes | Si, eles, elas |\n\n#### Diretrizes de Substituição\n* **Se a expressão a ser substituída for Sujeito:** Utilizar pronome reto.\n* **Se for Complemento SEM preposição (OD):** o, a, os, as. Exemplo: João comeu-o.\n* **Se for Complemento COM preposição (OI):** lhe, lhes ou tônicos preposicionados. Exemplo: João obedeceu-lhe.\n\n#### Observações\n1. NÃO se pode trocar “o” por -lhe ou -ele: Mandei-o sair (Correto) / Mandei-lhe sair (Incorreto).\n\n### Pronomes Pessoais de Tratamento\nExemplos: Você, Vossa Excelência, Vossa Senhoria, etc.\n* **VOSSA:** quando nos dirigimos à pessoa (com quem se fala).\n* **SUA:** quando nos referimos a essa pessoa (de quem se fala).\n\n> **Dica!** Em questões para avaliar a regência do verbo, substituir o pronome de tratamento por VOCÊ, para simplificar a análise.\n\n* **Incorreto:** Vossa senhoria nomeará vosso substituto.\n* **Correto:** Vossa senhoria nomeará seu substituto.",
+      "callouts": [],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "morfologia-sec-12",
+      "content_unit_id": "6c3e44f2-3b73-5559-8597-02afa9c64754",
+      "stable_key": "morfologia-sec-12",
+      "title": "Colocação pronominal",
+      "content_markdown": "* **Próclise:** Antes do verbo.\n* **Mesóclise:** No meio do verbo.\n* **Ênclise:** Após o verbo.\n\n#### Proibições\n1. **INICIAR oração:** Na escrita formal tradicional, prefira “Empresta-me...”. “Me empresta...” é corrente na fala brasileira.\n2. **APÓS futuros do presente e do pretérito:** \"Emprestarei-te...\" (inadequado na norma-padrão) / \"Emprestar-te-ei\" (mesóclise quando não houver palavra atrativa) / \"Não lhe emprestarei\" (próclise diante de palavra atrativa).\n3. **APÓS particípio [-ido / -ado]:** \"Tinha emprestado-lhe...\" (Incorreto) / \"Tinha-lhe emprestado\" (Correto).\n\n#### Regra Geral\nHavendo palavra atrativa antes do verbo — como palavra negativa, pronome relativo, conjunção subordinativa ou certos advérbios — ocorre **próclise**. Nem toda palavra invariável é, por si só, atrativa.\n\n#### Casos Especiais\n1. **APÓS INFINITIVO tanto faz usar ênclise ou próclise:** \"Para enviar-me\" ou \"Para me enviar\".\n2. **Conjunção coordenativa (ênclise ou próclise):** \"Chegou e se deitou\" ou \"Chegou e deitou-se\".",
+      "callouts": [],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "morfologia-sec-06",
+      "content_unit_id": "1671a18a-d3bc-44e0-8936-3dfde77acfdc",
+      "stable_key": "pronomes-possessivos",
+      "title": "Pronomes Possessivos",
+      "content_markdown": "Os pronomes possessivos são aqueles que indicam posse. Suas formas dividem-se de acordo com as pessoas do discurso:\n\n* **1ª pessoa:** meu (s), minha (s), nosso (s), nossa (s)\n* **2ª pessoa:** teu (s), tua (s), vosso (s), vossa (s)\n* **3ª pessoa:** seu (s), sua (s)\n\n**Observação:** Os pronomes átonos podem ser empregados com valor possessivo.\n* *Exemplo:* \"Beijou-me a mão\" equivale a \"Beijou a minha mão\".\n* *Exemplo:* \"Roubaram-lhe a carteira\" equivale a \"Roubaram a sua carteira\".\n\nO possuidor determina a pessoa gramatical; o possuído determina gênero e número: *minha pasta*, *meus livros*. Em ‘Ana contou a Bia que seu prazo venceu’, explicite ‘o prazo de Ana’ ou ‘o prazo de Bia’ para eliminar a ambiguidade.",
+      "callouts": [
+        {
+          "text": "Pronomes oblíquos átonos (como 'me', 'lhe', 'te') podem assumir valor semântico de posse quando associados a partes do corpo ou objetos pessoais.",
+          "type": "info",
+          "title": "Pronomes Átonos com Valor Possessivo"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "morfologia-sec-07",
+      "content_unit_id": "c9461148-1aa7-4b5f-9f47-88ba520437dc",
+      "stable_key": "pronomes-demonstrativos",
+      "title": "Pronomes Demonstrativos",
+      "content_markdown": "Os pronomes demonstrativos indicam a posição dos elementos sob três aspectos: espaço, tempo e texto.\n\n| Pronomes | Espaço | Tempo | Texto |\n| :--- | :--- | :--- | :--- |\n| **Isto, Este(s), Esta(s)** | Perto do falante | Presen**TE** | Informação fu**T**ura |\n| **Isso, Esse(s), Essa(s)** | Perto do ouvinte | Pa**SS**ado não distante | Informação pa**SS**ada |\n| **Aquilo, Aquele(s), Aquela(s)** | Distante de ambos | Passado ou futuro distante | Refere-se ao mais distante entre dois antecedentes |\n\nNa referência temporal, *esse* pode indicar passado ou futuro conforme o contexto. Na retomada de dois antecedentes, *este* pode apontar para o último e *aquele* para o primeiro. As associações do quadro são tendências de uso.",
+      "callouts": [
+        {
+          "text": "Os pronomes com 't' (este, isto) apontam para o que ainda será dito no texto (função catafórica), enquanto os pronomes com 'ss' (esse, isso) recuperam termos já citados (função anafórica).",
+          "type": "info",
+          "title": "Uso Textual dos Demonstrativos"
+        }
+      ],
+      "mnemonics": [
+        {
+          "key": "Este / PresenTE / FuTuro",
+          "meaning": "Uso do 'T' para tempo presente e informação futura.",
+          "description": "Associe a letra T de 'este/isto' com presenTe e informação fuTura."
+        },
+        {
+          "key": "Esse / PaSSado",
+          "meaning": "Uso do 'SS' para passado e informação passada.",
+          "description": "Associe as letras SS de 'esse/isso' com paSSado e informação paSSada."
+        }
+      ],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "morfologia-sec-08",
+      "content_unit_id": "adebc03d-2576-4ca9-bd28-b30ca8269741",
+      "stable_key": "funcoes-textuais-dos-pronomes",
+      "title": "Funções Textuais dos Pronomes",
+      "content_markdown": "* **ANafórica:** Retoma uma informação mencionada **AN**tes no texto.\n* **CaTafórica:** Aponta para uma informação que virá adiante (**AdianTe**).\n* **Exofórica:** Busca informações fora do texto, que são dedutíveis pelo contexto.\n\n* Anáfora: ‘O edital saiu. Ele fixa o prazo.’\n* Catáfora: ‘Só peço isto: leiam o edital.’\n* Exófora: ‘Entregue aqui’, com o lugar identificado pela situação de fala.\n\nA concordância e a colocação testadas nos cartões também são estudadas nas seções próprias deste módulo.",
+      "callouts": [
+        {
+          "text": "A referência exofórica (ou deítica) ocorre quando o referente não está expresso em nenhuma parte do texto escrito, mas sim na situação ou contexto de comunicação.",
+          "type": "info",
+          "title": "Referência Exofórica"
+        }
+      ],
+      "mnemonics": [
+        {
+          "key": "ANafórica",
+          "meaning": "Retoma o que veio ANtes.",
+          "description": "Associe o prefixo AN de Anafórica com ANtes."
+        },
+        {
+          "key": "CaTafórica",
+          "meaning": "Aponta para o que vem adianTe.",
+          "description": "Associe o T de Catafórica com adianTe."
+        }
+      ],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "morfologia-sec-09",
+      "content_unit_id": "d12a2ed6-5d39-4021-a6ba-5860e35948f1",
+      "stable_key": "pronomes-relativos",
+      "title": "Pronomes Relativos",
+      "content_markdown": "Os pronomes **RE**lativos são aqueles que **RE**tomam, **RE**lacionam e se **RE**ferem a um termo anterior, evitando a sua repetição.\n\n*   **QUE, O QUAL (Coringa):** Empregados quando o antecedente for coisa ou pessoa. Só não são capazes de substituir o pronome \"CUJO\".\n    *   *Exemplo:* Eis o livro que procuro.\n*   **QUEM:** Quando retoma antecedente expresso que designa pessoa, é normalmente empregado após preposição: *a pessoa de quem falei*. Sem antecedente expresso, pode introduzir uma oração sem preposição: *quem estuda aprende*.\n    *   *Exemplo:* Esta é a professora de quem falei.\n*   **CUJO:** Utilizado entre dois substantivos para indicar posse. Pode vir preposicionado caso o verbo exija preposição, mas **NUNCA** admite artigo depois de si. Exemplo: É bom o livro cujo autor mencionei (e não \"cujo o autor\").\n*   **AONDE:** Ideia de movimento em direção a.\n    *   *Exemplo:* Estou indo aonde o sol se põe.\n*   **DONDE:** Indica origem / procedência.\n    *   *Exemplo:* Eis a estação de metrô donde vim.\n*   **ONDE:** Retoma lugar ou situação concebida como espaço. Para antecedentes que não exprimem lugar, empregam-se formas como *em que* ou *no qual*, conforme a regência.\n    *   *Exemplo:* Esta é a casa onde moro desde pequeno.\n*   **COMO:** Antecedente são as palavras modo, maneira, forma.\n    *   *Exemplo:* Foi correta a forma como você procedeu.\n*   **QUANDO:** Retoma antecedente de valor temporal e, conforme a regência e a flexão do antecedente, pode equivaler a *em que*, *no qual*, *na qual*, *nos quais* ou *nas quais*.\n    *   *Exemplo:* Foi a época quando tudo aconteceu.\n*   **QUANTO:** Antecedente dá ideia de quantidade.\n    *   *Exemplo:* Isso é tudo quanto eu quero.\n\n### Regência com Pronome Relativo\n\n1. Identificar a função do pronome relativo na oração que ele introduz.\n2. Se o termo regente exigir preposição, colocá-la antes do pronome relativo.\n3. Flexionar *o qual* de acordo com o antecedente.\n\nUse *aonde* quando a construção exige a preposição *a*: ‘Vou aonde você vai’. O movimento por si só não basta: ‘Por onde você passou?’. *Cujo* liga antecedentes a termos que lhes pertencem ou se associam e concorda com o termo seguinte: ‘a autora de cuja obra sou admirador’. A preposição *de* vem da regência de *admirador*. A troca entre *que* e *o qual* depende da construção; em ‘o livro que comprei’, a troca direta não é natural.",
+      "callouts": [
+        {
+          "text": "O pronome relativo 'cujo' nunca admite artigo depois de si. Construções como 'cujo o autor' ou 'cuja a casa' são incorretas.",
+          "type": "warning",
+          "title": "Uso Proibido de Artigo após Cujo"
+        },
+        {
+          "text": "O pronome 'onde' retoma lugar ou situação concebida como espaço. Com antecedentes que não exprimem lugar, use 'em que' ou forma equivalente, conforme a regência.",
+          "type": "info",
+          "title": "Diferença entre Onde e Em Que"
+        }
+      ],
+      "mnemonics": [
+        {
+          "key": "RE-RE-RE",
+          "meaning": "REtomam, RElacionam, REferem",
+          "description": "Mnemônico para lembrar a função dos pronomes relativos de retomar, relacionar e se referir a um termo anterior."
+        }
+      ],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "morfologia-sec-10",
+      "content_unit_id": "5414f5ff-a3de-4c30-b116-980a0e34f541",
+      "stable_key": "conjuncoes",
+      "title": "Conjunções",
+      "content_markdown": "### Conjunções Coordenativas\n\nLigam duas orações independentes entre si.\n\n*   **Aditivas:** Adição e sequência cronológica.\n    *   *Conjunções:* E, nem (= e não), não só... mas/como/senão, bem como, mas ainda, não só, tampouco (= nem).\n*   **Adversativas:** Contraste, compensação, ressalva, oposição.\n    *   *Conjunções:* Mas, porém, todavia, no entanto, contudo, entretanto, não obstante, e (com valor de oposição).\n    *   *Atenção:* O 'mas' é a única conjunção adversativa que NÃO aceita ficar deslocada entre vírgulas.\n*   **Alternativas:** Escolha (exclusão) ou alternância. Também podem ter valor de inclusão.\n    *   *Conjunções:* Ou, ou... ou, ora... ora, já... já, quer... quer, seja... seja.\n*   **Conclusivas:** Conclusão ou consequência.\n    *   *Conjunções:* Logo, pois (deslocado - entre vírgulas), portanto, destarte, por conseguinte, por isso, assim.\n*   **Explicativas:** Justifica a ideia da oração a que se refere. Geralmente antecedidas de verbo no imperativo.\n    *   *Conjunções:* Que, porque, pois (no início da oração), porquanto.\n\n### Conjunções Subordinativas Adverbiais\n\nIntroduzem orações que dependem da principal, exercendo função de adjunto adverbial.\n\n*   **Causais:** Introduz a causa do fato ocorrido na oração principal.\n    *   *Conjunções:* Porque, que, como (= porque), pois que, uma vez que, na medida em que, já que, visto que, em virtude de, por, porquanto.\n*   **Consecutivas:** Introduz a consequência do fato da oração principal.\n    *   *Conjunções:* De sorte que, de modo que, de forma que, sem que (= que não), que (antecedido de tal, tão, tanto, cada).\n*   **Concessivas:** Introduz uma oposição que não impede a realização da principal. Exige verbo no subjuntivo.\n    *   *Conjunções:* Ainda que, apesar de, embora, mesmo que, conquanto, se bem que, por mais que, posto que, não obstante.\n*   **Temporais:** Introduz circunstância de tempo.\n    *   *Conjunções:* Quando, enquanto (simultaneidade), assim que, logo que, todas as vezes que, desde que (marco inicial), depois que, sempre que, mal.\n*   **Comparativas:** Introduz uma comparação com a principal.\n    *   *Conjunções:* Como, assim como, tal como, como se, (tão)... como, tanto quanto, tanto como, tal qual, mais que, menos que.\n*   **Conformativas:** Indica conformidade com outro fato.\n    *   *Conjunções:* Conforme, como (= conforme), segundo, consoante.\n*   **Condicionais:** Indica hipótese ou condição.\n    *   *Conjunções:* Se, caso, contanto que, desde que, a menos que, a não ser que, salvo se (= se não), quando (= se).\n    *   *Atenção:* 'Acaso' não é conectivo.\n*   **Finais:** Indica finalidade ou objetivo.\n    *   *Conjunções:* Para, para que, a fim de que, porque (= para que), que, com o fito de.\n*   **Proporcionais:** Indica relação de proporcionalidade.\n    *   *Conjunções:* À medida que, à proporção que, ao passo que, quanto mais/menos... mais/menos.\n\n### Subordinativas Integrantes\n\nIntroduzem orações subordinadas substantivas (que exercem função de sujeito, objeto, etc.).\n\n*   **Conectivos:** QUE / SE.\n*   **Macete:** Ocorre sempre que a oração iniciada por 'que' ou 'se' puder ser substituída pela palavra **\"ISTO\"**.\n\nCoordenativas também ligam termos de mesma função: ‘Lia e Rui’. Nas reduzidas, *para*, *por* e *apesar de* podem introduzir orações de infinitivo. Em ‘Insisto em que venham’, o teste da integrante troca toda a oração por uma expressão equivalente: ‘Insisto nisso’.",
+      "callouts": [
+        {
+          "text": "Não confunda 'na medida em que' (causal) com 'à medida que' (proporcional). A substituição recíproca incorre em erro gramatical e semântico.",
+          "type": "warning",
+          "title": "Diferença Semântica Crucial"
+        },
+        {
+          "text": "Em ‘não obstante a chuva’, o valor é concessivo. Em ‘chovia; não obstante, saímos’, a expressão funciona como conector adversativo. Analise o contexto e a construção.",
+          "type": "info",
+          "title": "Identificação do Não Obstante"
+        },
+        {
+          "text": "Substitua toda a oração iniciada por 'que' ou 'se' pela palavra 'ISTO'. Se a frase mantiver sentido, o conectivo é uma conjunção integrante.",
+          "type": "tip",
+          "title": "Macete do ISTO"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "morfologia-sec-14",
+      "content_unit_id": "832e7f67-5d1a-5952-9572-7755183a199b",
+      "stable_key": "morfologia-sec-14",
+      "title": "Estrutura e formação de palavras",
+      "content_markdown": "O radical reúne a base de sentido. Prefixos e sufixos podem formar novas palavras, como *reler* e *leitura*. Desinências marcam flexões, como o plural em *livros*.\n\nNa derivação parassintética, prefixo e sufixo entram juntos, como em *anoitecer*. Na regressiva, um substantivo como *pesca* se relaciona ao verbo *pescar*. A mudança de classe sem mudança formal aparece em *o jantar*. Na composição, bases se juntam por justaposição, como em *guarda-chuva*, ou por aglutinação, como em *planalto*.",
+      "callouts": [],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "morfologia-sec-15",
+      "content_unit_id": "4d436eeb-92fc-5aad-920f-d0d599d84979",
+      "stable_key": "morfologia-sec-15",
+      "title": "Numeral, preposição, interjeição e interrogativos",
+      "content_markdown": "O numeral pode indicar quantidade, ordem, fração ou multiplicação: *dois, segundo, metade, dobro*. A preposição liga termos e pode indicar origem, meio, finalidade e outras relações. A interjeição enuncia reação ou apelo: ‘Ufa!’, ‘Ei!’. Pronomes interrogativos aparecem em perguntas diretas ou indiretas: ‘Quem chegou?’ e ‘Quero saber quem chegou’.",
+      "callouts": [],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    }
+  ]
+}
