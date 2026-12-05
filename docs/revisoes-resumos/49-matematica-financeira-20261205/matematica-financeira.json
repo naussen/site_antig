@@ -1,0 +1,95 @@
+{
+  "topic_id": "matematica-financeira",
+  "topic_title": "Matemática Financeira",
+  "discipline": "Matemática Financeira",
+  "sections": [
+    {
+      "section_id": "matematica-financeira-sec-01",
+      "content_unit_id": "ad7d8980-bc8d-424b-a872-43b2bd39eed0",
+      "stable_key": "matematica-financeira",
+      "title": "Matemática Financeira",
+      "content_markdown": "Mnemônico de revisão: **CJT** — capital, juros e tempo.\n\n```mermaid\nflowchart LR\n    A[Capital] --> B[Taxa]\n    B --> C[Periodo]\n    C --> D[Juros e montante]\n```\n\n## Regimes de Juros e Descontos – Simples e Compostos\n\nOs regimes de capitalização e de desconto dividem-se em simples e compostos, apresentando as seguintes formulações estruturais:\n\n| Parâmetro | Juros Simples | Juros Compostos |\n| :--- | ---: | ---: |\n| **Fórmula do Montante** | $M = C(1 + it)$ | $M = C(1 + i)^t$ |\n| **Desconto Racional (ou por Dentro)** | $PV = \\frac{N}{1 + it}$ | $PV = \\frac{N}{(1 + i)^t}$ |\n| **Desconto Comercial (ou Bancário)** | $PV = N(1 - dt)$ | $PV = N(1 - d)^t$ |\n| **Valor do Desconto** | $D = N - PV$ | $D = N - PV$ |\n\nOnde:\n*   **M**: montante final.\n*   **C**: capital inicial.\n*   **PV**: valor presente (ou valor atual).\n*   **N**: valor futuro (ou valor nominal).\n*   **i**: taxa de juros (expressa em termos decimais; por exemplo, se a taxa for de $1\\%$, utiliza-se $i = 0{,}01$).\n*   **t**: tempo de aplicação. O tempo e a taxa de juros devem, obrigatoriamente, estar referidos à mesma unidade temporal. Como exemplo, se a taxa for de $5\\%$ ao trimestre, o tempo deve ser mensurado em trimestres. Logo, para um período de aplicação de $1$ ano, adota-se $t = 4$, visto que há $4$ trimestres em $12$ meses.\nA taxa comercial $d$ é a taxa de desconto por período. No desconto comercial simples, o desconto é calculado sobre o nominal $N$. No composto, o fator $1-d$ é aplicado a cada período. O desconto racional é obtido invertendo a capitalização pela taxa de juros $i$. Para $N>0$ e $t\\ge0$, o desconto comercial simples exige $dt<1$ para manter $PV>0$. No composto, use $0\\le d<1$.\n",
+      "callouts": [],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "matematica-financeira-sec-02",
+      "content_unit_id": "8d98e33f-2c95-4a21-acbd-074d84ccdf10",
+      "stable_key": "capitalizacao-continua",
+      "title": "Capitalização Contínua",
+      "content_markdown": "Em determinados contextos de avaliação, adota-se a fórmula de capitalização contínua, na qual a base $e\\approx2{,}71828$ é o número de Euler, base dos logaritmos naturais (não o próprio logaritmo):\n\nO montante $M$ resulta da aplicação do capital inicial $C$ durante $t$ unidades de tempo.\n\n$$\nM=C e^{\\delta t}.\n$$\n\nAqui $\\delta$ é a força de juros contínua por unidade de tempo. Sua taxa efetiva nessa unidade é $e^{\\delta}-1$; não confunda taxa contínua com taxa efetiva discreta de mesmo número.\n",
+      "callouts": [],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TD\n    A[Capital inicial] --> B[Força de juros e prazo]\n    B --> C[Capitalização contínua]\n    C --> D[Montante final]"
+    },
+    {
+      "section_id": "matematica-financeira-sec-03",
+      "content_unit_id": "b582a16f-d864-5de3-b2be-bb2b136843b1",
+      "stable_key": "convencoes-exponencial-linear",
+      "title": "Convenções Exponencial e Linear",
+      "content_markdown": "No cálculo de montantes com períodos fracionários, utilizam-se dois critérios distintos de apuração:\n\n*   **Convenção Exponencial:** Aplica-se o tempo total, incluindo a fração, diretamente no expoente do período. \n    *   *Exemplos:* $1$ mês e $3$ dias equivale a $t=1{,}1$; $2$ meses e $15$ dias equivale a $t=2{,}5$, adotando mês comercial de $30$ dias.\n    *   *Fórmula:* $M = C(1 + i)^t$\n*   **Convenção Linear:** Aplica-se o regime de juros compostos sobre a parte inteira do período ($p$) e o regime de juros simples sobre a parte fracionária ($q$) do período da taxa.\n    *   *Fórmula:* $M = C(1 + i)^p(1 + iq)$\n\n### Comparativo Teórico\nPara capital positivo, taxa $i>-1$ e fração $0\\le q<1$:\n\n$$\nM_{LINEAR}\\ge M_{EXPONENCIAL}.\n$$\n\nPara taxa diferente de zero, a desigualdade é estrita se $0<q<1$; há igualdade quando a fração é zero ou a taxa é zero. A parte fracionária refere-se ao período da taxa, não necessariamente ao mês.\n",
+      "callouts": [],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "matematica-financeira-sec-04",
+      "content_unit_id": "3b75e358-66ce-5530-abde-fb5a09704ab7",
+      "stable_key": "taxas-nominais-efetivas-equivalentes",
+      "title": "Taxas Nominais, Efetivas e Equivalentes",
+      "content_markdown": "A caracterização e a conversão de taxas de juros ocorrem sob três conceitos fundamentais:\n\n1.  **Taxa Nominal:** Ocorre quando o período de referência da taxa difere do período de capitalização dos juros. A indicação usual em avaliações apresenta-se sob a forma: $24\\%$ a.a./mês (taxa de $24\\%$ ao ano, com capitalização mensal).\n2.  **Taxa Efetiva:** É a variação efetiva do capital no período. Quando uma taxa nominal é informada com capitalização em subperíodos, divide-se a nominal pelo número de subperíodos para obter a taxa efetiva de cada capitalização. \n    *   *Exemplo 1:* Para uma taxa nominal de $24\\%$ ao ano capitalizada mensalmente, divide-se o valor anual por $12$ (número de meses em $1$ ano), resultando em uma taxa efetiva de $2\\%$ ao mês.\n    *   *Exemplo 2:* Para uma taxa nominal de $18\\%$ ao ano capitalizada bimestralmente, divide-se o valor por $6$ (número de bimestres em $1$ ano), resultando em uma taxa efetiva de $3\\%$ ao bimestre.\n3.  **Taxa Equivalente:** Obtida aplicando-se a taxa efetiva calculada na fórmula de juros compostos para o período desejado.\n    *   *Exemplo:* Para determinar a taxa equivalente anual a partir da taxa efetiva de $3\\%$ ao bimestre, considera-se que $1$ ano possui $6$ bimestres ($t = 6$). O cálculo define-se por:\n\n        $$\n        i_a=(1+0{,}03)^6-1\n        $$\n\n        A taxa efetiva anual $i_a$ é aproximadamente 19,41%.\n\nCom uma taxa nominal, obtenha primeiro a taxa efetiva de cada capitalização. Em seguida, calcule a taxa equivalente para o prazo pedido.\n",
+      "callouts": [],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "matematica-financeira-sec-05",
+      "content_unit_id": "2a89a9a0-60b2-5238-bba7-54b12ed1c9e9",
+      "stable_key": "inflacao-juros-reais-aparentes",
+      "title": "Inflação, Juros Reais e Juros Aparentes",
+      "content_markdown": "A taxa real mede a variação do poder de compra. Com inflação positiva, ela é inferior à taxa aparente e pode ser positiva, nula ou negativa.\n\n$$\n(1+i_a)=(1+i_r)(1+\\pi)\n$$\n\nUse o mesmo período para a taxa aparente $i_a$, a taxa real $i_r$ e a inflação $\\pi$. Para $\\pi>-1$:\n\n$$\ni_r=\\frac{1+i_a}{1+\\pi}-1\n$$\n\nExemplo: com rendimento de 10% e inflação de 5%, o ganho real é $1{,}10/1{,}05-1$, aproximadamente 4,76%.\n",
+      "callouts": [],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "matematica-financeira-sec-06",
+      "content_unit_id": "b5212f8b-7423-517d-8d50-7bcee60a7721",
+      "stable_key": "series-pagamentos-anuidades",
+      "title": "Séries de Pagamentos e Anuidades",
+      "content_markdown": "As séries de pagamentos consistem em sucessões de parcelas de igual valor ($R$), distribuídas de forma homogênea ao longo do tempo, sob o regime de juros compostos. Aqui, $n$ é o número de parcelas, $i$ é a taxa efetiva por período, $PV$ é o valor presente e $FV$ é o valor futuro.\n\n*   **Perpétua postecipada (pagamentos ao fim de cada período; $i>0$):**\n    *   *Valor Presente (PV):* \n\n        $$\n        PV = \\frac{R}{i}\n        $$\n\n    *   *Valor Futuro (FV):* Não aplicável.\n\n*   **Antecipada (A primeira parcela ocorre no ato da contratação/negócio):**\n    *   *Valor Presente (PV):* \n\n        $$\n        PV = R + R \\cdot a_{\\overline{n-1}|i}\n        $$\n\n    *   *Valor Futuro (FV):* \n\n        $$\n        FV_{t=n}=R\\,S_{\\overline n|i}(1+i).\n        $$\n\n    O valor é avaliado em $t=n$, um período após a última parcela antecipada; em $t=n-1$, vale $R S_{\\overline n|i}$.\n\n*   **Postecipada (A primeira parcela ocorre após decorrido um período do negócio):**\n    *   *Valor Presente (PV):* \n\n        $$\n        PV = R \\cdot a_{\\overline{n}|i}\n        $$\n\n    *   *Valor Futuro (FV):* \n\n        $$\n        FV = R \\cdot S_{\\overline{n}|i}\n        $$\n\n### Fórmulas de Rendas Diferidas e Fatores Financeiros\n\nNas rendas diferidas, a primeira parcela do negócio estará no período $m+1$, caracterizando a existência de carência.\n\nO Valor Presente ($PV$) dos pagamentos diferidos é calculado por:\n\n$$\nPV = R \\cdot (a_{\\overline{n+m}|i} - a_{\\overline{m}|i})\n$$\n\nO valor futuro ($FV$), na data da última parcela ($t=m+n$), é calculado por:\n\n$$\nFV = R \\cdot S_{\\overline{n}|i}\n$$\n\nO fator $S_{\\overline{n}|i}$ acumula os pagamentos até a última parcela. O fator $a_{\\overline{n}|i}$ traz os pagamentos para um período antes da primeira parcela. O fator de recuperação de capital ($FRC$) é o inverso desse fator de valor presente. Para $i\\ne0$, usamos:\n\n$$\nS_{\\overline{n}|i} = \\frac{(1 + i)^n - 1}{i}\n$$\n\n$$\na_{\\overline{n}|i} = \\frac{(1 + i)^n - 1}{(1 + i)^n \\cdot i} = \\frac{1}{FRC}\n$$\n\nSe $i=0$, os dois fatores valem $n$ e o valor total de uma série finita é $Rn$. Por convenção, os fatores para zero parcelas valem zero.\n",
+      "callouts": [],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "matematica-financeira-sec-07",
+      "content_unit_id": "9006152e-cafe-5de1-918b-6246a0fa05d7",
+      "stable_key": "sistemas-de-amortizacao-financeira",
+      "title": "Sistemas de Amortização",
+      "content_markdown": "Nos modelos abaixo, sem tarifas ou outros encargos, a prestação ($P$) soma a amortização ($A$) e os juros ($J$). Use $VP$ para o principal financiado, $n$ para o número de prestações e $i$ para a taxa constante por período. As tendências de crescimento ou queda pressupõem taxa positiva.\n\n$$\nP = J + A\n$$\n\n*   **Amortização ($A$):** Parcela que efetivamente reduz o saldo devedor da dívida.\n*   **Juros ($J$):** Remuneração do empréstimo. O juro de um determinado período é calculado sobre o saldo devedor ($SD$) existente no início daquele período.\n\n#### Sistema Francês (Price)\n*   **Prestação ($P$):** É constante ao longo do tempo.\n\n    $$\n    P = \\frac{VP}{a_{\\overline{n}|i}} = VP \\cdot FRC\n    $$\n\n*   **Juros ($J$):** Diminuem com o tempo. São calculados sobre o saldo devedor ($SD$):\n\n    $$\n    J = SD \\cdot i\n    $$\n\n*   **Amortização ($A$):** Aumenta com o tempo. É a diferença entre a prestação e os juros:\n\n    $$\n    A = P - J\n    $$\n\n#### Sistema de Amortização Constante (SAC)\n*   **Prestação ($P$):** Diminui com o tempo.\n\n    $$\n    P = A + J\n    $$\n\n*   **Amortização ($A$):** É constante ao longo de todo o período.\n\n    $$\n    A = \\frac{VP}{n}\n    $$\n\n*   **Juros ($J$):** Diminuem com o tempo. São calculados sobre o saldo devedor ($SD$):\n\n    $$\n    J = SD \\cdot i\n    $$\n\n#### Sistema de Amortização Misto (SAM)\n*   **Prestação ($P$):** Diminui com o tempo. Corresponde à média aritmética das prestações do Sistema Price e do SAC:\n\n    $$\n    P_{Misto} = \\frac{P_{Price} + P_{SAC}}{2}\n    $$\n\n*   **Juros ($J$):** Diminuem com o tempo. São calculados sobre o saldo devedor ($SD$):\n\n    $$\n    J = SD \\cdot i\n    $$\n\n*   **Amortização ($A$):** É a diferença entre a prestação mista e os juros do período:\n\n    $$\n    A = P - J\n    $$\n\n#### Sistema de Amortização Americano (SAA)\n*   **Prestação ($P$):** O devedor paga apenas os juros ao longo do tempo, não havendo amortizações intermediárias.\n\n    $$\n    P_t=VP\\,i\\quad(1\\le t<n)\n    $$\n\n$$\nP_n=VP(1+i)\n$$\n\n    Na última data, o devedor paga o principal integral junto com os juros do período.\n\n---\n\n### Observações para Questões Teóricas\n\nPara Price, SAC e SAM, compare o mesmo capital, prazo com $n>1$, taxa positiva constante e prestações postecipadas, sem encargos adicionais.\n\n*   O total de juros segue a ordem Price > SAM > SAC.\n*   **Ordenação das primeiras parcelas** (ordem decrescente): SAC > SAM > Price.\n*   **Ordenação das últimas parcelas** (ordem decrescente): Price > SAM > SAC.\n*   A amortização ocorre de forma **mais rápida no início** no sistema **SAC**.\n*   No Price, a amortização por parcela cresce; no SAC ela é constante. Isso não significa que o saldo devedor do Price seja menor antes da quitação.\n",
+      "callouts": [],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "matematica-financeira-sec-08",
+      "content_unit_id": "7a8c9c01-62a6-5498-ac87-d295c0417b21",
+      "stable_key": "analise-investimentos",
+      "title": "Análise de Investimentos",
+      "content_markdown": "#### Valor Presente Líquido (VPL)\nO valor presente líquido (VPL) é a diferença entre o valor presente das entradas ($VP_e$) e o valor presente das saídas de caixa ($VP_s$).\n\n$$\nVPL=VP_e-VP_s\n$$\n\n*   Um projeto independente é atrativo pelo critério do VPL quando seu VPL supera zero à TMA adequada. Para fluxo convencional de investimento (saída inicial seguida apenas de entradas), com TIR única, isso corresponde a TIR maior que a TMA. Fluxos não convencionais podem ter várias TIRs ou nenhuma. Um VPL negativo indica retorno insuficiente à TMA. VPL zero indica que o projeto rende exatamente a TMA no modelo.\n*   Entre projetos mutuamente exclusivos comparáveis, a decisão econômica pelo critério do VPL favorece o maior VPL positivo à TMA adequada. Prazos distintos, restrição de capital e riscos exigem ajustes de comparação.\n\n#### Taxa Interna de Retorno (TIR)\nA TIR é a taxa de desconto que iguala o VPL a zero. Sob essa taxa, a soma dos fluxos de entrada e de saída trazidos a valor presente é nula.\n\n*   Para fluxo convencional de investimento e TIR única, o projeto pode ser aceito se a TIR for maior que o custo de capital, o custo de oportunidade ou a TMA. Em fluxos não convencionais, a TIR pode ser múltipla ou inexistente; use o VPL como critério principal.\n*   Não escolha projetos mutuamente exclusivos apenas pela maior TIR: diferenças de escala e de distribuição temporal dos fluxos podem gerar conflito com o VPL.\n\n#### Fluxo Incremental\nCompare o fluxo incremental do projeto de maior desembolso com o de menor desembolso. Prefira o investimento adicional quando seu VPL à TMA for positivo; use TIR incremental apenas quando o fluxo permitir interpretação válida e TIR única. Maior investimento não significa automaticamente maior VPL. \n\n*   Na escolha entre projetos mutuamente exclusivos, o fluxo incremental mede o efeito de escolher um projeto em lugar do outro. Projetos independentes podem ser avaliados separadamente quando não há restrição de capital.\n\n> **Obs:** A Taxa Mínima de Atratividade (TMA) representa o limite mínimo de remuneração exigido para que um investimento seja considerado economicamente viável.\n",
+      "callouts": [],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    }
+  ]
+}
