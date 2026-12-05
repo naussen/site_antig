@@ -190,6 +190,9 @@ function MermaidViewerClient({ chart }: MermaidViewerClientProps) {
             FORBID_ATTR: ["href", "xlink:href"],
             RETURN_DOM_FRAGMENT: true,
           });
+          if (!safeSvg) {
+            throw new Error("O DOMPurify não retornou um fragmento para o diagrama.");
+          }
           containerRef.current.replaceChildren(safeSvg);
 
           const svgElement = containerRef.current.querySelector("svg");
