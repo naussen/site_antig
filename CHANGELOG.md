@@ -1,3 +1,7 @@
+## 2026-12-05 — Segurança do Release gate
+
+- Atualizado o DOMPurify para 3.5.1 para corrigir os alertas de segurança que bloqueavam a auditoria de dependências de produção. O Mermaid exibe a mensagem de erro existente se a limpeza do diagrama não devolver um fragmento.
+
 ## 2026-12-05 — Auditoria de Matemática
 
 - Revisadas as duas seções ativas. Corrigidos o exemplo de Cramer, hipóteses de proporcionalidade, trigonometria e combinatória, e a formatação de fórmulas e tabelas de Matemática Básica.
