@@ -1,0 +1,107 @@
+{
+  "topic_id": "demonstracoes-contabeis-aplicadas-ao-setor-publico-dcasp",
+  "discipline": "Contabilidade Pública",
+  "topic_title": "Demonstrações Contábeis Aplicadas ao Setor Público (DCASP)",
+  "sections": [
+    {
+      "section_id": "demonstracoes-contabeis-aplicadas-ao-setor-publico-dcasp-sec-01",
+      "content_unit_id": "158591ef-8e11-40d3-9deb-5ab33c8612de",
+      "stable_key": "demonstracoes-contabeis-aplicadas-ao-setor-publico-dcasp-sec-01",
+      "title": "Finalidade, alcance e normas",
+      "content_markdown": "As Demonstrações Contábeis Aplicadas ao Setor Público (DCASP) dão suporte à prestação de contas e à tomada de decisões. Evidenciam o cumprimento do orçamento, a movimentação financeira, a posição patrimonial e as alterações ocorridas no período. A apresentação comparativa permite acompanhar a própria entidade ao longo do tempo.\n\nO MCASP aplica-se à União, aos estados, ao Distrito Federal e aos municípios, abrangendo, entre outros, administrações diretas, fundos, autarquias, fundações públicas, consórcios públicos e empresas estatais dependentes. No âmbito da consolidação, identificam-se e eliminam-se os efeitos das operações recíprocas internas ao conjunto consolidado, conforme o perímetro adotado.\n\nO art. 101 da Lei nº 4.320/1964 enumera os balanços Orçamentário (BO), Financeiro (BF) e Patrimonial (BP) e a Demonstração das Variações Patrimoniais (DVP), com os respectivos anexos. A Parte V do MCASP padroniza essas peças e disciplina também a Demonstração dos Fluxos de Caixa (DFC), a Demonstração das Mutações do Patrimônio Líquido (DMPL) e as Notas Explicativas (NE).\n\nAs NBC TSP 11, 12 e 13 tratam, respectivamente, da apresentação das demonstrações contábeis, dos fluxos de caixa e da informação orçamentária. As revisões R1 foram publicadas em **17/03/2026**. Seus textos fixam a aplicação aos exercícios iniciados a partir de **1º de janeiro de 2027**, ressalvados prazos específicos fixados por normativo nacional. Para o exercício de 2026, a referência geral é o texto anterior de cada norma.\n\nFontes oficiais conferidas em 06/12/2026. [Lei nº 4.320/1964, arts. 101 a 105](https://www.planalto.gov.br/ccivil_03/leis/l4320compilado.htm#art101), [Tesouro Nacional, MCASP 11ª edição](https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1), [CFC, NBC TSP e revisões](https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-tsp-do-setor-publico/).",
+      "callouts": [],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "demonstracoes-contabeis-aplicadas-ao-setor-publico-dcasp-sec-02",
+      "content_unit_id": "b8757521-2f67-4b5e-acaa-ff543f947a1d",
+      "stable_key": "demonstracoes-contabeis-aplicadas-ao-setor-publico-dcasp-sec-02",
+      "title": "Balanço Orçamentário",
+      "content_markdown": "O BO confronta as receitas e despesas previstas com a execução do exercício. No quadro principal, as receitas aparecem com previsão inicial, previsão atualizada, realização e saldo. As despesas aparecem com dotação inicial, dotação atualizada, valores empenhados, liquidados e pagos e saldo da dotação. Os quadros anexos mostram a execução dos restos a pagar processados e não processados de exercícios anteriores, conforme a classificação do MCASP.\n\nResultado orçamentário = receita orçamentária arrecadada − despesa orçamentária empenhada. O art. 35 da Lei nº 4.320/1964 atribui ao exercício a receita nele arrecadada e a despesa nele legalmente empenhada. Em exemplo sem ajustes, se o município arrecadou R\\$ 100 mil, empenhou R\\$ 90 mil e pagou R\\$ 70 mil, o superávit orçamentário foi de R\\$ 10 mil. Com uma dotação atualizada de R\\$ 120 mil, o saldo de dotação seria de R\\$ 30 mil.\n\nO superávit financeiro do exercício anterior pode financiar créditos adicionais, observadas as condições legais. Quando utilizado dessa forma, é apresentado em linha de saldos de exercícios anteriores para evidenciar a fonte de financiamento da despesa. Permanece fora da receita orçamentária arrecadada no exercício atual.\n\nA NBC TSP 13 disciplina a comparação em base comparável entre orçamento original, orçamento final e valores realizados para a entidade que publica seu orçamento aprovado. As diferenças materiais são explicadas nas notas ou em relatório público emitido em conjunto, com remissão nas notas. Quando as bases do orçamento e das demonstrações contábeis diferem, a norma exige a conciliação pertinente.\n\n[Lei nº 4.320/1964, arts. 35, 43 e 102](https://www.planalto.gov.br/ccivil_03/leis/l4320compilado.htm#art35).",
+      "callouts": [
+        {
+          "type": "warning",
+          "title": "Despesa para o cálculo do resultado",
+          "text": "Use a despesa empenhada. A despesa paga responde a uma pergunta de caixa."
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "demonstracoes-contabeis-aplicadas-ao-setor-publico-dcasp-sec-03",
+      "content_unit_id": "0ea585b8-ceb8-4966-9374-b922579231e7",
+      "stable_key": "demonstracoes-contabeis-aplicadas-ao-setor-publico-dcasp-sec-03",
+      "title": "Balanço Financeiro",
+      "content_markdown": "O BF reúne a receita orçamentária realizada e a despesa orçamentária executada, discriminadas por fonte ou destinação de recursos, as transferências financeiras, outras movimentações financeiras e os recebimentos e pagamentos extraorçamentários. Apresenta também os saldos em espécie no início e no fim do exercício.\n\nResultado financeiro do exercício = saldo em espécie que passa ao exercício seguinte − saldo em espécie vindo do exercício anterior. Se o caixa inicial era R\\$ 40 mil e o saldo final é R\\$ 55 mil, o resultado financeiro é positivo em R\\$ 15 mil. Um empréstimo pode elevar a disponibilidade e, ao mesmo tempo, criar uma dívida.\n\nO art. 103, parágrafo único, manda computar a inscrição dos restos a pagar do exercício nos recebimentos extraorçamentários para compensar a sua inclusão na despesa orçamentária. Esse registro de compensação ocorre mesmo sem ingresso de caixa. O pagamento de restos a pagar de exercícios anteriores é evidenciado como dispêndio extraorçamentário no BF do exercício em que se paga. Um depósito restituível recebido de terceiro também é ingresso extraorçamentário.\n\n[Lei nº 4.320/1964, art. 103](https://www.planalto.gov.br/ccivil_03/leis/l4320compilado.htm#art103).",
+      "callouts": [],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "demonstracoes-contabeis-aplicadas-ao-setor-publico-dcasp-sec-04",
+      "content_unit_id": "330b8a78-844a-4a85-afe3-069b31cf2324",
+      "stable_key": "demonstracoes-contabeis-aplicadas-ao-setor-publico-dcasp-sec-04",
+      "title": "Balanço Patrimonial e superávit financeiro",
+      "content_markdown": "O BP retrata a posição em determinada data. Ativos representam recursos controlados. Passivos representam obrigações presentes. Patrimônio líquido (PL) é o valor residual dos ativos depois de deduzidos os passivos. Se os ativos somam R\\$ 400 mil e os passivos somam R\\$ 250 mil, o PL é de R\\$ 150 mil.\n\nA Parte V do MCASP organiza o BP em quadro principal, quadro dos ativos e passivos financeiros e permanentes, quadro das contas de compensação e quadro do superávit ou déficit financeiro. O quadro principal distingue circulante e não circulante, considerando critérios como prazo de realização ou de liquidação. O quadro legal de ativos e passivos financeiros e permanentes segue as definições do art. 105 da Lei nº 4.320/1964, que levam em conta a dependência de autorização orçamentária ou legislativa. Um item pode ser não circulante no primeiro quadro e financeiro no segundo.\n\nO art. 43, § 2º, define o superávit financeiro a partir da diferença positiva entre ativo financeiro e passivo financeiro, conjugados os saldos dos créditos adicionais transferidos e as operações de crédito a eles vinculadas. Com ativo financeiro de R\\$ 130 mil, passivo financeiro de R\\$ 75 mil e sem ajustes no exemplo, a diferença é positiva em R\\$ 55 mil. O quadro correspondente no BP evidencia o superávit ou déficit por fonte ou destinação de recursos.\n\n[Lei nº 4.320/1964, arts. 43 e 105](https://www.planalto.gov.br/ccivil_03/leis/l4320compilado.htm#art43).",
+      "callouts": [
+        {
+          "type": "warning",
+          "title": "Duas apurações financeiras",
+          "text": "O resultado financeiro do exercício compara dois saldos em espécie no BF. O superávit financeiro tem como base o ativo financeiro e o passivo financeiro do BP."
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "demonstracoes-contabeis-aplicadas-ao-setor-publico-dcasp-sec-05",
+      "content_unit_id": "3abf7b7d-4649-487a-af22-330869ad010d",
+      "stable_key": "demonstracoes-contabeis-aplicadas-ao-setor-publico-dcasp-sec-05",
+      "title": "Demonstração das Variações Patrimoniais",
+      "content_markdown": "A DVP evidencia as variações patrimoniais aumentativas (VPA) e diminutivas (VPD), ligadas ou independentes da execução do orçamento. O reconhecimento segue a competência, com registro no período em que ocorre o fato patrimonial. Resultado patrimonial = VPA − VPD. VPA de R\\$ 120 mil e VPD de R\\$ 95 mil produzem superávit patrimonial de R\\$ 25 mil.\n\n- Depreciação de R\\$ 8 mil é VPD no período e reduz o valor contábil líquido do bem no BP, sem saída de caixa pelo reconhecimento da depreciação.\n- Quando uma receita patrimonial tributária já foi reconhecida como direito a receber, sua arrecadação troca esse direito por caixa, sem nova VPA. A arrecadação registra receita orçamentária.\n- A aquisição à vista de um bem reconhecido no imobilizado pode executar despesa orçamentária e trocar caixa por um ativo, sem VPD pelo custo de aquisição naquele momento.\n- A contratação e o recebimento de um empréstimo aumentam o caixa e geram uma obrigação de restituir o principal, além da receita orçamentária pela operação de crédito. O principal recebido não constitui VPA.\n\n[Lei nº 4.320/1964, art. 104](https://www.planalto.gov.br/ccivil_03/leis/l4320compilado.htm#art104).",
+      "callouts": [],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "demonstracoes-contabeis-aplicadas-ao-setor-publico-dcasp-sec-06",
+      "content_unit_id": "754a27d4-f7a6-48f8-a1e6-7212daf1a8a0",
+      "stable_key": "demonstracoes-contabeis-aplicadas-ao-setor-publico-dcasp-sec-06",
+      "title": "Demonstração dos Fluxos de Caixa",
+      "content_markdown": "A DFC evidencia os fluxos efetivos de caixa e equivalentes de caixa. Equivalentes são aplicações de curto prazo, de alta liquidez, prontamente conversíveis em valor conhecido de caixa e sujeitas a risco insignificante de mudança no valor.\n\n| Atividade | Exemplos de caixa |\n| --- | --- |\n| Operacional | Tributos recebidos e pagamentos a fornecedores por serviços de funcionamento. |\n| Investimento | Aquisição e venda à vista de bens do imobilizado. |\n| Financiamento | Ingresso de empréstimos e pagamento do principal de dívidas. |\n\nA NBC TSP 12 admite os métodos direto e indireto para o fluxo operacional e incentiva o direto. A Parte V do MCASP padroniza a DFC pelo método direto para os entes da Federação, com as principais classes de recebimentos e pagamentos brutos. O método indireto parte do resultado e o ajusta por itens sem efeito de caixa, entre outros ajustes.\n\nOperações de investimento e financiamento sem uso de caixa ou equivalentes, como aquisição de bem em troca de outra espécie de ativo, ficam fora da DFC e são divulgadas em outras partes das demonstrações quando pertinentes. A simples inscrição de restos a pagar não constitui fluxo de caixa. O pagamento posterior, quando ocorrer, entra na DFC conforme a natureza da atividade.\n\n[CFC, NBC TSP 12 e revisão](https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-tsp-do-setor-publico/).",
+      "callouts": [],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "demonstracoes-contabeis-aplicadas-ao-setor-publico-dcasp-sec-07",
+      "content_unit_id": "b8160eab-a79d-4447-a3e3-ce2be7c48039",
+      "stable_key": "demonstracoes-contabeis-aplicadas-ao-setor-publico-dcasp-sec-07",
+      "title": "Mutações do patrimônio líquido e notas explicativas",
+      "content_markdown": "A DMPL acompanha, entre o início e o fim do período, os componentes do patrimônio líquido. Pode evidenciar o resultado patrimonial, ajustes de exercícios anteriores e transações de capital com proprietários. Por exemplo, com PL inicial de R\\$ 100 mil, resultado patrimonial positivo de R\\$ 12 mil e aporte de capital de R\\$ 30 mil, o PL final é de R\\$ 142 mil na ausência de outras mutações. A DVP evidencia o resultado de R\\$ 12 mil e a DMPL explica a variação total de R\\$ 42 mil.\n\nSegundo a Parte V do MCASP, a DMPL é obrigatória para empresas estatais dependentes constituídas sob a forma de sociedade anônima e facultativa para os demais órgãos e entidades dos entes da Federação. Identifique a referência do enunciado. A NBC TSP 11 inclui a demonstração das mutações do patrimônio líquido na descrição do conjunto completo de demonstrações contábeis.\n\nAs Notas Explicativas integram as demonstrações. Apresentam as bases de elaboração, as políticas contábeis pertinentes e informações que ajudam a interpretar os valores, como o detalhamento de dívidas, estimativas relevantes, contingências e restrições ao uso de recursos. Devem ser apresentadas de forma sistemática, com referências cruzadas para os itens correspondentes.\n\n[Tesouro Nacional, MCASP 11ª edição, Parte V](https://thot-arquivos.tesouro.gov.br/publicacao/51045), [CFC, NBC TSP 11 e revisão](https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-tsp-do-setor-publico/).",
+      "callouts": [],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "demonstracoes-contabeis-aplicadas-ao-setor-publico-dcasp-sec-08",
+      "content_unit_id": "ae4ad0a8-e558-4ac4-a6e1-656f9134da4b",
+      "stable_key": "demonstracoes-contabeis-aplicadas-ao-setor-publico-dcasp-sec-08",
+      "title": "Leitura conjunta e questões de revisão",
+      "content_markdown": "| Pergunta | Onde consultar |\n| --- | --- |\n| Como o orçamento autorizado foi executado? | BO, com comparação entre previsão ou dotação e execução. |\n| Quanto variaram os saldos em espécie no período? | BF, pelo saldo final menos o saldo inicial. |\n| Qual era a posição patrimonial no encerramento? | BP, com ativos, passivos e patrimônio líquido. |\n| Onde se apura o superávit financeiro legal? | BP, a partir dos ativos e passivos financeiros, observados os ajustes legais. |\n| Quanto as variações patrimoniais aumentaram ou reduziram o resultado? | DVP, com VPA e VPD. |\n| De quais atividades vieram os fluxos de caixa? | DFC, com atividades operacionais, de investimento e de financiamento. |\n| O que alterou cada componente do patrimônio líquido? | DMPL, com a evolução dos seus componentes. |\n| Quais critérios explicam os valores apresentados? | Notas Explicativas. |\n\nExemplo integrado. Um ente tomou empréstimo de R\\$ 100 mil, recebeu o valor em caixa e comprou à vista um equipamento de R\\$ 60 mil, empenhado, liquidado e pago no exercício. Considerando apenas esses eventos e nenhum custo financeiro ou depreciação, há superávit orçamentário de R\\$ 40 mil no BO. O caixa cresce R\\$ 40 mil no BF. Na DFC há entrada de financiamento de R\\$ 100 mil e saída de investimento de R\\$ 60 mil. No BP, o caixa aumenta R\\$ 40 mil, o imobilizado aumenta R\\$ 60 mil e a dívida aumenta R\\$ 100 mil. O resultado patrimonial desses fatos é zero na DVP.\n\n1. O resultado orçamentário compara a receita arrecadada com a despesa paga. Errado. A comparação usa a despesa legalmente empenhada.\n2. A inscrição de restos a pagar do próprio exercício aparece nos recebimentos extraorçamentários do BF para compensar sua inclusão na despesa orçamentária. Certo. Essa é a regra do art. 103, parágrafo único, da Lei nº 4.320/1964.\n3. Um fato independente da execução orçamentária pode afetar o resultado patrimonial. Certo. Um exemplo é o reconhecimento da depreciação.\n4. A aquisição de um bem quitada mediante troca de outro ativo gera saída de caixa na DFC. Errado. A operação descrita dispensa caixa ou equivalente de caixa.\n\nFontes oficiais. [Lei nº 4.320/1964, arts. 35 e 101 a 105](https://www.planalto.gov.br/ccivil_03/leis/l4320compilado.htm) e [MCASP, 11ª edição, Parte V](https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1).",
+      "callouts": [],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    }
+  ]
+}

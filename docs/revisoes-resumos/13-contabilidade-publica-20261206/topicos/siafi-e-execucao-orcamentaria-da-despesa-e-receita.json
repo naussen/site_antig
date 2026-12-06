@@ -1,0 +1,109 @@
+{
+  "topic_id": "siafi-e-execucao-orcamentaria-da-despesa-e-receita",
+  "topic_title": "SIAFI e Execução Orçamentária da Despesa e Receita",
+  "discipline": "Contabilidade Pública",
+  "sections": [
+    {
+      "section_id": "siafi-e-execucao-orcamentaria-da-despesa-e-receita-sec-01",
+      "content_unit_id": "8f5e9c8a-6a71-43d4-8d2e-df4e783b15bd",
+      "stable_key": "siafi-e-execucao-orcamentaria-da-despesa-e-receita-sec-01",
+      "title": "SIAFI e gestão financeira federal",
+      "content_markdown": "O Sistema Integrado de Administração Financeira do Governo Federal (SIAFI) registra e permite acompanhar e controlar a execução orçamentária, financeira, patrimonial e contábil federal. É usado pela administração direta federal e pelas entidades federais contempladas no Orçamento Fiscal e/ou no Orçamento da Seguridade Social da União, como autarquias, fundações, empresas públicas e sociedades de economia mista abrangidas por esses orçamentos.\n\n### Quem opera e o que o sistema acompanha\n\n- Uma unidade gestora (UG) é identificada no sistema e executa atos de gestão dos recursos sob sua responsabilidade, conforme suas atribuições.\n- A execução orçamentária acompanha créditos, dotações e os estágios da receita e da despesa. A execução financeira acompanha ingresso, movimentação e saída de recursos.\n- A Conta Única do Tesouro Nacional centraliza as disponibilidades de caixa da União, observadas as exceções legais. O registro contábil identifica a destinação dos recursos, inclusive quando o dinheiro está centralizado.\n- O Tesouro Gerencial utiliza dados do SIAFI Operacional e de outras fontes para gerar consultas gerenciais.\n\nA Lei Orçamentária Anual (LOA) estima a receita e fixa a despesa. A dotação orçamentária autoriza despesa dentro dos limites estabelecidos. O pagamento também depende da execução financeira.\n\nFontes oficiais consultadas em 06/12/2026. [Tesouro Nacional, SIAFI](https://www.gov.br/tesouronacional/pt-br/siafi), [Decreto nº 93.872/1986](https://www.planalto.gov.br/ccivil_03/decreto/d93872.htm) (arts. 1º e 2º).",
+      "callouts": [
+        {
+          "type": "tip",
+          "title": "Dotação e caixa",
+          "text": "Verifique separadamente quanto pode ser empenhado e quanto está disponível para pagar."
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "siafi-e-execucao-orcamentaria-da-despesa-e-receita-sec-02",
+      "content_unit_id": "a2c734bc-59d1-472b-9771-ee6cc68e10f9",
+      "stable_key": "siafi-e-execucao-orcamentaria-da-despesa-e-receita-sec-02",
+      "title": "Receita orçamentária e seus estágios",
+      "content_markdown": "A receita orçamentária abrange ingressos que podem financiar despesas do orçamento. Pode ser corrente, como a arrecadação tributária, ou de capital, como o ingresso decorrente de uma operação de crédito comum. A ausência de previsão na LOA, por si só, <mark>não</mark> impede que um ingresso de natureza orçamentária seja registrado como receita do orçamento. Um depósito em caução recebido para posterior devolução exemplifica ingresso extraorçamentário.\n\n| Estágio | O que ocorre |\n| --- | --- |\n| Previsão | Estima-se quanto será arrecadado no exercício. É etapa de planejamento. |\n| Lançamento | Quando aplicável, verifica-se a procedência do crédito, identifica-se o devedor e registra-se o débito. |\n| Arrecadação | O contribuinte ou devedor entrega o valor ao agente arrecadador ou à instituição autorizada. |\n| Recolhimento | O agente transfere o produto da arrecadação à conta do Tesouro, observado o princípio da unidade de tesouraria. |\n\nPara o orçamento, pertence ao exercício a receita nele <mark>arrecadada</mark>. Sob o enfoque patrimonial, o direito a receber e a variação patrimonial aumentativa podem ser reconhecidos antes do ingresso, quando satisfeitos os critérios contábeis aplicáveis. Se o direito já foi reconhecido, o recebimento correspondente reduz o saldo a receber.\n\nExemplo. Uma taxa de R\\$ 500 é lançada e o contribuinte paga em dezembro no agente arrecadador. O agente repassa em janeiro. A receita orçamentária pertence ao exercício encerrado em dezembro, pela data da arrecadação.\n\nFontes oficiais consultadas em 06/12/2026. [Lei nº 4.320/1964](https://www.planalto.gov.br/ccivil_03/leis/l4320compilado.htm) (arts. 11, 35, 39 e 51 a 57), [Tesouro Nacional, MCASP, 11ª edição, Parte I](https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1).",
+      "callouts": [
+        {
+          "type": "warning",
+          "title": "Estágios da receita",
+          "text": "Nem toda receita passa por lançamento. Arrecadação e recolhimento identificam momentos distintos do fluxo."
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "siafi-e-execucao-orcamentaria-da-despesa-e-receita-sec-03",
+      "content_unit_id": "9d154bb8-0a07-41c5-a884-5ae17c79f53a",
+      "stable_key": "siafi-e-execucao-orcamentaria-da-despesa-e-receita-sec-03",
+      "title": "Despesa orçamentária e seus estágios",
+      "content_markdown": "A fixação da despesa integra o planejamento orçamentário. Na execução, observam-se empenho, liquidação e pagamento, nessa ordem.\n\n| Estágio | Finalidade |\n| --- | --- |\n| Empenho | A autoridade competente compromete crédito orçamentário para a despesa. O ato cria para o Estado obrigação de pagamento, pendente ou não de condição. |\n| Liquidação | Verifica-se o direito adquirido pelo credor e apuram-se o objeto, o valor exato e a pessoa a quem se deve pagar. |\n| Pagamento | Após a regular liquidação, a autoridade competente ordena o pagamento e o valor é entregue ao credor pela via autorizada. |\n\nÉ vedada a realização de despesa <mark>sem prévio empenho</mark>. Em casos especiais previstos em legislação específica, pode ser dispensada a emissão da nota de empenho. O empenho respeita o limite dos créditos concedidos.\n\n### Modalidades de empenho\n\n- Ordinário. Valor determinado, pago de uma só vez. Exemplo de prova é a compra com preço certo e entrega única.\n- Estimativo. O montante não pode ser determinado previamente, como em certas despesas de energia elétrica.\n- Global. Valor determinado com pagamento parcelado, como em contrato anual de prestação de serviços com parcelas mensais fixas.\n\nNa liquidação de fornecimento ou serviço, a verificação se apoia no contrato, ajuste ou acordo, na nota de empenho e nos comprovantes da entrega ou da prestação efetiva. A ordem de pagamento é o despacho da autoridade competente que determina que a despesa seja paga.\n\nFontes oficiais consultadas em 06/12/2026. [Lei nº 4.320/1964](https://www.planalto.gov.br/ccivil_03/leis/l4320compilado.htm) (arts. 58 a 65), [Tesouro Nacional, MCASP, 11ª edição, Parte I](https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1).",
+      "callouts": [
+        {
+          "type": "warning",
+          "title": "Nota de empenho",
+          "text": "A dispensa excepcional pode alcançar a emissão da nota. A exigência de prévio empenho permanece."
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "siafi-e-execucao-orcamentaria-da-despesa-e-receita-sec-04",
+      "content_unit_id": "c0f3c67f-f284-4a42-b39d-fb205b11aa10",
+      "stable_key": "siafi-e-execucao-orcamentaria-da-despesa-e-receita-sec-04",
+      "title": "Registros no SIAFI e programação financeira",
+      "content_markdown": "No SIAFI, cada operação produz registros compatíveis com o fato registrado. A dotação, o empenho, a obrigação reconhecida e a saída de caixa ficam identificáveis em etapas próprias.\n\n| Operação federal | Documento ou registro associado |\n| --- | --- |\n| Registro da dotação | Nota de Dotação (ND). |\n| Movimentação de créditos entre unidades | Nota de Movimentação de Crédito (NC), conforme a operação. |\n| Formalização do empenho | Nota de Empenho (NE), ressalvada a hipótese legal de dispensa de emissão. |\n| Registro de liquidação | Documento hábil no fluxo do módulo Contas a Pagar e a Receber (CPR) e registros contábeis gerados pelo sistema, como a Nota de Sistema (NS). |\n| Pagamento ao fornecedor pela via bancária | Ordem Bancária (OB), conforme a natureza do pagamento. |\n| Pagamento de receitas federais pelo devedor | Conforme a receita, usa-se instrumento como Documento de Arrecadação de Receitas Federais (DARF) ou Guia de Recolhimento da União (GRU). |\n\nA Lei de Responsabilidade Fiscal (LRF) prevê que o Poder Executivo estabeleça a programação financeira e o cronograma mensal de desembolso em até **30 dias** após a publicação dos orçamentos, nos termos da Lei de Diretrizes Orçamentárias. Se, ao fim de um bimestre, a realização da receita puder comprometer as metas de resultado primário ou nominal, o art. 9º prevê limitação de empenho e movimentação financeira, observadas as regras e ressalvas legais.\n\nFontes oficiais consultadas em 06/12/2026. [Enap e Tesouro Nacional, SIAFI Básico, Módulo 2](https://repositorio.enap.gov.br/bitstream/1/6249/2/M%C3%B3dulo%202_Utiliza%C3%A7%C3%A3o%20do%20sistema_compressed.pdf#page=91), [Lei de Responsabilidade Fiscal](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm) (arts. 8º e 9º), [Lei nº 4.320/1964](https://www.planalto.gov.br/ccivil_03/leis/l4320compilado.htm) (arts. 60 e 62 a 65).",
+      "callouts": [
+        {
+          "type": "info",
+          "title": "Crédito e recurso financeiro",
+          "text": "A movimentação de crédito orçamentário transfere a possibilidade de empenhar. O pagamento exige recurso financeiro e segue procedimentos próprios."
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "siafi-e-execucao-orcamentaria-da-despesa-e-receita-sec-05",
+      "content_unit_id": "e198fbc0-ef26-4c5c-a221-10c14364cd8e",
+      "stable_key": "siafi-e-execucao-orcamentaria-da-despesa-e-receita-sec-05",
+      "title": "Restos a pagar no encerramento do exercício",
+      "content_markdown": "Restos a pagar (RP) são despesas empenhadas e <mark>não pagas</mark> até **31 de dezembro**, observadas as condições de inscrição. O registro distingue exercício e credor.\n\n| Situação em 31 de dezembro | Classificação, se houver inscrição |\n| --- | --- |\n| Empenhada, liquidada, sem pagamento | Restos a pagar processados. |\n| Empenhada, ainda sem liquidação e sem pagamento | Restos a pagar não processados. |\n\nO MCASP distingue, entre os não processados, o caso em que já ocorreu o fato gerador e a liquidação formal está em andamento (em liquidação) e aquele em que o fato gerador ainda não ocorreu (a liquidar). A existência de obrigação patrimonial depende da ocorrência do fato gerador e dos critérios de reconhecimento.\n\nNo âmbito federal, a inscrição de RP não processados depende de indicação do ordenador de despesas e da observância das condições do Decreto nº 93.872/1986. A Lei nº 4.320/1964 também prevê que empenhos não liquidados à conta de créditos com vigência plurienal sejam computados como RP somente no último ano de vigência do crédito.\n\nExemplo. Um órgão empenhou R\\$ 12.000. Até o fim do ano, recebeu, liquidou e pagou R\\$ 5.000. Recebeu e liquidou outros R\\$ 3.000, sem pagamento. Caso atendidas as condições de inscrição, registra R\\$ 3.000 em RP processados e R\\$ 4.000 em RP não processados. O pagamento dos valores inscritos no exercício seguinte é desembolso extraorçamentário daquele exercício, pois a despesa orçamentária pertence ao exercício do empenho.\n\nNos **2 últimos quadrimestres** do mandato, a LRF veda ao titular de Poder ou órgão referido no art. 20 contrair obrigação de despesa que não possa ser cumprida integralmente no mandato ou que deixe parcelas para o exercício seguinte <mark>sem suficiente disponibilidade de caixa</mark>. Na apuração, consideram-se os encargos e despesas compromissadas a pagar até o fim do exercício.\n\nFontes oficiais consultadas em 06/12/2026. [Lei nº 4.320/1964](https://www.planalto.gov.br/ccivil_03/leis/l4320compilado.htm) (arts. 35, 36, 92 e 103), [Decreto nº 93.872/1986](https://www.planalto.gov.br/ccivil_03/decreto/d93872.htm) (arts. 35 e 67 a 68), [Lei de Responsabilidade Fiscal](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm) (art. 42), [Tesouro Nacional, MCASP, 11ª edição, Parte I](https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1).",
+      "callouts": [
+        {
+          "type": "warning",
+          "title": "Fechamento do exercício",
+          "text": "A falta de pagamento, sozinha, não define restos a pagar processados. A situação da liquidação determina a classificação."
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "siafi-e-execucao-orcamentaria-da-despesa-e-receita-sec-06",
+      "content_unit_id": "a8476264-4dfb-4fc6-906e-e57a3336f55d",
+      "stable_key": "siafi-e-execucao-orcamentaria-da-despesa-e-receita-sec-06",
+      "title": "Despesas de exercícios anteriores e exercícios de prova",
+      "content_markdown": "As despesas de exercícios anteriores (DEA) são atendidas por dotação específica do orçamento vigente quando se enquadram em uma das hipóteses do art. 37 da Lei nº 4.320/1964.\n\n- Despesa de exercício encerrado que tinha crédito próprio e saldo suficiente, mas não se processou na época adequada.\n- Restos a pagar com prescrição interrompida.\n- Compromisso reconhecido após o encerramento do exercício a que se refere.\n\nNa esfera federal, a autoridade competente para empenhar reconhece a obrigação de pagamento. A classificação respeita a categoria econômica da despesa e utiliza o elemento 92. A ordem cronológica deve ser observada sempre que possível. Exemplo. Após o encerramento do exercício, a administração reconhece formalmente uma obrigação de pagamento criada por lei no exercício encerrado. Enquadrada a situação e observadas as exigências legais, a despesa é empenhada na dotação de DEA do orçamento vigente.\n\n### Exercícios autorais de Certo ou Errado\n\n1. Uma receita arrecadada em dezembro pertence ao orçamento do ano seguinte se o recolhimento ao Tesouro ocorrer em janeiro.\n2. Uma despesa empenhada, liquidada e ainda não paga em **31 de dezembro** é classificada como restos a pagar processados, se regularmente inscrita.\n3. O pagamento de despesa de exercício anterior pela dotação específica do orçamento vigente é despesa orçamentária do exercício corrente.\n\nGabarito comentado. 1. Errado. O art. 35 usa a arrecadação como referência. 2. Certo. A liquidação já ocorreu. 3. Certo. O pagamento ocorre à conta de dotação específica do orçamento vigente, com empenho no exercício corrente.\n\nFontes oficiais consultadas em 06/12/2026. [Lei nº 4.320/1964](https://www.planalto.gov.br/ccivil_03/leis/l4320compilado.htm) (arts. 35 a 37), [Decreto nº 93.872/1986](https://www.planalto.gov.br/ccivil_03/decreto/d93872.htm) (arts. 22 e 69), [Tesouro Nacional, MCASP, 11ª edição, Parte I](https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1).",
+      "callouts": [
+        {
+          "type": "tip",
+          "title": "Qual orçamento suporta o pagamento",
+          "text": "Em restos a pagar, o empenho pertence ao exercício de origem. Em DEA, usa-se dotação própria do orçamento vigente."
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    }
+  ]
+}

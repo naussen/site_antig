@@ -1,3 +1,7 @@
+## 2026-12-06 — Contabilidade Pública
+
+- Preparado o primeiro material dos cinco tópicos de Contabilidade Pública, com 30 seções sobre regimes contábeis, demonstrações, patrimônio, PCASP e SIAFI. O catálogo autenticado seguia com zero seções. O pacote passou na validação de importação local e em 180 verificações de renderização no Chrome. A importação administrativa está pendente.
+
 ## 2026-12-05 — Auditoria de Português
 
 - Revisadas as 37 seções do catálogo e preparados 10 arquivos que totalizam 57 seções, com subdivisões de Morfologia, Sintaxe, Outros Tópicos e Redação Oficial e conteúdo para os quatro tópicos vazios. O pacote conserva os identificadores atuais. A importação administrativa e a publicação dos cartões revisados estão pendentes.

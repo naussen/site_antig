@@ -1,0 +1,115 @@
+{
+  "topic_id": "plano-de-contas-aplicado-ao-setor-publico-pcasp",
+  "discipline": "Contabilidade Pública",
+  "topic_title": "Plano de Contas Aplicado ao Setor Público (PCASP)",
+  "sections": [
+    {
+      "section_id": "plano-de-contas-aplicado-ao-setor-publico-pcasp-sec-01",
+      "content_unit_id": "a4d58709-b7fb-4a46-9e8a-ef41efa18af3",
+      "stable_key": "plano-de-contas-aplicado-ao-setor-publico-pcasp-sec-01",
+      "title": "Finalidade, alcance e atualização do PCASP",
+      "content_markdown": "O Plano de Contas Aplicado ao Setor Público (PCASP) padroniza as contas e seus atributos. Uma conta reúne registros de atos ou fatos da mesma natureza. A padronização permite comparar entidades, preparar demonstrações contábeis e consolidar as contas públicas nacionais.\n\nA Secretaria do Tesouro Nacional (STN) mantém e atualiza o plano. O PCASP é obrigatório no campo definido pelo MCASP, que inclui órgãos da administração direta, fundos, autarquias, fundações e empresas estatais dependentes dos entes da Federação.\n\n### Versões e exercício\n\n- O PCASP Federação indica a estrutura e o detalhamento mínimo obrigatórios para os entes abrangidos. A referência do exercício de 2026 é o PCASP 2026.\n- O PCASP Estendido traz detalhamento adicional para apoiar sistemas e rotinas. Sua adoção é em geral facultativa. O RPPS deve adotar as contas estendidas que lhe sejam aplicáveis, conforme a regulamentação própria.\n- A STN já publicou o PCASP 2027 pela Portaria STN/MF nº 2.520/2026. A publicação em 2026 e o uso no exercício de 2027 são momentos distintos.\n- O Siconfi recebe informações padronizadas. Se a codificação local divergir do leiaute solicitado, o ente precisa estabelecer equivalência entre as contas, o chamado *de-para*.\n\n[MCASP, Parte IV, itens 2.4 a 2.6](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/51045_2434252/MCASP%20-%2011%C2%AA%20Edi%C3%A7%C3%A3o.pdf#page=524) · [Tesouro Nacional — arquivos por exercício](https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/federacao/plano-de-contas-aplicado-ao-setor-publico-pcasp-1) · [LRF, arts. 50 e 51](https://planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm)",
+      "callouts": [
+        {
+          "type": "tip",
+          "title": "Exercício de referência",
+          "text": "Use a edição do PCASP correspondente ao exercício da questão."
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "plano-de-contas-aplicado-ao-setor-publico-pcasp-sec-02",
+      "content_unit_id": "c1e47f16-a02e-4e20-b1ef-fb52555becbe",
+      "stable_key": "plano-de-contas-aplicado-ao-setor-publico-pcasp-sec-02",
+      "title": "Naturezas da informação e oito classes",
+      "content_markdown": "A classe é o primeiro nível da conta contábil. As oito classes são agrupadas conforme o tipo de informação que o registro evidencia.\n\n| Natureza | Classes do PCASP | O que se registra |\n| --- | --- | --- |\n| Patrimonial | 1 Ativo; 2 Passivo e Patrimônio Líquido; 3 Variações Patrimoniais Diminutivas (VPD); 4 Variações Patrimoniais Aumentativas (VPA) | Composição e variações do patrimônio |\n| Orçamentária | 5 Controles da Aprovação do Planejamento e Orçamento; 6 Controles da Execução do Planejamento e Orçamento | Planejamento, aprovação e execução do orçamento |\n| Controle | 7 Controles Devedores; 8 Controles Credores | Atos potenciais e outros controles, como a disponibilidade por destinação de recursos |\n\nUma operação pode exigir registros em mais de uma natureza. Por exemplo, a arrecadação pode modificar caixa, executar a receita orçamentária e alimentar controles de vinculação. Cada registro em partidas dobradas permanece dentro da sua natureza.\n\n*Questão de revisão (C/E).* A classe 4 registra toda receita orçamentária realizada. *Errado.* A classe 4 registra VPA. A receita realizada é controlada na classe 6. Uma operação de crédito pode gerar receita orçamentária sem aumentar o patrimônio líquido.\n\n[MCASP, Parte IV, item 3.1](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/51045_2434252/MCASP%20-%2011%C2%AA%20Edi%C3%A7%C3%A3o.pdf#page=525)",
+      "callouts": [
+        {
+          "type": "tip",
+          "title": "Mesma natureza",
+          "text": "Cada lançamento combina contas de uma só natureza."
+        }
+      ],
+      "mnemonics": [
+        {
+          "key": "1–4 / 5–6 / 7–8",
+          "meaning": "Patrimônio / orçamento / controle",
+          "description": "A primeira posição do código identifica a classe e permite localizar a natureza da informação."
+        }
+      ],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TD\n    A[PCASP] --> B[Patrimonial 1 a 4]\n    A --> C[Orçamentária 5 e 6]\n    A --> D[Controle 7 e 8]"
+    },
+    {
+      "section_id": "plano-de-contas-aplicado-ao-setor-publico-pcasp-sec-03",
+      "content_unit_id": "89d556d5-0674-4a3f-adfd-79f8558b281f",
+      "stable_key": "plano-de-contas-aplicado-ao-setor-publico-pcasp-sec-03",
+      "title": "Código, níveis e detalhamento local",
+      "content_markdown": "O código tem **9** dígitos distribuídos em **7** níveis. A estrutura é `X.X.X.X.X.XX.XX`.\n\n| Nível | Denominação | Dígitos |\n| --- | --- | --- |\n| 1º | Classe | 1 |\n| 2º | Grupo | 1 |\n| 3º | Subgrupo | 1 |\n| 4º | Título | 1 |\n| 5º | Subtítulo | 1 |\n| 6º | Item | 2 |\n| 7º | Subitem | 2 |\n\nComo regra, o ente detalha apenas os níveis posteriores ao último nível fornecido pelo PCASP. Se a conta está padronizada até o item, o espaço de detalhamento local é o subitem. Para contas patrimoniais, o subtítulo tem regra própria: quando aberta a classificação para consolidação no 5º nível, siga as categorias padronizadas de Consolidação, Intra OFSS e Inter OFSS, inclusive quando o detalhamento for feito pelo ente.\n\n[MCASP, Parte IV, itens 3.2.1 e 3.2.2](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/51045_2434252/MCASP%20-%2011%C2%AA%20Edi%C3%A7%C3%A3o.pdf#page=526)",
+      "callouts": [
+        {
+          "type": "tip",
+          "title": "Detalhamento",
+          "text": "O nível aprovado pela STN preserva seu código. O detalhamento local respeita a regra para consolidação."
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "plano-de-contas-aplicado-ao-setor-publico-pcasp-sec-04",
+      "content_unit_id": "55e60113-ca63-46f1-a6a3-3d70729ec07d",
+      "stable_key": "plano-de-contas-aplicado-ao-setor-publico-pcasp-sec-04",
+      "title": "Quinto nível e consolidação",
+      "content_markdown": "OFSS significa Orçamentos Fiscal e da Seguridade Social. Nas contas patrimoniais, o 5º nível permite identificar registros que se mantêm ou que podem ser eliminados no perímetro de consolidação.\n\n| Dígito | Classificação | Tratamento típico |\n| --- | --- | --- |\n| 1 | Consolidação | Mantém-se nos consolidados do ente e nacional, como obrigação com fornecedor privado |\n| 2 | Intra OFSS | Identifica relações dentro do mesmo OFSS, eliminadas no consolidado do ente e no nacional |\n| 3 | Inter OFSS — União | A contraparte pertence ao OFSS da União |\n| 4 | Inter OFSS — Estados | A contraparte pertence ao OFSS de estado ou do Distrito Federal |\n| 5 | Inter OFSS — Municípios | A contraparte pertence ao OFSS de município |\n\nAs operações recíprocas Inter OFSS permanecem no consolidado de cada ente e são eliminadas no consolidado nacional quando ambos integram o seu perímetro. Numa transferência entre um estado e um município, o estado identifica sua contraparte com o dígito 5, e o município, com o dígito 4. A eliminação afeta a apresentação consolidada, mantendo os registros individuais.\n\nSe a operação transfere um bem entre entidades públicas, a conta do bem usa o dígito 1: o ativo precisa continuar aparecendo no consolidado com a entidade que o recebeu. A VPA e a VPD recíprocas seguem o tratamento Intra ou Inter OFSS aplicável.\n\n[MCASP, Parte IV, item 3.2.3](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/51045_2434252/MCASP%20-%2011%C2%AA%20Edi%C3%A7%C3%A3o.pdf#page=528) · [LRF, arts. 50 e 51](https://planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm)",
+      "callouts": [
+        {
+          "type": "tip",
+          "title": "Olhe a contraparte",
+          "text": "Em Inter OFSS, o dígito indica a esfera da contraparte."
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "plano-de-contas-aplicado-ao-setor-publico-pcasp-sec-05",
+      "content_unit_id": "e47118cf-9dfc-4ff5-9a2e-19d19a267a47",
+      "stable_key": "plano-de-contas-aplicado-ao-setor-publico-pcasp-sec-05",
+      "title": "Atributos da conta e superávit financeiro",
+      "content_markdown": "Os atributos conceituais ajudam a usar a conta correta: código, título, função e natureza do saldo. Quanto à natureza do saldo, a conta pode ser devedora, credora ou mista. Essa característica é diferente da natureza da informação, que separa registros patrimoniais, orçamentários e de controle.\n\nOs atributos financeiros e permanentes (F e P) ajudam a construir o quadro legal do Balanço Patrimonial e apurar o superávit financeiro. Eles se relacionam à necessidade de autorização orçamentária ou legislativa conforme o caso. A classificação circulante e não circulante atende a critérios próprios. Exemplo: em um empréstimo já reconhecido, o empenho de uma parcela altera o atributo dessa parcela de P para F; as parcelas ainda não empenhadas continuam com P, nas condições do exemplo do MCASP.\n\nO passivo financeiro pode incluir despesas empenhadas a liquidar cujo fato gerador ainda não ocorreu. Se o fato gerador já ocorreu e a liquidação orçamentária ainda está em curso, a conta Crédito Empenhado em Liquidação separa esse caso e evita somar a mesma obrigação duas vezes.\n\nO superávit financeiro é a diferença positiva entre ativo e passivo financeiros, conjugados os saldos dos créditos adicionais transferidos e das operações de crédito a eles vinculadas, nos termos do art. **43**, § **2º**, da Lei nº **4.320/1964**.\n\n[MCASP, Parte IV, itens 3.3 e 3.4](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/51045_2434252/MCASP%20-%2011%C2%AA%20Edi%C3%A7%C3%A3o.pdf#page=532) · [Lei nº 4.320/1964, arts. 43 e 105](https://www.planalto.gov.br/ccivil_03/leis/l4320compilado.htm)",
+      "callouts": [
+        {
+          "type": "tip",
+          "title": "Superávit financeiro",
+          "text": "A classificação financeiro ou permanente é diferente da divisão circulante ou não circulante."
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "plano-de-contas-aplicado-ao-setor-publico-pcasp-sec-06",
+      "content_unit_id": "25e986e4-2ec0-4361-bb76-19d434b7f826",
+      "stable_key": "plano-de-contas-aplicado-ao-setor-publico-pcasp-sec-06",
+      "title": "Partidas dobradas, execução e consistência",
+      "content_markdown": "Débito e crédito de cada lançamento devem pertencer à mesma natureza da informação. Assim, Clientes (classe 1) e Receita Realizada (classe 6) não são contrapartidas entre si, mesmo que os valores coincidam.\n\n| Momento | Débito | Crédito |\n| --- | --- | --- |\n| Previsão | Previsão Inicial da Receita (5) | Receita a Realizar (6) |\n| Realização | Receita a Realizar (6) | Receita Realizada (6) |\n| Arrecadação de crédito já reconhecido, registro patrimonial separado | Caixa (1) | Crédito a Receber (1) |\n\nNas sequências típicas de orçamento e controle, o lançamento inicial é *horizontal*, entre 5 e 6 ou entre 7 e 8. O movimento posterior costuma ser *vertical*, dentro de 6 ou 8. Essa lógica admite exceções; o MCASP menciona controles de créditos adicionais por origem de recursos com execução na própria classe 5. O encerramento deve observar as rotinas aplicáveis a cada conta.\n\n### Conferência\n\nConfira a igualdade entre os valores lançados a débito e a crédito em cada natureza, a correspondência entre saldos de controle relacionados e a coerência com os atributos e documentos que sustentam o lançamento. Saldo total equilibrado pode ocultar um lançamento indevido entre naturezas.\n\n[MCASP, Parte IV, item 3.5](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/51045_2434252/MCASP%20-%2011%C2%AA%20Edi%C3%A7%C3%A3o.pdf#page=535)",
+      "callouts": [
+        {
+          "type": "tip",
+          "title": "Saldo equilibrado",
+          "text": "O total pode fechar apesar de uma combinação indevida de contas."
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TD\n    A[Fato registrado] --> B[Identifique a natureza]\n    B --> C[Escolha débito e crédito da mesma natureza]\n    C --> D[Confira saldo e contrapartida]"
+    }
+  ]
+}
