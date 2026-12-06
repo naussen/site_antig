@@ -1,3 +1,7 @@
+## 2026-12-06 — Direito Penal Militar
+
+- Revisado o resumo de origem contra o Código Penal Militar vigente. Primeira publicação dos quatro tópicos da disciplina com 34 seções, conferidas no catálogo e no leitor autenticado.
+
 ## 2026-12-06 — Legislação Penal Especial
 
 - Concluída a auditoria das 112 seções ativas de Legislação Penal Especial. Publicadas e reconciliadas correções em 69 seções, com preservação dos identificadores. Os 36 endereços do catálogo foram conferidos no site autenticado.

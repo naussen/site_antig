@@ -1,0 +1,136 @@
+{
+  "topic_id": "aplicacao-da-lei-penal-militar",
+  "discipline": "Direito Penal Militar",
+  "topic_title": "Aplicação da Lei Penal Militar (CPM)",
+  "sections": [
+    {
+      "section_id": "aplicacao-da-lei-penal-militar-sec-01",
+      "title": "Lei penal no tempo",
+      "content_markdown": "O princípio da legalidade exige lei anterior para definir o crime e prever a pena (art. 1º).\n\n- Se uma lei posterior deixa de considerar o fato criminoso, cessam a execução e os efeitos penais da condenação (art. 2º). A mudança não afasta por si só os efeitos civis.\n- A lei posterior que beneficia o agente retroage, ainda que já exista condenação irrecorrível. Para escolher a mais favorável, compare separadamente cada conjunto de normas aplicável ao fato (art. 2º, §§ 1º e 2º).\n- A lei excepcional ou temporária continua aplicável ao fato praticado durante a sua vigência, mesmo depois de encerradas as circunstâncias ou o período de duração (art. 4º).\n- As infrações dos regulamentos disciplinares ficam fora do CPM (art. 19).",
+      "callouts": [
+        {
+          "type": "tip",
+          "title": "Lei posterior mais favorável",
+          "text": "A lei mais benéfica alcança inclusive a condenação irrecorrível. A comparação considera cada conjunto de normas aplicável ao caso."
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "",
+      "stable_key": "aplicacao-da-lei-penal-militar-sec-01",
+      "content_unit_id": "0246a90b-cd89-5b42-a2d1-2d9735647558"
+    },
+    {
+      "section_id": "aplicacao-da-lei-penal-militar-sec-02",
+      "title": "Tempo e lugar do crime",
+      "content_markdown": "O tempo do crime é o momento da ação ou da omissão, mesmo que o resultado venha depois. É a teoria da atividade (art. 5º).\n\n| Situação | Lugar do crime |\n| --- | --- |\n| Crime comissivo | Tanto onde ocorreu a atividade criminosa, ainda que parcialmente ou sob forma de participação, quanto onde se produziu ou deveria produzir-se o resultado. É a teoria da ubiquidade. |\n| Crime omissivo | Onde a ação omitida deveria ter sido realizada. |\n\nA regra do lugar está no art. 6º do CPM.",
+      "callouts": [
+        {
+          "type": "tip",
+          "title": "Tempo e lugar",
+          "text": "O momento da conduta define o tempo. O lugar pode incluir o resultado, com regra expressa para os crimes omissivos."
+        }
+      ],
+      "mnemonics": [
+        {
+          "key": "Tempo pela atividade",
+          "meaning": "Momento da ação ou omissão",
+          "description": "Associe tempo à conduta. Para lembrar o lugar, pense em conduta e resultado nos crimes comissivos e no lugar da ação devida nos omissivos."
+        }
+      ],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TD\n  A[\"Lei penal militar\"] --> B[\"Tempo do crime\"]\n  A --> C[\"Lugar do crime\"]\n  B --> D[\"Momento da ação ou omissão\"]\n  C --> E[\"Comissivo: atividade ou resultado\"]\n  C --> F[\"Omissivo: local da ação devida\"]",
+      "stable_key": "aplicacao-da-lei-penal-militar-sec-02",
+      "content_unit_id": "cd6b9094-4680-5f99-b593-cc62ecf316b8"
+    },
+    {
+      "section_id": "aplicacao-da-lei-penal-militar-sec-03",
+      "title": "Territorialidade e extraterritorialidade",
+      "content_markdown": "O art. 7º alcança o crime militar cometido no todo ou em parte no território nacional ou fora dele, ainda que, neste último caso, haja processo ou julgamento no exterior. Aplicam-se as ressalvas de convenções, tratados e regras de direito internacional.\n\n- A extensão do território nacional inclui navios e aeronaves brasileiros sob comando militar, militarmente utilizados ou ocupados por ordem legal de autoridade competente, ainda que sejam privados (§ 1º).\n- Em navio ou aeronave estrangeiros, a lei pode alcançar o fato a bordo quando ocorrer em local sujeito à administração militar e o crime atingir as instituições militares (§ 2º). Para o CPM, navio é qualquer embarcação sob comando militar (§ 3º).\n- A pena cumprida no exterior pelo mesmo crime atenua a fixada no Brasil se forem de natureza diversa. Se forem idênticas, o tempo cumprido é computado na pena brasileira (art. 8º).\n\nO enquadramento em tempo de paz e a competência nos crimes dolosos contra a vida de civil são tratados no tópico sobre crimes militares em tempo de paz.",
+      "callouts": [],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "",
+      "stable_key": "aplicacao-da-lei-penal-militar-sec-03",
+      "content_unit_id": "ddce2898-5bf4-5229-82ae-bd370159e93f"
+    },
+    {
+      "section_id": "aplicacao-da-lei-penal-militar-sec-04",
+      "title": "Equiparações e superior hierárquico",
+      "content_markdown": "- O militar da reserva ou reformado empregado na administração militar equipara-se ao militar da ativa para a aplicação da lei penal militar (art. 12). Quando pratica crime militar ou é sua vítima, conserva as responsabilidades e prerrogativas do posto ou graduação (art. 13).\n- Qualquer autoridade com função de direção equipara-se a comandante para a aplicação da lei penal militar (art. 23).\n- Pelo art. 24, é superior quem ocupa nível hierárquico, posto ou graduação superior, observadas a antiguidade e as leis aplicáveis. É também superior quem pela função exerce autoridade sobre militar de igual posto ou graduação. O subordinado nessas hipóteses é considerado inferior hierárquico.",
+      "callouts": [],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "",
+      "stable_key": "aplicacao-da-lei-penal-militar-sec-04",
+      "content_unit_id": "9a33f641-d3b8-53c5-8826-79d4387b088c"
+    },
+    {
+      "section_id": "aplicacao-da-lei-penal-militar-sec-05",
+      "title": "Consumação, tentativa e dolo ou culpa",
+      "content_markdown": "| Instituto | Regra do CPM |\n| --- | --- |\n| Consumação (art. 30, I) | O fato reúne todos os elementos da definição legal. |\n| Tentativa (art. 30, II e parágrafo único) | A execução começa e a consumação falha por circunstâncias alheias à vontade do agente. Aplica-se a pena do crime com redução de **1/3 a 2/3**. Na excepcional gravidade, o juiz pode aplicar a pena do crime consumado. |\n| Desistência voluntária e arrependimento eficaz (art. 31) | Se o agente desiste voluntariamente de prosseguir ou impede o resultado, responde apenas pelos atos já praticados. |\n| Crime impossível (art. 32) | A absoluta ineficácia do meio ou impropriedade absoluta do objeto impede a consumação e afasta a pena. |\n\nA proposta de inserir o arrependimento posterior no art. 31-A foi vetada. A tentativa pressupõe início da execução. No crime culposo, falta a vontade de produzir o resultado que caracteriza a tentativa.\n\nPelo art. 33, há dolo quando o agente quer o resultado ou assume o risco de produzi-lo. Há culpa quando viola o dever de cautela e deixa de prever o resultado previsível ou o prevê, mas supõe levianamente que ele não ocorrerá ou que poderá evitá-lo. A punição culposa exige previsão expressa, como no homicídio culposo (art. 206), na lesão culposa (art. 210) e no peculato culposo (art. 303, § 3º). O resultado que agrava especialmente a pena exige pelo menos culpa do agente (art. 34).",
+      "callouts": [
+        {
+          "type": "tip",
+          "title": "Tentativa e crime impossível",
+          "text": "Na tentativa, circunstância alheia à vontade impede a consumação. No crime impossível, o impedimento decorre da absoluta ineficácia do meio ou impropriedade absoluta do objeto."
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "",
+      "stable_key": "aplicacao-da-lei-penal-militar-sec-05",
+      "content_unit_id": "34729237-a2c3-5a45-9b9b-2cb0798cd261"
+    },
+    {
+      "section_id": "aplicacao-da-lei-penal-militar-sec-06",
+      "title": "Erro de direito e erro de fato",
+      "content_markdown": "| Erro | Consequência |\n| --- | --- |\n| Erro de direito (art. 35) | Se for escusável a ignorância ou a interpretação equivocada da lei, o juiz pode atenuar a pena ou trocá-la por outra menos grave, salvo crime que atente contra o dever militar. |\n| Erro de fato (art. 36) | O erro plenamente escusável sobre circunstância que constitui o crime ou sobre situação de fato que tornaria legítima a ação isenta de pena. |\n| Erro culposo (art. 36, § 1º) | Se o erro deriva de culpa, o agente responde por culpa quando existir previsão legal. |\n| Erro provocado (art. 36, § 2º) | O terceiro que provoca o erro responde por dolo ou culpa, conforme o caso. |\n| Erro sobre a pessoa (art. 37) | Consideram-se as qualidades da pessoa que o agente pretendia atingir. |\n| Erro sobre o bem jurídico (art. 37, § 1º) | Se é atingido bem jurídico diverso do visado, o agente responde por culpa quando a modalidade culposa estiver prevista. |\n\nSe também for atingida a pessoa visada ou ocorrer o resultado pretendido, o art. 37, § 2º, remete à regra de concurso do art. 79.",
+      "callouts": [],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "",
+      "stable_key": "aplicacao-da-lei-penal-militar-sec-06",
+      "content_unit_id": "4ae20bf8-ac99-5a67-a5b9-e2ba846a8e65"
+    },
+    {
+      "section_id": "aplicacao-da-lei-penal-militar-sec-07",
+      "title": "Exclusão da culpabilidade e da ilicitude",
+      "content_markdown": "O art. 38 afasta a culpabilidade na coação irresistível e no cumprimento estrito de ordem direta de superior hierárquico em matéria de serviço. O autor da coação ou da ordem responde pelo crime. O inferior também é punível quando a ordem é manifestamente criminosa ou há excesso na execução. Nos crimes de violação do dever militar, a coação invocável é apenas física ou material (art. 40).\n\n| Estado de necessidade | Requisitos que distinguem as hipóteses |\n| --- | --- |\n| Excludente da culpabilidade (art. 39) | Protege direito próprio ou de pessoa com estreito vínculo de parentesco ou afeição. Pode sacrificar direito superior ao protegido se conduta diversa não era razoavelmente exigível. |\n| Excludente da ilicitude (arts. 42, I, e 43) | Protege direito próprio ou alheio. O mal causado deve ser consideravelmente inferior ao evitado, e o agente não pode ter dever legal de enfrentar o perigo. |\n\nNas duas hipóteses o perigo deve ser certo e atual, sem ter sido provocado pelo agente, que também não podia evitá-lo de outra forma.\n\nTambém excluem a ilicitude a legítima defesa, o estrito cumprimento de dever legal e o exercício regular de direito (art. 42). A legítima defesa exige agressão injusta, atual ou iminente, repelida com uso moderado dos meios necessários para proteger direito próprio ou alheio (art. 44).\n\nO excesso culposo é punível quando houver previsão da modalidade culposa. O excesso por surpresa ou perturbação de ânimo escusável não é punível. No excesso doloso, o juiz pode atenuar a pena (arts. 45 e 46).",
+      "callouts": [],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "",
+      "stable_key": "aplicacao-da-lei-penal-militar-sec-07",
+      "content_unit_id": "ffac9a40-2b02-57d2-89b0-37123f3957f8"
+    },
+    {
+      "section_id": "aplicacao-da-lei-penal-militar-sec-08",
+      "title": "Imputabilidade penal",
+      "content_markdown": "A imputabilidade envolve capacidade de compreender a ilicitude e de agir conforme essa compreensão no momento da ação ou omissão.\n\n- Doença mental ou desenvolvimento mental incompleto ou retardado, na redação do art. 48, geram inimputabilidade se suprimirem uma dessas capacidades. Se a capacidade estiver consideravelmente diminuída, o juiz pode reduzir a pena de **1/3 a 2/3**, observada a possível substituição do art. 113.\n- A embriaguez completa decorrente de caso fortuito ou força maior afasta a imputabilidade se houver incapacidade total. Se a capacidade for apenas parcial na mesma situação, o juiz pode reduzir a pena de **1/3 a 2/3** (art. 49). A embriaguez pode agravar a pena nos termos do art. 70, II, c, e parágrafo único. A regra exige que o crime seja praticado por militar, salvo se a embriaguez tiver sido preordenada. O dispositivo ressalva caso fortuito, engano e força maior.\n- O menor de **18 anos** é inimputável e se sujeita à legislação especial (art. 50 e Constituição, art. 228). Os arts. 51 e 52 foram revogados.",
+      "callouts": [
+        {
+          "type": "tip",
+          "title": "Inimputabilidade e redução",
+          "text": "A redução pela capacidade consideravelmente diminuída é facultativa. A fração atual do art. 48 é de 1/3 a 2/3."
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "",
+      "stable_key": "aplicacao-da-lei-penal-militar-sec-08",
+      "content_unit_id": "90f1a462-1e94-57f1-bc0a-e5260fbd11b5"
+    },
+    {
+      "section_id": "aplicacao-da-lei-penal-militar-sec-09",
+      "title": "Concurso de agentes",
+      "content_markdown": "Quem concorre para o crime incide nas penas cominadas, com punição aferida conforme a própria culpabilidade. As circunstâncias e condições pessoais só se comunicam quando constituem elemento do crime (art. 53, caput e § 1º).\n\nA pena é agravada para quem promove, organiza ou dirige a cooperação, coage outro a executar o crime, induz pessoa sujeita à sua autoridade ou pessoalmente não punível, ou age mediante paga ou promessa de recompensa (§ 2º). A participação de menor importância atenua a pena (§ 3º).\n\nNo crime que exige autoria coletiva, o art. 53, §§ 4º e 5º, disciplina quem é considerado cabeça. Pelo art. 54, salvo disposição em contrário, ajuste, determinação, instigação e auxílio só são puníveis se o crime chegar pelo menos à tentativa.\n\n[Código Penal Militar atualizado](https://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-1001-21-outubro-1969-376258-normaatualizada-pe.html) e [Constituição Federal](https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm). Conferência em 06/12/2026.",
+      "callouts": [],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "",
+      "stable_key": "aplicacao-da-lei-penal-militar-sec-09",
+      "content_unit_id": "4d6b54fc-68b0-5944-8287-e60a2804a6d2"
+    }
+  ]
+}
