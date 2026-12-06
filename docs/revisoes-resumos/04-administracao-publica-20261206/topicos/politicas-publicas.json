@@ -1,0 +1,80 @@
+{
+  "topic_id": "politicas-publicas",
+  "discipline": "Administração Pública",
+  "topic_title": "Políticas Públicas",
+  "sections": [
+    {
+      "section_id": "politicas-publicas-sec-01",
+      "content_unit_id": "472eb211-6180-471d-a6ea-c69e22f475c9",
+      "stable_key": "conceito-de-politica-publica",
+      "title": "Conceito de Política Pública",
+      "content_markdown": "O conceito de política pública varia conforme a perspectiva teórica de cada autor, refletindo diferentes visões sobre o papel do Estado e a dinâmica de tomada de decisão:\n\n| Autor | Conceito |\n| :--- | :--- |\n| **Dye** | Qualquer coisa que o governo escolhe fazer ou não fazer. |\n| **Lynn** | Um conjunto específico de ações do governo que irão produzir efeitos específicos. |\n| **Peters** | Soma das atividades dos governos, que agem diretamente ou através de delegação, e que influenciam a vida dos cidadãos. |\n| **Lasswell** | Decisões e análises sobre políticas públicas implicam responder: Quem ganha o que? Que diferença faz? (foco no conflito de interesses/stakeholders). |\n| **Saravia** | Trata-se de um fluxo de decisões públicas, orientado a manter o equilíbrio social ou a introduzir desequilíbrios destinados a modificar essa realidade. |\n| **Lowi** | Uma regra formulada por alguma autoridade governamental que expressa uma intenção de influenciar, alterar, regular, o comportamento individual ou coletivo através do uso de sanções positivas ou negativas. |\n| **Maria G. Ruas** | As políticas públicas (*policies*): 1. São *outputs* (produtos) resultantes da atividade política (*politics*); 2. São o conjunto das decisões e ações relativas à alocação imperativa (Estado) de valores. O caráter público decorre do aspecto imperativo/soberano e não pelo tamanho do agregado social (abordagem estatista). A política é o conjunto de procedimentos formais e informais que se destinam à resolução pacífica dos conflitos.  |",
+      "callouts": [
+        {
+          "text": "Para Maria das Graças Ruas, o caráter público de uma política decorre de seu aspecto imperativo e soberano (alocação imperativa de valores pelo Estado), e não pelo tamanho do agregado social atingido.",
+          "type": "info",
+          "title": "Abordagem Estatista de Ruas"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "politicas-publicas-sec-02",
+      "content_unit_id": "cf233c92-1d06-4d73-b8ed-902f28f4bafb",
+      "stable_key": "nos-conceituais",
+      "title": "Nós Conceituais",
+      "content_markdown": "Leonardo Secchi aponta que qualquer definição de política pública é arbitrária, pois não há consenso na literatura. Os principais debates giram em torno de três questionamentos fundamentais:\n\n*   **As políticas públicas são elaboradas exclusivamente por atores estatais?**\n    *   **Abordagem Estatista:** A política pública é monopólio do Estado. O caráter \"público\" decorre da personalidade jurídica do ator protagonista (órgão público).\n    *   **Abordagem Multicêntrica:** Considera a atuação de organizações privadas juntamente com os atores estatais em uma rede de ação coletiva. O caráter \"público\" decorre da natureza do problema (problema público ou coletivo).\n*   **As políticas públicas também se referem à omissão ou negligência?**\n    *   Autores como Dye consideram que a decisão política de se omitir ou não agir também constitui uma política pública.\n*   **Apenas diretrizes estruturantes são políticas públicas?**\n    *   Na abordagem de Maria das Graças Ruas, a política pública não se reduz à decisão isolada e envolve ações destinadas a implementá-la; outras abordagens, como a de Dye, também admitem a decisão de não agir.\n    *   A decisão política é a escolha entre alternativas conforme a preferência dos atores. Assim, embora uma política pública implique decisões políticas, nem toda decisão política constitui uma política pública.",
+      "callouts": [
+        {
+          "text": "Na abordagem de Maria das Graças Ruas, a política pública não se reduz à decisão isolada e envolve ações destinadas a implementá-la; outras abordagens também admitem a decisão de não agir.",
+          "type": "warning",
+          "title": "Diferença entre Decisão Política e Política Pública"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TD\n    A[\"Abordagens de PP\"] --> B[\"Estatista\"]\n    A --> C[\"Multicêntrica\"]\n    B --> D[\"Monopólio<br/>do<br/>Estado<br/>Foco<br/>no<br/>ator<br/>estatal\"]\n    C --> E[\"Ação<br/>coletiva<br/>Foco<br/>no<br/>problema<br/>público\"]\n    class A readableRoot;\n    class B,C,D,E readableItem;"
+    },
+    {
+      "section_id": "politicas-publicas-sec-03",
+      "content_unit_id": "0f1e45fa-b649-43d1-b418-22c496c2b21e",
+      "stable_key": "atores",
+      "title": "Atores",
+      "content_markdown": "Atores são as pessoas, grupos ou organizações que possuem algum interesse em jogo (*stakeholders*) na política pública. Celina Souza classifica-os em duas grandes categorias:\n\n*   **Atores Visíveis:** São aqueles que definem e influenciam diretamente a agenda pública. Exemplos: políticos, mídia, partidos políticos, banqueiros, empreiteiros.\n*   **Atores Invisíveis:** São aqueles que atuam nos bastidores formulando alternativas técnicas e propostas. Exemplos: especialistas, acadêmicos, pesquisadores.",
+      "callouts": [
+        {
+          "text": "Os atores invisíveis (como acadêmicos e especialistas) raramente aparecem no debate de massa que define a agenda, mas são fundamentais na formulação técnica das alternativas de solução.",
+          "type": "info",
+          "title": "Papel dos Atores Invisíveis"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "politicas-publicas-sec-04",
+      "content_unit_id": "6979b707-f821-441a-b793-6e5bc2158010",
+      "stable_key": "dimensoes-das-politicas-publicas-frey",
+      "title": "Dimensões das Políticas Públicas (Frey)",
+      "content_markdown": "De acordo com Frey, o fenômeno político é analisado sob três dimensões interdependentes:\n\n*   **Polity:** Refere-se à organização do sistema político, moldada pelo ordenamento jurídico e pela estrutura institucional.\n*   **Politics:** Refere-se ao processo político em si, que envolve disputas, conflitos de interesse, poder e barganhas.\n*   **Policy:** Refere-se ao conteúdo material, às decisões e aos programas concretos de ação governamental.\n\n### O Ciclo de Políticas Públicas\nAs fases do ciclo não são estanques ou rigidamente separadas; a divisão é analítica. Na prática, os atores não seguem a sequência de forma estrita. O ciclo simplificado compreende: elaboração, implementação e avaliação.\n\n#### 1. Formação da Agenda (*agenda-setting*)\nDiscussão de quais temas ou problemas são importantes para se tornarem problemas públicos. Diferencia-se \"problema\" (demanda não satisfeita que entra na agenda) de \"situação\" (estado de coisas que incomoda, mas não mobiliza o governo).\n*   **Agenda Não Governamental (Sistêmica):** Temas que a sociedade considera importantes, mas que não têm a atenção do governo.\n*   **Agenda do Governo:** Problemas que estão no radar do governo (problemas políticos).\n*   **Agenda de Decisão:** Problemas que serão efetivamente decididos por meio de políticas públicas.\n\n#### Como um tema entra na agenda?\n*   **Modelo de Fluxos Múltiplos (John Kingdon, apresentado por Celina Souza):**\n    *   **Fluxo de Problemas:** Identificado por indicadores, crises/eventos e *feedback*.\n    *   **Fluxo de Soluções:** Alternativas técnicas viáveis e com custos razoáveis.\n    *   **Fluxo Político:** Negociações, clima nacional, forças organizadas e mudanças no governo.\n    *   *Janela de Oportunidade (Policy Window):* Momento em que os três fluxos convergem, permitindo a entrada do tema na agenda decisória.\n\n#### 2. Elaboração, Formulação ou Decisão\n*   **Elaboração:** Identificação do problema político, determinação de alternativas, custos e efeitos.\n*   **Formulação/Decisão:** Escolha da alternativa, definição de objetivos e marcos jurídicos, administrativos e financeiros.\n\n##### Modelos de Formulação (Maria das Graças Ruas)\n\n| Modelo | Características | Limitações |\n| :--- | :--- | :--- |\n| **Racional-compreensivo** | Busca conhecer amplamente o problema, comparar alternativas e escolher uma solução técnica de grande impacto. | Pressupõe informações e capacidade de processamento que raramente estão integralmente disponíveis. |\n| **Incrementalismo** | Promove ajustes graduais, condicionados por decisões anteriores, sem grandes rupturas. | Pressões de grupos, racionalidade limitada e tradições reduzem o espaço para mudanças radicais. |\n| **Mixed-scanning** | Combina decisões estruturantes de longo alcance com decisões ordinárias e incrementais mais detalhadas. | Exige articular as duas escalas de análise. |\n\n#### 3. Implementação\nPlanejamento e organização do aparelho administrativo e recursos para colocar a política em prática.\n*   **Modelo Top-down:** Decisões tomadas no topo hierárquico; o nível operacional apenas executa.\n\n#### 4. Execução e Acompanhamento\n*   **Execução:** Colocar a política em prática.\n*   **Acompanhamento:** Supervisão sistemática em tempo real para correções de rumo.\n\n#### 5. Avaliação\nProcesso sistemático que pode ocorrer antes, durante ou depois da implementação. A avaliação *ex post* examina resultados e efeitos produzidos.\n\n##### Tipos de Avaliação:\n*   **De esforços:** Mede insumos monetários, pessoal, etc.\n*   **De desempenho:** Examina os produtos gerados.\n*   **De processo:** Examina métodos organizacionais.\n*   **De eficiência:** Relação custo-benefício dos insumos e produtos.\n*   **De adequação (eficácia):** Compara resultados com as metas estabelecidas.\n\n##### Dimensões do Desempenho\n\n| Dimensão | Pergunta central | Foco |\n| :--- | :--- | :--- |\n| **Eficiência** | Como produzir com melhor relação entre recursos e produtos? | Meios e custos. |\n| **Eficácia** | As metas foram alcançadas? | Produtos e objetivos. |\n| **Efetividade** | Que mudanças reais ocorreram para a sociedade? | Resultados e impactos. |\n\n##### Avaliação quanto ao Momento:\n*   **Ex-ante:** Antes do início (viabilidade).\n*   **Formativa (pari-passu):** Durante a implementação (foco no processo).\n*   **Ex-post (somativa):** Após a implementação (foco nos resultados).\n\n[Celina Souza, revisão da literatura de políticas públicas](https://www.scielo.br/j/soc/a/6YsWyBWZSdFgfSqDVQhc4jm/?lang=pt)",
+      "callouts": [
+        {
+          "text": "É possível que uma política pública seja eficaz (atinja a meta de vacinar 100% das crianças) mas não seja efetiva (o número de casos da doença continua alto devido à baixa qualidade do imunizante).",
+          "type": "warning",
+          "title": "Eficácia sem Efetividade"
+        },
+        {
+          "text": "Atenção: Na avaliação de desempenho não se avalia se a política ou programa está em conformidade com leis e normas, mas sim os produtos gerados.",
+          "type": "info",
+          "title": "Avaliação de Desempenho e Legalidade"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart LR\n    A[\"Polity<br/>instituições\"] --> B[\"Politics<br/>processo e conflito\"]\n    B --> C[\"Policy<br/>conteúdo das decisões\"]\n    A --> C"
+    }
+  ]
+}
