@@ -1,0 +1,46 @@
+{
+  "topic_id": "lei-7-960-89-prisao-temporaria",
+  "discipline": "Legislação Penal Especial",
+  "topic_title": "Lei 7.960/89 – Prisão Temporária",
+  "sections": [
+    {
+      "section_id": "lei-7-960-89-prisao-temporaria-sec-01",
+      "content_unit_id": "0c762fde-08af-4c5a-8ad0-b469a0643403",
+      "stable_key": "requisitos-de-decretacao",
+      "title": "Requisitos de Decretação",
+      "content_markdown": "A prisão temporária é uma medida de natureza **cautelar**, o que significa que ela não possui caráter punitivo. O seu objetivo fundamental é garantir a eficácia e o bom andamento das investigações. Por essa razão, ela somente pode ser decretada durante a fase de **inquérito policial** e sempre por um **prazo determinado**.\n\nA medida exige fundamentos concretos. A simples falta de residência fixa ou de elementos para esclarecer a identidade do investigado não autoriza a prisão temporária. O rol de crimes do art. 1º, III, da Lei 7.960/1989 é taxativo e não admite analogia ou interpretação extensiva.\n\n### Entendimento do Supremo Tribunal Federal (ADIs 3.360 e 4.109, julgadas em 2022)\n\nDe acordo com a decisão do STF nas ADIs 3.360 e 4.109, a decretação da prisão temporária passou a exigir, cumulativamente, o preenchimento dos seguintes pressupostos:\n\n1. Ser estritamente **imprescindível para as investigações** do inquérito policial;\n2. Existirem **fundadas razões de autoria ou participação** do indiciado nos crimes previstos em lei;\n3. Estar devidamente **justificada em fatos novos ou contemporâneos** que fundamentem a urgência da medida;\n4. Mostrar-se **adequada à gravidade concreta do crime**, às circunstâncias específicas do fato e às condições pessoais do próprio indiciado; e\n5. Ficar demonstrado que **não é suficiente a imposição de medidas cautelares diversas** da prisão.",
+      "callouts": [
+        {
+          "text": "Atenção para as ADIs 3.360 e 4.109: o STF fixou que os requisitos para a decretação da prisão temporária devem ser preenchidos de forma cumulativa, exigindo contemporaneidade dos fatos e a insuficiência de outras medidas cautelares.",
+          "type": "warning",
+          "title": "Requisitos Cumulativos do STF"
+        },
+        {
+          "text": "A prisão temporária somente pode ser decretada durante a fase de inquérito policial. Não cabe prisão temporária durante a fase de ação penal.",
+          "type": "info",
+          "title": "Fase de Aplicação"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TD\n    A[\"Prisão temporária\"] --> B[\"Cinco requisitos cumulativos\"]\n    B --> C[\"Imprescindível à investigação\"]\n    B --> D[\"Fundadas razões de autoria ou participação em crime do rol legal\"]\n    B --> E[\"Fatos novos ou contemporâneos\"]\n    B --> F[\"Adequação às circunstâncias do caso\"]\n    B --> G[\"Insuficiência de outras cautelares\"]"
+    },
+    {
+      "section_id": "lei-7-960-89-prisao-temporaria-sec-02",
+      "content_unit_id": "6485c4e7-8dde-4ced-bed9-a68ef29c1017",
+      "stable_key": "procedimento",
+      "title": "Procedimento",
+      "content_markdown": "O procedimento para a decretação e controle da prisão temporária segue as diretrizes da legislação processual penal e da Lei 7.960/89, exigindo sempre a manifestação do Poder Judiciário mediante provocação.\n\n* O juiz decide mediante representação da autoridade policial ou requerimento do Ministério Público. Se a iniciativa for policial, o juiz ouve antes o Ministério Público.\n* A decisão deve ser fundamentada e proferida em **24 horas** a contar do recebimento da representação ou do requerimento.\n* O prazo é de **5 dias**, prorrogável por igual período em caso de extrema e comprovada necessidade. Para os crimes hediondos e equiparados, é de **30 dias**, também prorrogável por igual período nas mesmas condições.\n* O mandado é expedido em duas vias e informa a duração e a data da soltura. Uma via é entregue ao preso e serve de nota de culpa. Inclui-se o dia do cumprimento do mandado na contagem.\n* Terminado o prazo, a autoridade de custódia solta o preso independentemente de nova ordem, salvo se já comunicada da prorrogação ou da decretação da prisão preventiva. O preso temporário fica separado dos demais detentos.\n\nFundamento legal: Lei 7.960/1989, arts. 2º e 3º, e Lei 8.072/1990, art. 2º, § 4º.",
+      "callouts": [
+        {
+          "text": "O juiz não pode decretar a prisão temporária de ofício. É indispensável a representação da autoridade policial ou o requerimento do Ministério Público.",
+          "type": "warning",
+          "title": "Vedação de Ofício"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TD\n    A[\"Iniciativa da Prisão\"] --> B[\"Representação<br/>da<br/>Autoridade<br/>Policial\"]\n    A --> C[\"Requerimento<br/>do<br/>Ministério<br/>Público\"]\n    B --> D[\"Decisão do Juiz\"]\n    C --> D\n    class A readableRoot;\n    class B,C,D readableItem;"
+    }
+  ]
+}

@@ -1,3 +1,7 @@
+## 2026-12-06 — Legislação Penal Especial
+
+- Preparadas correções em 50 seções de 21 tópicos, incluindo a EC nº 142/2026, execução penal, ECA, Lei Maria da Penha e Estatuto da Pessoa Idosa. Os 21 arquivos passaram na simulação de importação com preservação dos cartões e dos identificadores. A importação no site e a conferência editorial integral seguem pendentes.
+
 ## 2026-12-06 — Contabilidade Pública
 
 - Preparado o primeiro material dos cinco tópicos de Contabilidade Pública, com 30 seções sobre regimes contábeis, demonstrações, patrimônio, PCASP e SIAFI. O catálogo autenticado seguia com zero seções. O pacote passou na validação de importação local e em 180 verificações de renderização no Chrome. A importação administrativa está pendente.

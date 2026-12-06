@@ -1,0 +1,95 @@
+{
+  "topic_id": "lei-8-072-90-crimes-hediondos",
+  "discipline": "Legislação Penal Especial",
+  "topic_title": "Lei 8.072/90 – Crimes Hediondos",
+  "sections": [
+    {
+      "section_id": "lei-8-072-90-crimes-hediondos-sec-01",
+      "content_unit_id": "2e622463-c8b6-4312-926f-3a34211bc398",
+      "stable_key": "homicidio-e-lesao-corporal-qualificada",
+      "title": "Homicídio e Lesão Corporal Qualificada",
+      "content_markdown": "É hediondo, na forma tentada ou consumada, o homicídio praticado em atividade típica de grupo de extermínio, ainda que cometido por **um só agente**, assim como o homicídio qualificado (art. 1º, I). Feminicídio e vicaricídio também integram o rol (incisos I-B e I-C).\n\nÉ hedionda a lesão corporal dolosa de natureza gravíssima ou seguida de morte (inciso I-A) quando praticada:\n\n* Contra autoridade ou agente dos arts. 142 e 144 da Constituição ou integrante do sistema prisional ou da Força Nacional de Segurança Pública, no exercício da função ou em decorrência dela, ou contra seu cônjuge, companheiro ou parente consanguíneo até o **3º grau**, em razão dessa condição.\n* Contra membro do Judiciário, Ministério Público, Defensoria Pública ou Advocacia Pública dos arts. 131 e 132 da Constituição, ou oficial de justiça, no exercício da função ou em decorrência dela, ou contra seu cônjuge, companheiro ou parente, inclusive por afinidade, até o **3º grau**, em razão dessa condição.\n* Nas dependências de instituição de ensino.",
+      "callouts": [
+        {
+          "text": "O homicídio praticado em atividade típica de grupo de extermínio é hediondo mesmo quando cometido por um só agente.",
+          "type": "warning",
+          "title": "Homicídio por Agente Único"
+        },
+        {
+          "text": "Na lesão gravíssima ou seguida de morte, a proteção funcional também abrange o cônjuge, o companheiro e, nos termos do art. 1º, I-A, parentes até o 3º grau.",
+          "type": "info",
+          "title": "Grau de Parentesco Protegido"
+        },
+        {
+          "text": "A lesão corporal dolosa gravíssima ou seguida de morte é hedionda nas hipóteses do art. 1º, I-A, inclusive nas dependências de instituição de ensino.",
+          "type": "warning",
+          "title": "Lesão Corporal Hedionda"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "lei-8-072-90-crimes-hediondos-sec-02",
+      "content_unit_id": "2b5a4d47-c9f8-4fd4-8f00-6fb0e74ef0a9",
+      "stable_key": "crimes-patrimoniais-e-outras-infracoes",
+      "title": "Crimes Patrimoniais e Outras Infrações",
+      "content_markdown": "O crime de **roubo** é classificado como hediondo nas seguintes circunstâncias:\n* Quando há restrição da liberdade da vítima;\n* Quando é cometido com emprego de arma de fogo ou de arma de fogo de uso restrito ou proibido;\n* Quando resulta em lesão corporal grave ou morte.\n\nA extorsão qualificada nas hipóteses do art. 158, § 3º, do Código Penal é hedionda. A extorsão mediante sequestro é hedionda na forma básica e nas qualificadas (art. 159, caput e §§ 1º a 3º).\n\nO **furto** também passa a ser hediondo quando qualificado pelo emprego de explosivo ou artefato análogo que cause perigo comum.\n\nOutros delitos que integram o rol de crimes hediondos são:\n* **Estupro** e estupro de vulnerável;\n* **Epidemia** com resultado morte;\n* **Falsificação**, corrupção, adulteração ou alteração de produto destinado a fins terapêuticos ou medicinais;\n* **Favorecimento** da prostituição ou exploração sexual de crianças, adolescentes ou vulneráveis;\n* **Genocídio**;\n* **Organização criminosa**, quando direcionada à prática de crime hediondo ou equiparado.\n* Crimes do Código Penal Militar que apresentem identidade com os do art. 1º da Lei 8.072/1990;\n* Condutas específicas de pornografia, aliciamento e exploração sexual de crianças ou adolescentes enumeradas no art. 1º, parágrafo único, VII, com redação da Lei 15.487/2026;\n* Domínio social estruturado e favorecimento ao domínio social estruturado nas hipóteses indicadas no art. 1º, parágrafo único, VIII (Lei 15.358/2026);\n* Induzimento, instigação ou auxílio a suicídio ou automutilação por rede de computadores ou rede social, ou transmitidos em tempo real (art. 122, § 4º, do Código Penal);\n* Sequestro e cárcere privado contra menor de **18 anos**, e tráfico de pessoas cometido contra criança ou adolescente, conforme os incisos XI e XII.",
+      "callouts": [
+        {
+          "text": "O emprego de arma branca, por si só, não torna o roubo hediondo. O roubo ainda pode ser hediondo por outra circunstância legal, como a restrição da liberdade da vítima.",
+          "type": "warning",
+          "title": "Roubo com Arma Branca"
+        },
+        {
+          "text": "Apenas o furto qualificado pelo emprego de explosivo ou artefato análogo é hediondo. O furto de explosivos, por si só, não é considerado hediondo.",
+          "type": "warning",
+          "title": "Furto Hediondo"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TD\n    Roubo[\"Roubo Hediondo\"]\n    Roubo --> R1[\"Restrição<br/>de<br/>liberdade<br/>da<br/>vítima\"]\n    Roubo --> R2[\"Emprego de arma de fogo\"]\n    Roubo --> R3[\"Resultado<br/>lesão<br/>grave<br/>ou<br/>morte\"]\n    class Roubo readableRoot;\n    class R1,R2,R3 readableItem;"
+    },
+    {
+      "section_id": "lei-8-072-90-crimes-hediondos-sec-03",
+      "content_unit_id": "7d7099d4-6f87-4bc0-870b-627ea69ddc5c",
+      "stable_key": "crimes-relacionados-a-armas-de-fogo",
+      "title": "Crimes Relacionados a Armas de Fogo",
+      "content_markdown": "Estão inseridos no contexto da legislação especial os seguintes delitos envolvendo armamentos:\n* **Posse ou porte ilegal** de arma de fogo de uso proibido;\n* **Comércio ilegal** de armas de fogo;\n* **Tráfico internacional** de arma de fogo, acessório ou munição.",
+      "callouts": [
+        {
+          "text": "A posse ou porte ilegal de arma de fogo de uso restrito não é mais crime hediondo (foi retirado do rol). Atualmente, apenas a posse ou porte de arma de fogo de uso proibido é hedionda.",
+          "type": "warning",
+          "title": "Posse ou Porte de Uso Restrito"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TD\n    Armas[\"Armas e Hediondez\"]\n    Armas --> P[\"Posse/Porte de uso PROIBIDO\"]\n    Armas --> C[\"Comércio ilegal\"]\n    Armas --> T[\"Tráfico internacional\"]\n    class Armas readableRoot;\n    class P readableCritical;\n    class C,T readableItem;"
+    },
+    {
+      "section_id": "lei-8-072-90-crimes-hediondos-sec-04",
+      "content_unit_id": "de1db2ad-6861-4ee5-b7c1-39451e6605cc",
+      "stable_key": "consequencias-penais-e-processuais",
+      "title": "Consequências Penais e Processuais",
+      "content_markdown": "Os crimes hediondos e equiparados possuem um tratamento rigoroso na esfera penal e processual, destacando-se as seguintes regras:\n* São **insuscetíveis de anistia, graça, indulto e fiança**.\n* O STF declarou inconstitucional a imposição automática do regime inicial fechado do art. 2º, § 1º (Tema 972, ARE 1.052.700). A fixação do regime observa os critérios do Código Penal.\n* A **prisão temporária**, quando legalmente cabível, terá o prazo de **30 dias**, prorrogável por igual período em caso de extrema e comprovada necessidade.\n* Em caso de condenação, o juiz decidirá fundamentadamente se o réu poderá apelar em liberdade.\n\n> **Atenção Depen!** \n> A União manterá estabelecimentos penais de segurança máxima, destinados especificamente ao cumprimento de penas impostas a condenados de alta periculosidade, cuja permanência em presídios estaduais coloque em risco a ordem ou a incolumidade pública.",
+      "callouts": [
+        {
+          "text": "Embora a literalidade da lei ainda mencione a obrigatoriedade do regime inicial fechado, o STF declarou esse dispositivo inconstitucional.",
+          "type": "warning",
+          "title": "Inconstitucionalidade do Regime Inicial Fechado"
+        },
+        {
+          "text": "O prazo da prisão temporária nos crimes hediondos é de 30 dias, prorrogável por mais 30 dias. Nos crimes comuns, o prazo geral é de 5 dias.",
+          "type": "info",
+          "title": "Prazo da Prisão Temporária"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TB\n    inicio[\"Restrições Processuais\"]\n    etapa_1[\"01 · Sem fiança\"]\n    inicio --> etapa_1\n    etapa_2[\"02<br/>·<br/>Sem<br/>anistia,<br/>graça<br/>ou<br/>indulto\"]\n    etapa_1 --> etapa_2\n    etapa_3[\"03<br/>·<br/>Prisão<br/>temporária<br/>de<br/>30<br/>+<br/>30<br/>dias\"]\n    etapa_2 --> etapa_3\n    etapa_4[\"04<br/>·<br/>Regime<br/>inicial<br/>fechado<br/>inconstitucional\"]\n    etapa_3 --> etapa_4\n    class inicio readableRoot;\n    class etapa_1,etapa_2,etapa_3,etapa_4 readableProcess;"
+    }
+  ]
+}

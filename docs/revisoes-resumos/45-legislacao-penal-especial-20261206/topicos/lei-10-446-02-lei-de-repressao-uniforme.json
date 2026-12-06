@@ -1,0 +1,41 @@
+{
+  "topic_id": "lei-10-446-02-lei-de-repressao-uniforme",
+  "discipline": "Legislação Penal Especial",
+  "topic_title": "Lei 10.446/02 – Lei de Repressão Uniforme",
+  "sections": [
+    {
+      "section_id": "lei-10-446-02-lei-de-repressao-uniforme-sec-01",
+      "content_unit_id": "d4a84d90-c22a-4ab5-ba16-484dec45b270",
+      "stable_key": "atuacao-da-policia-federal-na-repressao-uniforme",
+      "title": "Atuação da Polícia Federal na Repressão Uniforme",
+      "content_markdown": "A Lei 10.446/02 trata das infrações penais que apresentam repercussão interestadual ou internacional e que, por sua natureza, demandam uma repressão uniforme.\n\nNesses cenários, a Polícia Federal (PF) assume a responsabilidade pela investigação criminal, atuando de forma concorrente, ou seja, sem excluir a competência e o trabalho de outros órgãos de segurança pública, tais como as Polícias Civis e Militares dos estados.\n\n### Fundamento constitucional vigente\n\nA EC nº **142/2026** passou a prever, no art. **144**, § **1º**, I, b, da Constituição, que a PF apura infrações com repercussão interestadual ou internacional que exijam repressão uniforme. O texto menciona as praticadas por organizações criminosas e milícias privadas e ressalva expressamente as atribuições das polícias estaduais e do Ministério Público. Para a enumeração legal e as demais hipóteses de atuação, consulte o art. **1º** da Lei nº 10.446/2002.\n\n[EC nº 142/2026, art. 1º](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm)\n",
+      "callouts": [
+        {
+          "text": "A atuação da Polícia Federal na repressão uniforme não afasta nem exclui a competência das polícias civis e militares estaduais, caracterizando-se como uma atuação concorrente.",
+          "type": "info",
+          "title": "Atuação Concorrente"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TD\n    PF[Polícia Federal]\n    PF -->|Atuação Concorrente| PC[Polícias Civis]\n    PF -->|Atuação Concorrente| PM[Polícias Militares]\n    PF -->|Foco| RI[\"Repercussão<br/>Interestadual<br/>ou<br/>Internacional\"]\n    class PF readableRoot;\n    class PC,PM,RI readableItem;"
+    },
+    {
+      "section_id": "lei-10-446-02-lei-de-repressao-uniforme-sec-02",
+      "content_unit_id": "9cf0044d-8021-4fd2-a474-a1e0d9ad80e4",
+      "stable_key": "requisito-de-autorizacao-e-o-rol-de-excecoes",
+      "title": "Requisito de Autorização e o Rol de Exceções",
+      "content_markdown": "No regime específico da Lei nº 10.446/2002, a apuração de outros casos não enumerados depende de autorização ou determinação do Ministro da Justiça e dos pressupostos de repercussão interestadual ou internacional e necessidade de repressão uniforme (art. 1º, parágrafo único). Isso não condiciona outras atribuições investigativas da PF previstas na Constituição ou em leis próprias.\n\nContudo, a Lei 10.446/02 estabelece hipóteses expressas que **independem** de autorização ou determinação do Ministro da Justiça para a investigação pela Polícia Federal, desde que atendidos os pressupostos do caput. São elas:\n\n* **Sequestro, cárcere privado e extorsão mediante sequestro:** quando praticados por motivação política ou em decorrência da função pública exercida pela vítima;\n* **Formação de cartel;**\n* **Violação a direitos humanos:** especificamente aqueles que o Brasil se comprometeu a reprimir por meio de tratados internacionais;\n* **Furto, roubo ou receptação de cargas:** desde que haja indícios da atuação de quadrilha ou bando em mais de um estado da federação;\n* **Falsificação, corrupção, adulteração ou alteração e venda de produto destinado a fins terapêuticos ou medicinais;**\n* **Furto, roubo ou dano contra instituições financeiras:** o que engloba agências bancárias e caixas eletrônicos, desde que existam indícios de atuação de quadrilha ou bando em mais de um estado da federação;\n* **Crimes cibernéticos de misoginia:** quaisquer infrações penais praticadas por meio da rede mundial de computadores que difundam conteúdo misógino (ódio ou aversão às mulheres);\n* **Furto, roubo ou dano contra empresas de serviços de segurança privada especializadas em transporte de valores:** inciso VIII, incluído pela Lei nº 14.967/2024. Esse inciso não repete a exigência específica de associação em mais de um Estado do inciso VI, mas continuam necessários os pressupostos do caput.",
+      "callouts": [
+        {
+          "text": "Para os crimes de furto, roubo ou receptação de cargas, bem como furto, roubo ou dano contra instituições financeiras, a atuação da PF sem autorização ministerial exige cumulativamente indícios de atuação de quadrilha ou bando em mais de um estado da federação.",
+          "type": "warning",
+          "title": "Exigência de Quadrilha ou Bando em Mais de um Estado"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TD\n    Regra[Investigação da PF]\n    Regra -->|Outros casos desta lei| Aut[\"Exige<br/>Autorização<br/>do<br/>Ministro<br/>da<br/>Justiça\"]\n    Regra -->|Exceções:<br/>Independe<br/>de<br/>Autorização| Exc[\"Hipóteses expressas<br/>da Lei 10.446/2002\"]\n    Exc --> C1[\"Sequestro<br/>Político/Função<br/>Pública\"]\n    Exc --> C2[\"Cartel<br/>e<br/>Crimes<br/>de<br/>Misoginia<br/>na<br/>Web\"]\n    Exc --> C3[\"Cargas<br/>e<br/>Bancos:<br/>Quadrilha<br/>em<br/>+<br/>de<br/>1<br/>Estado\"]\n    Exc --> C4[\"Empresas de transporte de valores\"]\n    class C4 readableItem;\n    class Regra readableRoot;\n    class Aut,Exc,C1,C2,C3 readableItem;"
+    }
+  ]
+}

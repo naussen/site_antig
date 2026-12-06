@@ -1,0 +1,107 @@
+{
+  "topic_id": "lei-13-869-19-crimes-de-abuso-de-autoridade",
+  "discipline": "Legislação Penal Especial",
+  "topic_title": "Lei 13.869/19 – Crimes de Abuso de Autoridade",
+  "sections": [
+    {
+      "section_id": "lei-13-869-19-crimes-de-abuso-de-autoridade-sec-01",
+      "content_unit_id": "dbb9f551-c219-49c9-a8fa-e05943c3cf7b",
+      "stable_key": "disposicoes-gerais",
+      "title": "Disposições Gerais",
+      "content_markdown": "Os crimes de abuso de autoridade possuem contornos bem delimitados pela Lei nº 13.869/19 para evitar a criminalização da atividade hermenêutica e garantir que apenas condutas genuinamente desviantes sejam punidas.\n\n* **Crime Funcional:** O abuso de autoridade é caracterizado quando o agente público atua no exercício de suas funções ou, ainda que fora delas, a pretexto de exercê-las.\n* **Crime de Hermenêutica:** Não configura crime de abuso de autoridade a divergência na interpretação de lei ou na avaliação de fatos e provas.\n* **Dolo Específico:** O crime de abuso de autoridade somente se caracteriza quando o agente atua com a finalidade específica de:\n  * Prejudicar outrem;\n  * Beneficiar a si mesmo ou a terceiro; ou\n  * Agir por mero capricho ou satisfação pessoal.",
+      "callouts": [
+        {
+          "text": "A mera divergência na interpretação da lei ou na avaliação de fatos e provas não configura abuso de autoridade. Os tipos da lei exigem uma das finalidades específicas do art. 1º, § 1º.",
+          "type": "warning",
+          "title": "Ausência de Dolo Específico"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TD\n    A[\"Dolo Específico\"] --> B[\"Prejudicar outrem\"]\n    A --> C[\"Beneficiar a si ou terceiro\"]\n    A --> D[\"Mero capricho ou satisfação\"]\n    class A readableRoot;\n    class B,C,D readableItem;"
+    },
+    {
+      "section_id": "lei-13-869-19-crimes-de-abuso-de-autoridade-sec-02",
+      "content_unit_id": "8118b125-ec22-4e77-b156-9cba8a36903a",
+      "stable_key": "sujeito-ativo-do-crime",
+      "title": "Sujeito Ativo do Crime",
+      "content_markdown": "O sujeito ativo do crime de abuso de autoridade é definido de forma extremamente ampla pela legislação.\n\n* **Abrangência:** Qualquer agente público, servidor ou não, pertencente à Administração Direta, Indireta ou Fundacional de qualquer dos Poderes da União, dos Estados, do Distrito Federal, dos Municípios e de Território.\n* **Definição de Agente Público:** Todo aquele que exerce, ainda que transitoriamente ou sem remuneração, por eleição, nomeação, designação, contratação ou qualquer outra forma de investidura ou vínculo, mandato, cargo, emprego ou função.\n* **Elemento Subjetivo:** Para a caracterização do crime, exige-se a finalidade específica de prejudicar outrem ou beneficiar a si mesmo ou a terceiro, ou, ainda, por mero capricho ou satisfação pessoal.",
+      "callouts": [
+        {
+          "text": "Particulares que exercem função pública de forma transitória e sem remuneração (como jurados e mesários) enquadram-se no conceito de agente público para fins de sujeição ativa na Lei de Abuso de Autoridade.",
+          "type": "info",
+          "title": "Agente Particular em Colaboração"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TD\n    A[\"Agente Público\"] --> B[\"Vínculo<br/>permanente<br/>ou<br/>temporário\"]\n    A --> C[\"Com ou sem remuneração\"]\n    A --> D[\"Qualquer<br/>Poder<br/>ou<br/>Ente<br/>Federativo\"]\n    class A readableRoot;\n    class B,C,D readableItem;"
+    },
+    {
+      "section_id": "lei-13-869-19-crimes-de-abuso-de-autoridade-sec-03",
+      "content_unit_id": "29e800bf-48bc-4e63-b475-dccb6d5ecaac",
+      "stable_key": "acao-penal",
+      "title": "Ação Penal",
+      "content_markdown": "A persecução penal nos crimes de abuso de autoridade segue rito próprio no que tange à iniciativa da ação:\n\n* **Regra Geral:** Ação Penal Pública Incondicionada, de iniciativa exclusiva do Ministério Público.\n* **Exceção (Ação Penal Privada Subsidiária da Pública):** Admitida caso a ação pública não seja intentada no prazo legal. Diante disso, cabe ao Ministério Público:\n  * Aditar a queixa, repudiá-la e oferecer denúncia substitutiva;\n  * Intervir em todos os termos do processo;\n  * Fornecer elementos de prova;\n  * Interpor recurso;\n  * Retomar a ação como parte principal a qualquer tempo, em caso de negligência do querelante.\n* **Prazo Decadencial:** O prazo para a propositura da ação privada subsidiária é de 6 meses, contados a partir do encerramento do prazo para o oferecimento da denúncia. Trata-se de decadência imprópria, pois não extingue a punibilidade do crime, permitindo que o Ministério Público ainda ofereça a denúncia enquanto não prescrita a pretensão punitiva.",
+      "callouts": [
+        {
+          "text": "O decurso do prazo de 6 meses sem o oferecimento da ação privada subsidiária gera a decadência do direito do particular, mas NÃO extingue a punibilidade do crime. O Ministério Público ainda poderá propor a ação penal pública incondicionada enquanto não ocorrer a prescrição.",
+          "type": "warning",
+          "title": "Decadência Imprópria"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TD\n    A[\"Ação Penal\"] --> B[\"Pública<br/>Incondicionada<br/>Regra<br/>Geral\"]\n    A --> C[\"Privada<br/>Subsidiária<br/>Se<br/>o<br/>MP<br/>perder<br/>o<br/>prazo\"]\n    C --> D[\"Prazo:<br/>6<br/>meses<br/>Decadência<br/>Imprópria\"]\n    class A readableRoot;\n    class B,C,D readableImportant;"
+    },
+    {
+      "section_id": "lei-13-869-19-crimes-de-abuso-de-autoridade-sec-04",
+      "content_unit_id": "97afb4e1-7247-42a4-9bfe-f5e21fb20267",
+      "stable_key": "sancoes-condenacao-e-penas",
+      "title": "Sanções, Condenação e Penas",
+      "content_markdown": "As esferas civil, penal e administrativa são independentes entre si, de modo que as sanções correspondentes poderão cumular-se. \n\nContudo, a sentença penal que reconhecer a existência de uma excludente de ilicitude fará coisa julgada nos âmbitos cível e administrativo-disciplinar. Da mesma forma, a absolvição ou condenação criminal que negar ou confirmar a autoria ou a existência do fato não poderá ser questionada nas esferas civil ou administrativa. A ausência de provas na esfera penal, por outro lado, não interfere nas demais esferas.\n\n### Sanções Penais e Efeitos da Condenação\n\nAs penas previstas na lei dividem-se em:\n\n1. **Penas Privativas de Liberdade:** Há previsão exclusiva de pena de **detenção** na lei.\n2. **Penas Restritivas de Direitos:** Aplicadas de forma autônoma ou cumulativa, em substituição às privativas de liberdade:\n   * Prestação de serviços à comunidade ou a entidades públicas;\n   * Suspensão do exercício do cargo, da função ou do mandato pelo prazo de 1 a 6 meses, com a perda dos vencimentos e das vantagens.\n\nOs efeitos da condenação criminal compreendem:\n\n* **Obrigação de indenizar:** O juiz deverá fixar na sentença, mediante requerimento do ofendido, o valor mínimo para a reparação dos danos causados pelo crime.\n* **Inabilitação para o exercício de cargo, mandato ou função pública:** Pelo período de 1 a 5 anos.\n* **Perda do cargo, do mandato ou da função pública.**\n\nA inabilitação e a perda do cargo, do mandato ou da função pública não são efeitos automáticos da condenação, devendo ser declarados motivadamente na sentença, e são condicionados à ocorrência de reincidência em crime de abuso de autoridade. Tais medidas configuram efeitos extrapenais da condenação, não se confundindo com as penas restritivas de direitos.",
+      "callouts": [
+        {
+          "text": "A perda do cargo e a inabilitação temporária (1 a 5 anos) NÃO são automáticas. Elas exigem: 1) Reincidência em crime de abuso de autoridade; e 2) Declaração motivada na sentença penal condenatória.",
+          "type": "warning",
+          "title": "Efeitos Não Automáticos"
+        },
+        {
+          "text": "A sentença penal que faz coisa julgada no cível e administrativo é aquela que reconhece excludente de ilicitude ou que nega/confirma categoricamente a autoria ou a existência do fato. A absolvição por falta de provas não vincula as demais esferas.",
+          "type": "info",
+          "title": "Independência Mitigada das Esferas"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TB\n    inicio[\"Efeitos da Condenação\"]\n    etapa_1[\"01 · Indenização Civil Exige<br/>requerimento\"]\n    inicio --> etapa_1\n    etapa_2[\"02 · Inabilitação 1-5 anos Não<br/>automático + Reincidência\"]\n    etapa_1 --> etapa_2\n    etapa_3[\"03 · Perda do Cargo Não<br/>automático + Reincidência\"]\n    etapa_2 --> etapa_3\n    class inicio readableRoot;\n    class etapa_1,etapa_2,etapa_3 readableProcess;"
+    },
+    {
+      "section_id": "lei-13-869-19-crimes-de-abuso-de-autoridade-sec-05",
+      "content_unit_id": "f6231679-a148-46d8-81c2-0ed3da2ed2ce",
+      "stable_key": "caracteristicas-das-condutas",
+      "title": "Características das Condutas",
+      "content_markdown": "As condutas tipificadas na Lei de Abuso de Autoridade apresentam as seguintes particularidades:\n\n* Não há previsão de crimes punidos com pena de reclusão, apenas com detenção (o que afasta o regime inicial fechado);\n* A violência institucional admite aumento de **2/3** ou pena em **dobro** nas hipóteses do art. 15-A, §§ 1º e 2º.\n* Não há previsão de delação premiada;\n* As faixas de detenção são de **1 a 4 anos**, **6 meses a 2 anos** e **3 meses a 1 ano**. A transação penal pode ser cabível quando a pena máxima, consideradas as causas de aumento aplicáveis, não ultrapassar **2 anos** e forem preenchidos os demais requisitos da Lei 9.099/1995.\n\n### Pena de 1 a 4 Anos e Multa\n\n* **Art. 9º** Decretar medida de privação da liberdade em manifesta desconformidade com as hipóteses legais.\n  * **Parágrafo único.** Incorre na mesma pena a autoridade judiciária que, dentro de prazo razoável, deixar de:\n    * **I -** relaxar a prisão manifestamente ilegal;\n    * **II -** substituir a preventiva por cautelar diversa ou de conceder liberdade provisória, quando manifestamente cabível;\n    * **III -** deferir liminar ou ordem de habeas corpus, quando manifestamente cabível.\n* **Art. 10.** Decretar a condução coercitiva de testemunha ou investigado manifestamente descabida ou sem prévia intimação de comparecimento ao juízo.\n* **Art. 13.** Constranger o preso ou o detento, mediante violência, grave ameaça ou redução de sua capacidade de resistência, a:\n  * **I -** exibir-se ou ter seu corpo ou parte dele exibido à curiosidade pública;\n  * **II -** submeter-se a situação vexatória ou a constrangimento não autorizado em lei;\n  * **III -** produzir prova contra si mesmo ou contra terceiro. Aplica-se também a pena cominada à violência.\n* **Art. 15.** Constranger a depor, sob ameaça de prisão, pessoa que, em razão de função, ministério, ofício ou profissão, deva guardar segredo ou resguardar sigilo.\n  * **Parágrafo único.** Incorre na mesma pena quem prossegue com o interrogatório:\n    * **I -** de pessoa que tenha decidido exercer o direito ao silêncio; ou\n    * **II -** de pessoa que tenha optado por ser assistida por advogado ou defensor público, sem a presença de seu patrono.\n* **Art. 19.** Impedir ou retardar, injustificadamente, o envio de pleito de preso à autoridade judiciária competente para a apreciação da legalidade de sua prisão ou das circunstâncias de sua custódia.\n  * **Parágrafo único.** Incorre na mesma pena o magistrado que, ciente do impedimento ou da demora, deixa de tomar as providências tendentes a saná-lo ou, não sendo competente para decidir sobre a prisão, deixa de enviar o pedido à autoridade judiciária que o seja.\n* **Art. 21.** Manter presos de ambos os sexos na mesma cela ou espaço de confinamento.\n  * **Parágrafo único.** Incorre na mesma pena quem mantém, na mesma cela, criança ou adolescente na companhia de maior de idade ou em ambiente inadequado, observado o ECA.\n* **Art. 22.** Invadir ou adentrar, clandestina ou astuciosamente, ou à revelia da vontade do ocupante, imóvel alheio ou suas dependências, ou nele permanecer nas mesmas condições, sem determinação judicial ou fora das condições legais.\n  * **§ 1º** Incorre na mesma pena, na forma prevista no caput deste artigo, quem:\n    * **I -** coage alguém, mediante violência ou grave ameaça, a franquear-lhe o acesso a imóvel ou suas dependências;\n    * **III -** cumpre mandado de busca e apreensão domiciliar após as 21h ou antes das 5h.\n  * **§ 2º** Não haverá crime se o ingresso for para prestar socorro, ou quando houver fundados indícios que indiquem a necessidade do ingresso em razão de situação de flagrante delito ou de desastre.\n* **Art. 23.** Inovar artificiosamente, no curso de diligência, de investigação ou de processo, o estado de lugar, de coisa ou de pessoa, com o fim de eximir-se de responsabilidade ou de responsabilizar criminalmente alguém ou agravar-lhe a responsabilidade.\n  * **Parágrafo único.** Incorre na mesma pena quem pratica a conduta com o intuito de:\n    * **I -** eximir-se de responsabilidade civil ou administrativa por excesso praticado no curso de diligência;\n    * **II -** omitir dados ou informações ou divulgar dados ou informações incompletos para desviar o curso da investigação, da diligência ou do processo.\n* **Art. 24.** Constranger, sob violência ou grave ameaça, funcionário ou empregado de instituição hospitalar pública ou privada a admitir para tratamento pessoa cujo óbito já tenha ocorrido, com o fim de alterar local ou momento de crime, prejudicando sua apuração. Aplica-se também a pena correspondente à violência.\n* **Art. 25.** Proceder à obtenção de prova, em procedimento de investigação ou fiscalização, por meio manifestamente ilícito.\n  * **Parágrafo único.** Incorre na mesma pena quem faz uso de prova, em desfavor do investigado ou fiscalizado, com prévio conhecimento de sua ilicitude.\n* **Art. 28.** Divulgar gravação ou trecho de gravação sem relação com a prova que se pretenda produzir, expondo a intimidade ou a vida privada ou ferindo a honra ou a imagem do investigado ou acusado.\n* **Art. 30.** Dar início ou proceder à persecução penal, civil ou administrativa sem justa causa fundamentada ou contra quem sabe inocente.\n* **Art. 36.** Decretar, em processo judicial, a indisponibilidade de ativos financeiros em quantia que extrapole exacerbadamente o valor estimado para a satisfação da dívida da parte e, ante a demonstração, pela parte, da excessividade da medida, deixar de corrigi-la.\n\n### Pena de 6 Meses a 2 Anos e Multa\n\n* **Art. 12.** Deixar injustificadamente de comunicar prisão em flagrante à autoridade judiciária no prazo legal.\n  * **Parágrafo único.** Incorre na mesma pena quem:\n    * **I -** deixa de comunicar, imediatamente, a execução de prisão temporária ou preventiva à autoridade judiciária que a decretou;\n    * **II -** deixa de comunicar, imediatamente, a prisão e o local onde se encontra à sua família ou à pessoa por ela indicada;\n    * **III -** deixa de entregar ao preso, no prazo de 24 horas, a nota de culpa, assinada pela autoridade, com o motivo da prisão e os nomes do condutor e das testemunhas;\n    * **IV -** prolonga a execução de pena privativa de liberdade, de prisão temporária, de prisão preventiva, de medida de segurança ou de internação, deixando, sem motivo justo e excepcionalíssimo, de executar o alvará de soltura imediatamente após recebido ou de promover a soltura do preso quando esgotado o prazo judicial ou legal.\n* **Art. 16.** Deixar de identificar-se ou identificar-se falsamente ao preso por ocasião de sua captura ou quando deva fazê-lo durante sua detenção ou prisão.\n  * **Parágrafo único.** Incorre na mesma pena quem, como responsável por interrogatório em sede de procedimento investigatório de infração penal, deixa de identificar-se ao preso ou atribui a si mesmo falsa identidade, cargo ou função.\n* **Art. 18.** Submeter o preso a interrogatório policial durante o período de repouso noturno, salvo se capturado em flagrante delito ou se ele, devidamente assistido, consentir em prestar declarações.\n* **Art. 20.** Impedir, sem justa causa, a entrevista pessoal e reservada do preso com seu advogado.\n  * **Parágrafo único.** Incorre na mesma pena quem impede o preso, o réu solto ou o investigado de entrevistar-se pessoal e reservadamente com seu advogado ou defensor, por prazo razoável, antes de audiência judicial, e de sentar-se ao seu lado e com ele comunicar-se durante a audiência, salvo no curso de interrogatório ou no caso de audiência realizada por videoconferência.\n* **Art. 27.** Requisitar instauração ou instaurar procedimento investigatório de infração penal ou administrativa, em desfavor de alguém, à falta de qualquer indício da prática de crime, de ilícito funcional ou de infração administrativa.\n  * **Parágrafo único.** Não há crime quando se tratar de sindicância ou investigação preliminar sumária, devidamente justificada.\n* **Art. 29.** Prestar informação falsa sobre procedimento judicial, policial, fiscal ou administrativo com o fim de prejudicar interesse de investigado.\n* **Art. 31.** Estender injustificadamente a investigação, procrastinando-a em prejuízo do investigado ou fiscalizado.\n  * **Parágrafo único.** Incorre na mesma pena quem, inexistindo prazo para execução ou conclusão de procedimento, o estende de forma imotivada, procrastinando-o em prejuízo do investigado ou do fiscalizado.\n* **Art. 32.** Negar ao interessado, seu defensor ou advogado acesso aos autos de investigação preliminar, ao termo circunstanciado, ao inquérito ou a qualquer outro procedimento investigatório de infração penal, civil ou administrativa, assim como impedir a obtenção de cópias, ressalvado o acesso a peças relativas a diligências em curso, ou que indiquem a realização de diligências futuras, cujo sigilo seja imprescindível.\n* **Art. 33.** Exigir informação ou cumprimento de obrigação, inclusive o dever de fazer ou de não fazer, sem expresso amparo legal.\n  * **Parágrafo único.** Incorre na mesma pena quem se utiliza de cargo ou função pública ou invoca a condição de agente público para se eximir de obrigação legal ou para obter vantagem ou privilégio indevido.\n* **Art. 37.** Demorar demasiada e injustificadamente no exame de processo de que tenha requerido vista em órgão colegiado, com o intuito de procrastinar seu andamento ou retardar o julgamento.\n* **Art. 38.** Antecipar o responsável pelas investigações, por meio de comunicação, inclusive rede social, atribuição de culpa, antes de concluídas as apurações e formalizada a acusação.\n\n### Pena de Detenção de 3 Meses a 1 Ano e Multa\n\n**Violência Institucional (incluída pela Lei 14.321/22)**\n\n* **Art. 15-A.** Submeter a vítima de infração penal ou a testemunha de crimes violentos a procedimentos desnecessários, repetitivos ou invasivos, que a leve a reviver, sem estrita necessidade:\n  * **I -** a situação de violência; ou\n  * **II -** outras situações potencialmente geradoras de sofrimento ou estigmatização.\n  * **Aumento de 2/3:** se o agente público permitir que terceiro intimide a vítima de crimes violentos, gerando indevida revitimização.\n  * **Aumento em dobro:** se o agente público intimidar a vítima de crimes violentos, gerando indevida revitimização.",
+      "callouts": [
+        {
+          "text": "Constitui crime de abuso de autoridade cumprir mandado de busca e apreensão domiciliar após as 21h ou antes das 5h (Art. 22, § 1º, III).",
+          "type": "warning",
+          "title": "Horário Limite para Busca e Apreensão"
+        },
+        {
+          "text": "A Lei de Abuso de Autoridade não prevê crimes punidos com pena de reclusão, apenas detenção, o que afasta a fixação de regime inicial fechado.",
+          "type": "info",
+          "title": "Ausência de Reclusão"
+        },
+        {
+          "text": "É vedado submeter o preso a interrogatório policial durante o repouso noturno, SALVO se capturado em flagrante delito ou se ele, devidamente assistido, consentir em prestar declarações.",
+          "type": "warning",
+          "title": "Exceção ao Interrogatório Noturno"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "topic_id": "lei-9-296-96-interceptacao-telefonica",
+  "discipline": "Legislação Penal Especial",
+  "topic_title": "Lei 9.296/96 – Interceptação Telefônica",
+  "sections": [
+    {
+      "section_id": "lei-9-296-96-interceptacao-telefonica-sec-01",
+      "content_unit_id": "70164227-ba29-4513-a69f-0e00622e3a9e",
+      "stable_key": "comunicacoes-telefonicas-telematicas-e-informaticas",
+      "title": "Comunicações Telefônicas, Telemáticas e Informáticas",
+      "content_markdown": "A interceptação de comunicações telefônicas, telemáticas ou informáticas exige ordem do juiz competente para a ação principal. Se o juiz parecia competente no momento em que autorizou a medida e a incompetência veio à luz depois, admite-se a ratificação pelo juízo competente, conforme a teoria do juízo aparente (STF, HC 137.438 AgR). Todo o procedimento de interceptação exige ordem judicial e deve tramitar sob segredo de justiça.\n\nExistem distinções fundamentais entre os tipos de captação de comunicações:\n\n*   **Interceptação:** Consiste na captação de conversa realizada por terceiros sem o conhecimento de nenhum dos interlocutores.\n*   **Escuta:** Ocorre quando um dos interlocutores tem conhecimento de que um terceiro está captando a conversa.\n*   **Gravação Clandestina:** Caracteriza-se quando um dos próprios interlocutores realiza a gravação da conversa, sem a participação de terceiros. Esta modalidade é considerada prova **lícita**.\n\n### Quem pode requerer?\n\nA autoridade policial pode requerer a interceptação na investigação criminal. O Ministério Público pode requerê-la na investigação ou na instrução processual penal. A literalidade do art. 3º também prevê a determinação de ofício pelo juiz.\n\n### Prazo para decisão judicial e forma do pedido\nApós a apresentação do pedido, o juiz deve decidir no prazo de até **24 horas**. Excepcionalmente, o pedido de interceptação pode ser realizado de forma verbal.\n\n### Hipóteses de não cabimento\nNão será admitida a interceptação telefônica quando ocorrer qualquer uma das seguintes situações:\n*   Falta de indícios razoáveis de autoria ou de participação na infração penal;\n*   A prova puder ser obtida por outros meios disponíveis;\n*   O fato investigado for punido, no máximo, com pena de detenção.\n\n### Prazo de duração da interceptação\nDe acordo com o texto expresso da lei, o prazo de uma interceptação é de **até 15 dias**, sendo renovável por mais 15 dias. O Tema 661 do STF admite renovações sucessivas se atendidos os requisitos legais e demonstrada, com base em elementos concretos, a necessidade da medida diante da complexidade da investigação. A decisão inicial e cada prorrogação exigem fundamentação vinculada ao caso.\n\n### Utilização como prova emprestada\nÉ admitido o uso da interceptação telefônica como \"prova emprestada\", desde que exista conexão entre os fatos. Dessa forma, é possível utilizar a interceptação originada em outro processo para a apuração de infrações criminais e, inclusive, de ilícitos administrativos.\n\n### Necessidade de transcrição\nNão há obrigatoriedade de transcrever a totalidade do conteúdo gravado, sendo necessária a transcrição apenas das partes essenciais para a investigação. Em contrapartida, é obrigatória a disponibilização da integralidade do conteúdo gravado (por meio de mídias como CDs, pen drives, etc.) para a defesa.\n\n### Tipificação penal\nA realização de interceptação sem a devida autorização judicial, ou com objetivos não autorizados na legislação, configura crime punido com pena de reclusão de 2 a 4 anos, além de multa. Incorre na mesma pena o juiz que determinar a interceptação com finalidade não autorizada em lei.",
+      "callouts": [
+        {
+          "text": "A ordem é do juiz competente para a ação principal. A jurisprudência admite ratificação se o juiz que autorizou a medida era aparentemente competente à época.",
+          "type": "warning",
+          "title": "Incompetência do Juízo"
+        },
+        {
+          "text": "Não cabe interceptação telefônica se o fato investigado for punido, no máximo, com pena de detenção.",
+          "type": "warning",
+          "title": "Vedação à Detenção"
+        },
+        {
+          "text": "Embora a lei cite o prazo de 15 dias renovável por mais 15, o STF consolidou o entendimento de que são possíveis sucessivas prorrogações, desde que devidamente fundamentadas.",
+          "type": "info",
+          "title": "Prorrogações Sucessivas"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TB\n    inicio[\"Captação de Comunicações\"]\n    etapa_1[\"01 · Interceptação Terceiro grava<br/>sem conhecimento de nenhum\"]\n    inicio --> etapa_1\n    etapa_2[\"02 · Escuta Terceiro grava com<br/>conhecimento de um\"]\n    etapa_1 --> etapa_2\n    etapa_3[\"03 · Gravação Clandestina Um dos<br/>interlocutores grava -<br/>Lícita\"]\n    etapa_2 --> etapa_3\n    class inicio readableRoot;\n    class etapa_1,etapa_2,etapa_3 readableProcess;"
+    },
+    {
+      "section_id": "lei-9-296-96-interceptacao-telefonica-sec-02",
+      "content_unit_id": "9e25c78e-8b3d-429b-9224-c72546503192",
+      "stable_key": "captacao-ambiental-de-sinais-eletromagneticos-opticos-ou-acusticos",
+      "title": "Captação Ambiental de Sinais Eletromagnéticos, Ópticos ou Acústicos",
+      "content_markdown": "O Superior Tribunal de Justiça (STJ - HC 511.484/2019) definiu que é **ilícita** a prova obtida mediante conduta da autoridade policial que atende, sem autorização, o telefone móvel do acusado e se passa pela pessoa sob investigação.\n\nCaso a gravação não interesse à prova, ela deverá ser inutilizada por decisão judicial, mediante requerimento do Ministério Público ou da parte interessada. A inutilização será assistida pelo MP, sendo **facultada** a presença do acusado ou de seu representante legal.\n\nO \"Pacote Anticrime\" regulou a captação ambiental na Lei 9.296/96, aplicando-se as regras da interceptação telefônica subsidiariamente.\n\n### Requerimento deve descrever local e forma de instalação do dispositivo de captação\n\n#### Quem pode requerer?\n* Autoridade policial (delegado)\n* Ministério Público\n\n*Atenção:* A captação ambiental **não** pode ser determinada de ofício pelo juiz!\n\n#### Quais os requisitos?\n1. Não haver outro meio disponível e eficaz de prova;\n2. Existirem elementos probatórios razoáveis de autoria e participação em infração criminal com pena máxima superior a **4 anos** ou em infração conexa (art. 8º-A, II).\n\n### Novidade da Lei de Abuso de Autoridade\nConstitui crime realizar a captação ambiental sem autorização judicial, quando esta for exigida.\n* **Pena:** Reclusão, de 2 a 4 anos, e multa.\n* **Pena em dobro:** Aplica-se se o funcionário público descumprir determinação de sigilo das investigações ou revelar o conteúdo das gravações enquanto mantido o sigilo judicial.\n\n### Como será feita?\nA instalação do dispositivo de captação ambiental poderá ser realizada, quando necessária, por meio de operação policial disfarçada ou no período noturno, exceto na casa.\n\n* **Prazo:** A captação tem prazo de **15 dias**, renovável por iguais períodos, desde que indispensável e a ação criminosa seja permanente, habitual ou continuada.\n\n### \"Gravação Clandestina\" / Captação por um dos interlocutores\nNão há crime se a captação é realizada por um dos interlocutores.\n\nA captação ambiental feita por um dos interlocutores sem o prévio conhecimento da autoridade policial ou do MP poderá ser utilizada em matéria de **defesa**, quando demonstrada a integridade da gravação.\n\n### Condutas Tipificadas\n\n*   **Art. 10.** Constitui crime realizar interceptação de comunicações telefônicas, de informática ou telemática, promover escuta ambiental ou quebrar segredo da Justiça, sem autorização judicial ou com objetivos não autorizados em lei.\n    *   **Pena:** Reclusão, de 2 a 4 anos, e multa.\n    *   **Incorre na mesma pena:** A autoridade judicial que determina a execução de conduta prevista no caput com objetivo não autorizado em lei.\n*   **Art. 10-A.** Realizar captação ambiental de sinais eletromagnéticos, ópticos ou acústicos para investigação ou instrução criminal sem autorização judicial, quando esta for exigida.\n    *   **Pena:** Reclusão, de 2 a 4 anos, e multa.\n    *   **Pena em dobro (2x):** Se o funcionário público descumprir determinação de sigilo das investigações que envolvam a captação ambiental ou revelar o conteúdo das gravações enquanto mantido o sigilo judicial.",
+      "callouts": [
+        {
+          "text": "Diferente da interceptação telefônica, a captação ambiental NÃO pode ser determinada de ofício pelo juiz.",
+          "type": "warning",
+          "title": "Vedação de Ofício"
+        },
+        {
+          "text": "A instalação do dispositivo de captação ambiental pode ocorrer no período noturno, EXCETO dentro da casa (domicílio).",
+          "type": "warning",
+          "title": "Instalação Noturna"
+        },
+        {
+          "text": "O art. 8º-A, § 4º, permite usar em matéria de defesa a captação por interlocutor feita sem prévio conhecimento da polícia ou do Ministério Público, quando demonstrada a integridade da gravação.",
+          "type": "info",
+          "title": "Captação por Interlocutor para Defesa"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    }
+  ]
+}

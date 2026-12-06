@@ -1,0 +1,123 @@
+{
+  "topic_id": "lei-9-613-98-lavagem-de-dinheiro",
+  "discipline": "Legislação Penal Especial",
+  "topic_title": "Lei 9.613/98 – Lavagem de Dinheiro",
+  "sections": [
+    {
+      "section_id": "lei-9-613-98-lavagem-de-dinheiro-sec-01",
+      "content_unit_id": "cf713e24-67f1-422e-b717-3baf71244c90",
+      "stable_key": "introducao-e-geracoes-de-leis",
+      "title": "Introdução e Gerações de Leis",
+      "content_markdown": "Para a caracterização do crime de lavagem de dinheiro, é indispensável a ocorrência de uma infração penal antecedente, a qual serve como origem para os valores obtidos de forma ilícita pelo agente. A evolução legislativa sobre a definição dos crimes antecedentes é classificada em três gerações distintas:\n\n* **1ª Geração:** O crime antecedente limitava-se estritamente ao tráfico de drogas e condutas afins.\n* **2ª Geração:** Apresentava um rol taxativo (lista fechada) de crimes que poderiam figurar como antecedentes.\n* **3ª Geração:** Adota um rol aberto, admitindo qualquer infração penal (seja crime ou contravenção) como antecedente. Esta é a geração adotada pela legislação brasileira atual.\n\n### Autolavagem (STF - HC 92.279)\nO Supremo Tribunal Federal consolidou o entendimento de que o crime de lavagem de dinheiro possui natureza autônoma em relação à infração penal antecedente. Desse modo, é plenamente possível que o autor do ilícito originário seja também o autor do crime de lavagem de capitais, uma vez que o autor pode praticar atos autônomos de ocultação ou dissimulação do produto da infração antecedente, hipótese denominada autolavagem.",
+      "callouts": [
+        {
+          "text": "O Brasil adota o sistema de 3ª Geração, o que significa que qualquer infração penal (crime ou contravenção) pode figurar como infração antecedente para o crime de lavagem de dinheiro.",
+          "type": "info",
+          "title": "Geração Adotada no Brasil"
+        },
+        {
+          "text": "O STF admite a punição por autolavagem (self-laundering), pois o crime de lavagem de dinheiro é autônomo em relação à infração penal antecedente.",
+          "type": "info",
+          "title": "Autolavagem"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TD\n    G1[\"1ª<br/>Geração<br/>Apenas<br/>Tráfico<br/>de<br/>Drogas\"]\n    G2[\"2ª<br/>Geração<br/>Rol<br/>Taxativo<br/>de<br/>Crimes\"]\n    G3[\"3ª geração no Brasil<br/>Qualquer infração penal antecedente\"]\n    G1 --> G2\n    G2 --> G3\n    class G1 readableRoot;\n    class G2,G3 readableItem;"
+    },
+    {
+      "section_id": "lei-9-613-98-lavagem-de-dinheiro-sec-02",
+      "content_unit_id": "863bfb6b-4c70-4a6a-9c89-d04bb621d641",
+      "stable_key": "fases-da-lavagem-de-dinheiro",
+      "title": "Fases da Lavagem de Dinheiro",
+      "content_markdown": "O processo de lavagem de dinheiro é composto doutrinariamente por três fases distintas:\n\n1. **Colocação (Placement):** Consiste na introdução do dinheiro ilícito no sistema financeiro. Para isso, utilizam-se diversas técnicas, como o *Smurfing*, que se caracteriza pela pulverização dos valores em pequenos depósitos para evitar os controles financeiros.\n2. **Mascaramento ou Ocultação (Layering):** Fase em que são realizadas múltiplas e complexas movimentações financeiras com o objetivo de dificultar o rastreamento e quebrar a cadeia de custódia da origem ilícita dos valores.\n3. **Integração (Integration):** Os valores, já com aparência de licitude, são formalmente reincorporados à economia formal, sendo frequentemente reinvestidos em atividades comerciais legítimas ou nas próprias atividades delituosas.\n\n### Consumação do Delito (STF - RHC 80.816)\nO STF firmou o entendimento de que a consumação do crime de lavagem de dinheiro independe do cumprimento cumulativo das três fases. Uma fase basta se houver conduta típica de ocultação ou dissimulação ou outra hipótese legal.",
+      "callouts": [
+        {
+          "text": "A consumação independe da passagem pelas três fases. É necessária uma conduta que se enquadre no tipo penal.",
+          "type": "warning",
+          "title": "Consumação Independente"
+        },
+        {
+          "text": "O Smurfing é uma técnica típica da fase de Colocação (Placement), caracterizada pelo fracionamento de grandes quantias em pequenos depósitos para burlar os limites de notificação automática dos órgãos de controle.",
+          "type": "info",
+          "title": "Smurfing"
+        }
+      ],
+      "mnemonics": [
+        {
+          "key": "COI",
+          "meaning": "Colocação, Ocultação, Integração",
+          "description": "As três fases consecutivas do processo de lavagem de dinheiro."
+        }
+      ],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TB\n    inicio[\"Colocação<br/>Introdução no sistema financeiro\"]\n    etapa_1[\"01 · 2. Ocultação (Layering)<br/>Transações complexas para<br/>quebrar o rastro\"]\n    inicio --> etapa_1\n    etapa_2[\"02 · 3. Integração (Integration)<br/>Reincorporação formal na<br/>economia\"]\n    etapa_1 --> etapa_2\n    class inicio readableRoot;\n    class etapa_1,etapa_2 readableProcess;"
+    },
+    {
+      "section_id": "lei-9-613-98-lavagem-de-dinheiro-sec-03",
+      "content_unit_id": "8138e214-ae15-4b4f-a402-854340e265ba",
+      "stable_key": "crime-de-lavagem-e-ocultacao",
+      "title": "Crime de Lavagem e Ocultação",
+      "content_markdown": "O artigo 1º da Lei 9.613/98 define o crime como o ato de ocultar ou dissimular a natureza, origem, localização, disposição, movimentação ou propriedade de bens, direitos ou valores provenientes, direta ou indiretamente, de infração penal (abrangendo tanto crimes quanto contravenções penais).\n\n* **Pena:** Reclusão de 3 a 10 anos, cumulada com multa.\n\n### Disposições Especiais e Alterações do Pacote Anticrime\n\n* **Meios de Obtenção de Prova:** É expressamente admitida a utilização da ação controlada e da infiltração de agentes para a apuração dos crimes previstos nesta Lei.\n* **Causa de Diminuição de Pena:** A colaboração espontânea que permita apurar as infrações, identificar autores, coautores ou partícipes, ou localizar bens, direitos ou valores objeto do crime pode reduzir a pena de **1/3 a 2/3**, com regime aberto ou semiaberto. O juiz pode deixar de aplicá-la ou substituí-la por restritiva de direitos (art. 1º, § 5º).\n* **Causa de Aumento de Pena:** Aumento de 1/3 a 2/3 se os crimes forem cometidos de forma reiterada, por intermédio de organização criminosa ou mediante uso de ativo virtual (art. 1º, § 4º).\n* **Tentativa:** Pune-se com a pena correspondente ao crime consumado, diminuída de 1/3 a 2/3.",
+      "callouts": [
+        {
+          "text": "A pena aumenta de 1/3 a 2/3 se o crime for cometido reiteradamente, por intermédio de organização criminosa ou mediante uso de ativo virtual.",
+          "type": "warning",
+          "title": "Causa de Aumento de Pena"
+        },
+        {
+          "text": "A tentativa de lavagem de dinheiro é punida com a pena do crime consumado, diminuída de 1/3 a 2/3.",
+          "type": "info",
+          "title": "Punição da Tentativa"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "lei-9-613-98-lavagem-de-dinheiro-sec-04",
+      "content_unit_id": "844e05fd-9882-4365-ba8a-85137bbc5c1c",
+      "stable_key": "disposicoes-processuais-especiais",
+      "title": "Disposições Processuais Especiais",
+      "content_markdown": "### Relação com a Infração Antecedente\n\n* **Independência Processual:** O processo e o julgamento do crime de lavagem de dinheiro independem do processo e do julgamento das infrações penais antecedentes, mesmo que estas tenham sido praticadas em outro país.\n* **Requisitos da Denúncia:** A denúncia deve ser instruída com indícios suficientes da existência da infração penal antecedente. Os fatos previstos na Lei 9.613/98 são puníveis ainda que o autor da infração antecedente seja desconhecido, isento de pena, ou que tenha ocorrido a extinção da sua punibilidade.\n\n> **Consunção (STJ - AP 989/22):** O Superior Tribunal de Justiça decidiu que, corrupção passiva e lavagem podem ser punidas autonomamente quando houver atos autônomos de ocultação ou dissimulação; o simples recebimento indireto da vantagem, por si só, não caracteriza autolavagem.\n\n### Regras de Processo e Julgamento\n\n* **Inaplicabilidade do Artigo 366 do CPP:** Não se aplica a suspensão do processo e do prazo prescricional prevista no artigo 366 do Código de Processo Penal. Se o acusado for citado por edital e não comparecer nem constituir advogado, o processo prosseguirá até o julgamento, devendo ser nomeado um defensor dativo.\n\n### Competência Jurisdicional\n\n* **Regra Geral:** A competência para o julgamento é da Justiça Estadual.\n* **Exceção (Justiça Federal):** A competência será da Justiça Federal quando:\n  1. O crime for praticado contra o sistema financeiro e a ordem econômico-financeira;\n  2. O crime for cometido em detrimento de bens, serviços ou interesses da União, de suas autarquias ou empresas públicas;\n  3. A infração penal antecedente for de competência da própria Justiça Federal.\n\n### Medidas Assecuratórias\n\n* **Decretração:** O juiz, de ofício, a requerimento do Ministério Público ou mediante representação do delegado de polícia (ouvido o Ministério Público em 24 horas), pode decretar medidas assecuratórias sobre bens, direitos ou valores.\n* **Requisito:** Existência de indícios suficientes de infração penal.\n* **Abrangência:** Os bens, direitos ou valores podem pertencer ao investigado ou acusado ou estar em nome de interpostas pessoas, desde que sejam instrumento, produto ou proveito da lavagem ou das infrações antecedentes.\n* **Alienação Antecipada:** Cabível para preservar o valor de bens sujeitos a qualquer forma de deterioração, depreciação ou que apresentem dificuldade de manutenção.\n* **Suspensão de Medidas:** O juiz, ouvido o Ministério Público, poderá suspender a ordem de prisão ou a execução de medidas assecuratórias se a execução imediata puder comprometer o andamento das investigações.\n\n### Perda de Bens e Valores\nNa condenação, a perda dos bens, direitos e valores relacionados ao crime, inclusive aqueles utilizados para prestar fiança, favorece a União, o Estado ou o Distrito Federal conforme a competência. Preservam-se os direitos do lesado ou de terceiro de boa-fé (art. 7º, I, na redação da Lei 15.358/2026).\n\n### Afastamento de Servidor Público\n\n* **Regra Legal:** O servidor público indiciado em inquérito policial por crimes de lavagem de dinheiro será afastado de suas funções, sem prejuízo de sua remuneração e demais direitos, até que o juiz competente autorize seu retorno em decisão fundamentada.\n* **Entendimento do STF (ADI 4911/21):** O STF declarou inconstitucional o afastamento automático de servidor público indiciado em inquérito policial destinado à apuração de crimes de lavagem ou ocultação de bens, direitos e valores.",
+      "callouts": [
+        {
+          "text": "Na lavagem de dinheiro, se o réu citado por edital não comparecer nem constituir advogado, o processo NÃO é suspenso. O processo segue com defensor dativo nomeado.",
+          "type": "warning",
+          "title": "Inaplicabilidade do Artigo 366 do CPP"
+        },
+        {
+          "text": "O STF declarou inconstitucional o afastamento automático de servidor público indiciado em inquérito policial por lavagem de dinheiro.",
+          "type": "warning",
+          "title": "Inconstitucionalidade do Afastamento Automático"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TB\n    inicio[\"Competência Jurisdicional\"]\n    etapa_1[\"01 · Justiça Estadual Regra Geral\"]\n    inicio --> etapa_1\n    etapa_2[\"02 · Justiça Federal Exceções\"]\n    etapa_1 --> etapa_2\n    etapa_3[\"03 · Contra o SFN ou Ordem<br/>Econômica\"]\n    etapa_2 --> etapa_3\n    etapa_4[\"04 · Em detrimento de<br/>bens/serviços/interesses da<br/>União\"]\n    etapa_3 --> etapa_4\n    etapa_5[\"05 · Infração antecedente federal\"]\n    etapa_4 --> etapa_5\n    class inicio readableRoot;\n    class etapa_1,etapa_2,etapa_3,etapa_4,etapa_5 readableProcess;"
+    },
+    {
+      "section_id": "lei-9-613-98-lavagem-de-dinheiro-sec-05",
+      "content_unit_id": "1c1e6a1c-bd36-4222-bbda-ebca2934cfaa",
+      "stable_key": "conselho-de-controle-de-atividades-financeiras-coaf",
+      "title": "Conselho de Controle de Atividades Financeiras (COAF)",
+      "content_markdown": "O COAF é o órgão central de inteligência financeira do país. Suas principais características estruturais e operacionais são:\n\n* **Vínculo Estrutural:** De acordo com as alterações da Medida Provisória 886/19 na Lei de Lavagem de Dinheiro, o COAF foi posicionado no âmbito do Ministério da Economia. Posteriormente, a Lei 13.974/20 estabeleceu que o órgão é administrativamente vinculado ao Banco Central do Brasil (Bacen).\n* **Missão Institucional:** Produzir inteligência financeira e promover a proteção dos setores econômicos contra a lavagem de dinheiro e o financiamento do terrorismo.\n* **Forma de Atuação:** O órgão examina e identifica operações financeiras suspeitas de atividade ilícita e comunica suas conclusões às autoridades competentes para que estas instaurem os procedimentos cabíveis.\n* **Poder Sancionador:** O COAF possui competência para aplicar sanções administrativas nos setores econômicos que não contem com um órgão regulador ou fiscalizador próprio.",
+      "callouts": [
+        {
+          "text": "Atualmente, por força da Lei 13.974/20, o COAF está administrativamente vinculado ao Banco Central do Brasil (Bacen).",
+          "type": "info",
+          "title": "Vínculo Administrativo Atual"
+        },
+        {
+          "text": "O COAF aplica sanções administrativas apenas nos setores econômicos que NÃO possuem órgão regulador ou fiscalizador próprio.",
+          "type": "warning",
+          "title": "Poder Sancionador Limitado"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TB\n    inicio[\"COAF\"]\n    etapa_1[\"01 · Vínculo administrativo<br/>Banco Central do Brasil\"]\n    inicio --> etapa_1\n    etapa_2[\"02 · Missão Produzir inteligência<br/>financeira\"]\n    etapa_1 --> etapa_2\n    etapa_3[\"03 · Poder Sancionador Setores<br/>sem regulador próprio\"]\n    etapa_2 --> etapa_3\n    class inicio readableRoot;\n    class etapa_1,etapa_2,etapa_3 readableProcess;"
+    }
+  ]
+}
