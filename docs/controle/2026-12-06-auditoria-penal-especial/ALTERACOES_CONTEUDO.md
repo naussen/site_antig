@@ -23,5 +23,14 @@
 | lei-9-605-98-lei-de-crimes-ambientais | 02, 03, 04, 05 |
 | lei-9-613-98-lavagem-de-dinheiro | 01, 02, 03, 04, 05 |
 | lei-n-11-340-06-lei-maria-da-penha | 01, 02, 04, 05 |
+| decreto-lei-3-688-41-lei-das-contravencoes-penais-lcp | 01, 02 |
+| legislacao-penal-especial-lei-10-259-01-juizados-especiais-federais-jef | 01, 02, 04, 05 |
+| lei-10-357-01-controle-e-fiscalizacao-sobre-produtos-quimicos | 01, 03 |
+| lei-10-826-03-estatuto-do-desarmamento | 01, 02 |
+| lei-13-344-16-requisicao-de-dados-e-disponibilizacao-de-meios-tecnicos | 01, 02 |
+| lei-13-432-17-coleta-de-dados-e-informacoes-de-natureza-nao-criminal-para-assuntos-de-interesse-privado | 01, 04, 05 |
+| lei-5-553-68-documentos-de-identificacao-pessoal | 01, 03 |
+| lei-7-102-83-seguranca-de-estabelecimentos-financeiros | 07 |
+| lei-8-137-90-crimes-contra-a-ordem-tributaria | 01 |
 
 Os textos corrigidos trazem as referências legais. Consulte também o relatório da disciplina.

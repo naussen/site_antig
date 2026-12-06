@@ -1,6 +1,6 @@
 ## 2026-12-06 — Legislação Penal Especial
 
-- Preparadas correções em 50 seções de 21 tópicos, incluindo a EC nº 142/2026, execução penal, ECA, Lei Maria da Penha e Estatuto da Pessoa Idosa. Os 21 arquivos passaram na simulação de importação com preservação dos cartões e dos identificadores. A importação no site e a conferência editorial integral seguem pendentes.
+- Concluída a auditoria das 112 seções ativas de Legislação Penal Especial. Publicadas e reconciliadas correções em 69 seções, com preservação dos identificadores. Os 36 endereços do catálogo foram conferidos no site autenticado.
 
 ## 2026-12-06 — Contabilidade Pública
 

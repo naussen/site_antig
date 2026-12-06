@@ -1,0 +1,63 @@
+{
+  "topic_id": "lei-5-553-68-documentos-de-identificacao-pessoal",
+  "discipline": "Legislação Penal Especial",
+  "topic_title": "Lei 5.553/68 – Documentos de Identificação Pessoal",
+  "sections": [
+    {
+      "section_id": "lei-5-553-68-documentos-de-identificacao-pessoal-sec-01",
+      "content_unit_id": "b4f08d5f-9147-41eb-93a8-2dc3788bb7e2",
+      "stable_key": "regra-geral-de-proibicao",
+      "title": "Regra Geral de Proibição",
+      "content_markdown": "A Lei 5.553/68 apresenta uma estrutura simples, composta por apenas 5 artigos. O ponto central desta norma é a proibição da **retenção** de qualquer documento de identificação pessoal, regra que se aplica inclusive às fotocópias autenticadas.\n\nA regra geral estabelecida pela Lei 5.553/68 é a proibição da retenção de qualquer documento de identificação pessoal, inclusive quando apresentado por pública-forma ou fotocópia autenticada, por qualquer pessoa física ou jurídica, seja de direito público ou privado.\n\n### Exceções Permitidas pela Lei\n\nA retenção de documentos só é considerada lícita nas seguintes hipóteses:\n\n* **Realização de atos específicos:** O documento pode ser retido pelo prazo máximo de **até 5 dias** para a conclusão de um ato determinado.\n* **Ordem judicial:** Quando houver determinação expressa emitida por um juiz.\n* **Controle de acesso:** Para a entrada em edifícios ou recintos públicos ou particulares, sendo permitida apenas a retenção temporária para a anotação, no ato da entrada, dos dados necessários quando o documento for indispensável ao ingresso, com a **devolução imediata** do documento ao portador.",
+      "callouts": [
+        {
+          "text": "Para extrair os dados necessários a determinado ato, o prazo é de até 5 dias, com devolução em seguida. Além desse prazo, somente ordem judicial permite a retenção (art. 2º, § 1º). No controle de acesso, a devolução é imediata.",
+          "type": "warning",
+          "title": "Prazo Limite de Retenção"
+        },
+        {
+          "text": "No controle de acesso a edifícios, a retenção é estritamente temporária: serve apenas para anotar os dados e exige a devolução imediata do documento ao portador.",
+          "type": "info",
+          "title": "Controle de Acesso"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TD\n    A[\"Retenção de Documentos\"] --> B[\"Regra Geral: Proibido\"]\n    A --> C[\"Exceções Permitidas\"]\n    C --> D[\"Atos<br/>específicos<br/>Até<br/>5<br/>dias\"]\n    C --> E[\"Ordem judicial\"]\n    C --> F[\"Controle<br/>de<br/>acesso<br/>Devolução<br/>imediata\"]\n    class A readableRoot;\n    class B readableCritical;\n    class F readableProcess;\n    class C,D,E readableItem;"
+    },
+    {
+      "section_id": "lei-5-553-68-documentos-de-identificacao-pessoal-sec-02",
+      "content_unit_id": "e0854a55-1b41-410e-afa2-f89107c6e5fd",
+      "stable_key": "documentos-equiparados",
+      "title": "Documentos Equiparados",
+      "content_markdown": "Para os efeitos da Lei 5.553/68, além das carteiras de identidade tradicionais, são equiparados a documentos de identificação pessoal:\n\n* Carteira profissional\n* Certidão de nascimento\n* Certidão de casamento\n* Comprovante de quitação com o serviço militar\n* Título de eleitor\n* Comprovante de naturalização\n* Carteira de identidade de estrangeiro",
+      "callouts": [
+        {
+          "text": "A proteção legal estende-se a documentos de estado civil (certidões de nascimento e casamento) e de situação militar ou eleitoral, equiparando-os à carteira de identidade.",
+          "type": "info",
+          "title": "Abrangência da Proteção"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "lei-5-553-68-documentos-de-identificacao-pessoal-sec-03",
+      "content_unit_id": "8d4e3273-bfff-4f58-a940-c6de0bc189bd",
+      "stable_key": "penalidade",
+      "title": "Penalidade",
+      "content_markdown": "A retenção ilegal de qualquer documento de identificação pessoal configura uma **contravenção penal**.\n\nA punição prevista para essa conduta é:\n* Pena de **prisão simples**, com duração de **1 a 3 meses**, OU\n* Aplicação de **multa**.\n\n### Responsável pela retenção\n\nQuando a infração é praticada por preposto ou agente de pessoa jurídica, responde quem ordenou o ato. Se o executor desobedecer a ordens ou instruções expressas, responde ele próprio (art. 3º, parágrafo único).\n",
+      "callouts": [
+        {
+          "text": "A conduta de retenção ilegal de documentos não é classificada como crime, mas sim como contravenção penal, sujeita a prisão simples ou multa.",
+          "type": "warning",
+          "title": "Natureza da Infração"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TD\n    A[\"Retenção Ilegal\"] --> B[\"Contravenção Penal\"]\n    B --> C[\"Prisão<br/>Simples<br/>1<br/>a<br/>3<br/>meses\"]\n    B --> D[\"Multa\"]\n    class A readableRoot;\n    class B,C,D readableItem;"
+    }
+  ]
+}

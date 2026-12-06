@@ -1,0 +1,51 @@
+{
+  "topic_id": "lei-13-344-16-requisicao-de-dados-e-disponibilizacao-de-meios-tecnicos",
+  "discipline": "Legislação Penal Especial",
+  "topic_title": "Lei 13.344/16 – Requisição de Dados e Disponibilização de Meios Técnicos",
+  "sections": [
+    {
+      "section_id": "lei-13-344-16-requisicao-de-dados-e-disponibilizacao-de-meios-tecnicos-sec-01",
+      "content_unit_id": "4cb125be-00c5-4e4e-856d-e9e2c3d68ccf",
+      "stable_key": "requisicao-de-dados-e-informacoes-cadastrais",
+      "title": "Requisição de Dados e Informações Cadastrais",
+      "content_markdown": "O membro do Ministério Público ou o delegado de polícia possui a prerrogativa de requisitar dados e informações cadastrais tanto de vítimas quanto de suspeitos. Essa requisição pode ser direcionada a:\n\n* **Quaisquer órgãos do poder público**\n* **Quaisquer empresas privadas**\n\n### Hipóteses de Cabimento\nEssa medida é aplicável estritamente nas investigações dos seguintes crimes:\n\n* Sequestro e cárcere privado\n* Redução a condição análoga à de escravo\n* Tráfico de pessoas\n* Tráfico internacional de criança ou adolescente\n* Extorsão qualificada pela restrição da liberdade da vítima (sequestro relâmpago)\n* Extorsão mediante sequestro\n\n### Requisitos e Prazo da Requisição\nA requisição deve ser atendida no prazo de **24 horas** e precisa conter obrigatoriamente os seguintes elementos:\n\n* **Nome** da autoridade requisitante\n* **Número** do inquérito policial correspondente\n* **Identificação** da unidade de polícia judiciária que está conduzindo a investigação\n\n### Alcance da requisição cadastral\n\nO art. 13-A do CPP refere-se aos arts. 148, 149, 149-A, 158, § 3º, e 159 do CP e ao art. 239 do ECA. A requisição de dados cadastrais pode ser feita pelo Ministério Público ou pelo delegado sem autorização judicial prévia, sujeita a controle judicial posterior (ADI 5.642).\n",
+      "callouts": [
+        {
+          "text": "A requisição de dados e informações cadastrais deve ser atendida no prazo peremptório de 24 horas.",
+          "type": "warning",
+          "title": "Prazo de Atendimento"
+        },
+        {
+          "text": "Tanto o membro do Ministério Público quanto o delegado de polícia possuem atribuição para realizar a requisição direta de dados cadastrais.",
+          "type": "info",
+          "title": "Legitimidade Ativa"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TD\n    A[\"Requisição de Dados\"] --> B[\"Destinatários\"]\n    A --> C[\"Prazo: 24h\"]\n    B --> D[\"Órgãos Públicos\"]\n    B --> E[\"Empresas Privadas\"]\n    class A readableRoot;\n    class C readableImportant;\n    class B,D,E readableItem;"
+    },
+    {
+      "section_id": "lei-13-344-16-requisicao-de-dados-e-disponibilizacao-de-meios-tecnicos-sec-02",
+      "content_unit_id": "cc98113e-f5a6-4fb5-84ff-286eb6b778a2",
+      "stable_key": "disponibilizacao-de-meios-tecnicos",
+      "title": "Disponibilização de Meios Técnicos",
+      "content_markdown": "Quando necessário à prevenção e à repressão dos **crimes relacionados ao tráfico de pessoas**, o membro do Ministério Público ou o delegado de polícia pode requisitar, **mediante autorização judicial**, às prestadoras de telecomunicações ou telemática os meios técnicos de localização da vítima ou dos suspeitos do delito em curso (CPP, art. 13-B). A regra é autorização judicial; o § 4º prevê a hipótese excepcional de ausência de manifestação em 12 horas.\n\n> **Regra de Urgência:** Caso não ocorra manifestação judicial no prazo de **12 horas**, a autoridade competente requisitará diretamente às empresas de telecomunicação ou de transmissão de dados a disponibilização imediata dos meios técnicos necessários. O juiz deverá ser comunicado imediatamente sobre essa requisição direta.\n\n### Regras e Limitações Importantes\n\n* **Instauração do Inquérito:** O Inquérito Policial correspondente deve ser instaurado no prazo máximo de **72 horas**, contadas a partir do registro da ocorrência policial.\n* **Reserva de Jurisdição:** Essa medida **não permite** o acesso ao conteúdo das comunicações de qualquer natureza (como conversas ou mensagens), o qual permanece dependendo estritamente de prévia autorização judicial.\n* **Prazo de Fornecimento do Sinal:** O sinal de localização será fornecido pelo período máximo de **30 dias**, sendo permitida uma **única renovação** por igual período. Prazos superiores a este limite exigem autorização judicial.\n\n### Sinal e prazo adicional\n\nSinal compreende informações de cobertura, setor e intensidade de radiofrequência (art. 13-B, § 1º). O fornecimento pela telefonia móvel celular é de até **30 dias**, renovável uma vez por igual período. Período superior depende de ordem judicial.\n",
+      "callouts": [
+        {
+          "text": "A disponibilização de meios técnicos serve apenas para a localização (sinal). O acesso ao conteúdo das comunicações (conversas, mensagens) exige obrigatoriamente prévia autorização judicial.",
+          "type": "warning",
+          "title": "Reserva de Jurisdição e Conteúdo"
+        },
+        {
+          "text": "Se o juiz não se manifestar em até 12 horas, a autoridade requisitará o sinal diretamente às operadoras, comunicando o magistrado imediatamente.",
+          "type": "info",
+          "title": "Regra de Urgência (12 horas)"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TB\n    A[\"Localização por sinal no CPP\"] --> B[\"Regra: autorização judicial prévia\"]\n    B --> C[\"Sem manifestação em 12 horas: requisição com comunicação imediata ao juiz\"]\n    A --> D[\"Inquérito em até 72 horas do registro da ocorrência\"]\n    A --> E[\"30 dias, renováveis uma vez por igual período\"]\n    E --> F[\"Prazo superior: ordem judicial\"]\n"
+    }
+  ]
+}

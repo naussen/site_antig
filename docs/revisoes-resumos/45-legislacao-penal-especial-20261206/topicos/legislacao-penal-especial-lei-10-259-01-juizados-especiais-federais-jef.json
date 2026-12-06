@@ -1,0 +1,119 @@
+{
+  "topic_id": "legislacao-penal-especial-lei-10-259-01-juizados-especiais-federais-jef",
+  "discipline": "Legislação Penal Especial",
+  "topic_title": "Lei 10.259/01 – Juizados Especiais Federais (JEF)",
+  "sections": [
+    {
+      "section_id": "legislacao-penal-especial-lei-10-259-01-juizados-especiais-federais-jef-sec-01",
+      "content_unit_id": "adfa7c94-55a0-4a1e-811a-e766eaa4f713",
+      "stable_key": "partes-no-processo",
+      "title": "Partes no Processo",
+      "content_markdown": "No Juizado Especial Federal Cível, o polo ativo e o polo passivo são delimitados da seguinte forma:\n\n* **Autores (Polo Ativo):**\n  * Pessoas físicas;\n  * Microempresas (ME);\n  * Empresas de pequeno porte (EPP).\n* **Rés (Polo Passivo):**\n  * União;\n  * Autarquias Federais;\n  * Fundações Públicas Federais;\n  * Empresas Públicas Federais.\n\nNo JEF cível, o art. 10 admite representante designado por escrito, inclusive sem inscrição na OAB. No JEF criminal, exige-se defesa técnica por advogado ou defensor público (STF, ADI 3.168).",
+      "callouts": [
+        {
+          "text": "No JEF cível, o art. 10 admite representante designado por escrito, inclusive sem inscrição na OAB. No JEF criminal, exige-se defesa técnica por advogado ou defensor público (STF, ADI 3.168).",
+          "type": "info",
+          "title": "Representação por Escrito"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "legislacao-penal-especial-lei-10-259-01-juizados-especiais-federais-jef-sec-02",
+      "content_unit_id": "76867320-620f-4c51-9e1a-a9f0c4c604f6",
+      "stable_key": "competencia",
+      "title": "Competência",
+      "content_markdown": "A competência dos Juizados Especiais Federais divide-se entre as esferas criminal e cível.\n\n### Âmbito Criminal\nCompete ao JEF processar e julgar as infrações de menor potencial ofensivo (IMPO) que sejam de competência da Justiça Federal. \n* Devem ser respeitadas as regras de conexão e continência.\n* Devem ser observados os institutos da transação penal e da composição de danos civis.\n\n### Âmbito Cível\nCompete ao JEF processar, executar suas sentenças, conciliar e julgar as causas de competência da Justiça Federal cujo valor seja de até $60$ salários-mínimos (seja o valor total, parcelado ou não).\n\nNas localidades onde houver vara do Juizado Especial Federal instalada, a competência do JEF cível é absoluta.\n\n### Hipóteses de Exclusão da Competência (Não Compete ao JEF)\nO JEF **não** possui competência para processar e julgar:\n\n* Causas entre Estado estrangeiro ou órgão internacional e Município ou pessoa domiciliada no País;\n* Causas fundadas em tratado ou contrato da União com Estado estrangeiro ou organismo internacional;\n* Disputas sobre direitos indígenas;\n* Ações de mandado de segurança;\n* Ações de desapropriação;\n* Ações de divisão e demarcação;\n* Ações populares;\n* Execuções fiscais;\n* Ações por improbidade administrativa;\n* Demandas sobre direitos ou interesses difusos, coletivos ou individuais homogêneos;\n* Causas que envolvam bens **imóveis** da União, de suas autarquias e fundações públicas federais;\n* Ações que visem à anulação ou ao cancelamento de ato administrativo federal.\n  * *Exceções (podem ser julgadas no JEF):*\n    1. Atos administrativos de natureza **previdenciária**;\n    2. Atos de lançamento **fiscal**.\n* Impugnações contra pena de demissão imposta a servidores públicos civis ou contra sanções disciplinares aplicadas a militares.\n\n### Parcelas e reunião de processos\n\nNas obrigações vincendas, consideram-se **12 parcelas vincendas** para aferir a alçada, somadas às vencidas quando houver (art. 3º, § 2º, e Tema 1.030 do STJ). Na reunião por conexão ou continência perante o juízo comum ou o Tribunal do Júri, observam-se a composição dos danos civis e a transação penal (art. 2º, parágrafo único).\n",
+      "callouts": [
+        {
+          "text": "A competência do JEF cível é absoluta onde houver vara instalada. Contudo, atente-se para as exclusões: ações de mandado de segurança, ações populares, execuções fiscais e ações sobre imóveis da União estão terminantemente fora da competência do JEF.",
+          "type": "warning",
+          "title": "Competência Absoluta e Exclusões"
+        },
+        {
+          "text": "Embora o JEF não possa anular atos administrativos federais em regra, a lei abre exceção expressa para atos de natureza previdenciária e de lançamento fiscal.",
+          "type": "info",
+          "title": "Exceção da Anulação de Ato Administrativo"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TD\n    A[\"Competência JEF\"] --> B[\"Cível:<br/>Até<br/>60<br/>salários-mínimos\"]\n    A --> C[\"Criminal: IMPO Federais\"]\n    A --> D[\"Competência Absoluta no JEF Cível\"]\n    D --> D1[\"Onde houver vara instalada\"]\n    class A readableRoot;\n    class B,C,D,D1 readableItem;"
+    },
+    {
+      "section_id": "legislacao-penal-especial-lei-10-259-01-juizados-especiais-federais-jef-sec-03",
+      "content_unit_id": "a863cd9f-7e08-4c7d-89a2-0b97c9dca988",
+      "stable_key": "prazos-e-atos-processuais",
+      "title": "Prazos e Atos Processuais",
+      "content_markdown": "* **Citação para audiência de conciliação:** Deve ocorrer com antecedência mínima de **30 dias**.\n* **Prazos para a Fazenda Pública:** **Não haverá** prazo diferenciado para a prática de qualquer ato processual pelas pessoas jurídicas de direito público, inclusive para a interposição de recursos.",
+      "callouts": [
+        {
+          "text": "Diferente do rito comum do CPC, nos Juizados Especiais Federais a Fazenda Pública NÃO possui prazo diferenciado (em dobro) para recorrer ou praticar qualquer ato processual.",
+          "type": "warning",
+          "title": "Sem Prazo em Dobro para a Fazenda Pública"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TD\n    A[\"Prazos e Atos no JEF\"] --> B[\"Citação para Conciliação\"]\n    B --> B1[\"Mínimo<br/>de<br/>30<br/>dias<br/>de<br/>antecedência\"]\n    A --> C[\"Fazenda Pública\"]\n    C --> C1[\"Sem<br/>prazo<br/>diferenciado/em<br/>dobro\"]\n    class A readableRoot;\n    class C1 readableImportant;\n    class B,B1,C readableItem;"
+    },
+    {
+      "section_id": "legislacao-penal-especial-lei-10-259-01-juizados-especiais-federais-jef-sec-04",
+      "content_unit_id": "0768be44-7f6f-4de3-ba5f-168edbf7f8cc",
+      "stable_key": "documentos-e-provas",
+      "title": "Documentos e Provas",
+      "content_markdown": "### Apresentação de Documentos pela Entidade Pública\nA entidade pública ré tem o dever de fornecer ao Juizado a documentação de que disponha, necessária para o esclarecimento da causa. Essa apresentação deve ocorrer até a instalação da audiência de conciliação.\n\n### Danos Decorrentes de Ilícito Criminal\nPara a audiência de composição de danos resultantes de ilícito criminal, o representante da entidade pública que comparecer ao ato terá poderes expressos para transigir, acordar ou desistir.\n\n### Prova Pericial (Exame Técnico)\nA realização de prova pericial é **admitida** no âmbito dos Juizados Especiais Federais.\n* O Juiz nomeará um profissional habilitado para o encargo.\n* O perito deverá apresentar o laudo técnico até **5 dias antes da audiência**, independentemente de intimação das partes.\n\n### Exame técnico e prazo para quesitos\n\nO juiz nomeia pessoa habilitada quando o exame técnico for necessário à conciliação ou ao julgamento. Em ação previdenciária ou relativa à assistência social, as partes são intimadas para apresentar quesitos e indicar assistentes em **10 dias** (art. 12, § 2º).\n",
+      "callouts": [
+        {
+          "text": "O perito nomeado deve apresentar o laudo técnico até 5 dias antes da audiência, e isso ocorre de forma automática, independentemente de intimação das partes.",
+          "type": "info",
+          "title": "Prazo do Laudo Pericial"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TD\n    A[\"Provas no JEF\"] --> B[\"Documentos<br/>da<br/>Entidade<br/>Pública\"]\n    B --> B1[\"Até<br/>a<br/>instalação<br/>da<br/>conciliação\"]\n    A --> C[\"Prova Pericial\"]\n    C --> C1[\"Laudo<br/>até<br/>5<br/>dias<br/>antes<br/>da<br/>audiência\"]\n    class A readableRoot;\n    class B,B1,C,C1 readableItem;"
+    },
+    {
+      "section_id": "legislacao-penal-especial-lei-10-259-01-juizados-especiais-federais-jef-sec-05",
+      "content_unit_id": "5f8e0c66-6811-4b00-ad3a-99a0e1d5176c",
+      "stable_key": "procedimentos",
+      "title": "Procedimentos",
+      "content_markdown": "### Medidas Cautelares\nO Juiz poderá deferir medidas cautelares no curso do processo, de ofício ou mediante requerimento das partes, com o objetivo de evitar danos de difícil reparação.\n\n### Recursos e Reexame Necessário\n* **Regra de recorribilidade:** Salvo na hipótese de medidas cautelares, o recurso só será admitido contra a sentença definitiva.\n* **Reexame necessário:** Nas causas de competência dos Juizados Especiais Federais **não haverá** reexame necessário.\n\n### Uniformização de Interpretação de Lei Federal\nCabe pedido de uniformização quando houver divergência entre decisões sobre questões de **direito material** proferidas por Turmas Recursais na interpretação da lei.\n* Se a orientação adotada pela Turma de Uniformização contrariar súmula ou jurisprudência dominante do Superior Tribunal de Justiça (STJ), a parte interessada poderá provocar a manifestação do STJ para dirimir a divergência.\n\n### Apelação no JEF criminal\n\nA rejeição da denúncia ou queixa admite apelação conforme o art. 82 da Lei 9.099/1995, aplicado pelo art. 1º da Lei 10.259/2001.\n",
+      "callouts": [
+        {
+          "text": "Não existe a figura do reexame necessário (remessa ex officio) nas decisões proferidas no âmbito dos Juizados Especiais Federais, mesmo quando contrárias aos interesses da Fazenda Pública.",
+          "type": "warning",
+          "title": "Inexistência de Reexame Necessário"
+        },
+        {
+          "text": "O pedido de uniformização de interpretação de lei federal é restrito a divergências sobre questões de direito material.",
+          "type": "info",
+          "title": "Cabimento do Pedido de Uniformização"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    },
+    {
+      "section_id": "legislacao-penal-especial-lei-10-259-01-juizados-especiais-federais-jef-sec-06",
+      "content_unit_id": "319ccebf-9210-4278-8286-fae7044398a1",
+      "stable_key": "outros-topicos-relevantes",
+      "title": "Outros Tópicos Relevantes",
+      "content_markdown": "### Aplicação Subsidiária da Lei 9.099/95\nAos Juizados Especiais Cíveis e Criminais da Justiça Federal aplica-se, subsidiariamente (no que não for conflitante), o disposto na Lei nº 9.099/95.\n\n### Coordenação dos Juizados\nOs Juizados Especiais Federais serão coordenados por um Juiz do respectivo Tribunal Regional Federal (TRF), escolhido por seus pares, para um mandato de **2 anos**.\n\n### Entendimento Sumulado do STJ\n* **Súmula 203/STJ:** Não cabe recurso especial contra decisão proferida por órgão de segundo grau dos Juizados Especiais.\n* **Súmula 376/STJ:** Compete à turma recursal processar e julgar o mandado de segurança contra ato de juizado especial.\n* **Súmula 428/STJ:** Compete ao Tribunal Regional Federal decidir os conflitos de competência entre juizado especial federal e juízo federal da mesma seção judiciária.",
+      "callouts": [
+        {
+          "text": "Conforme a Súmula 203 do STJ, não cabe Recurso Especial contra decisões de Turmas Recursais dos Juizados Especiais, pois estas não se equiparam a 'Tribunais' para fins do permissivo constitucional.",
+          "type": "warning",
+          "title": "Inadmissibilidade de Recurso Especial"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": ""
+    }
+  ]
+}
