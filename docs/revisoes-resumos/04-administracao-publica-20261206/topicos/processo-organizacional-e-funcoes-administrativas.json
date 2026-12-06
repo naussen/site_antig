@@ -1,0 +1,52 @@
+{
+  "topic_id": "processo-organizacional-e-funcoes-administrativas",
+  "discipline": "Administração Pública",
+  "topic_title": "Processo Organizacional e Funções Administrativas",
+  "sections": [
+    {
+      "section_id": "processo-organizacional-e-funcoes-administrativas-sec-01",
+      "content_unit_id": "0525655d-7766-4805-979e-a5661f570340",
+      "stable_key": "evolucao-das-funcoes-administrativas-fayol",
+      "title": "Evolução das Funções Administrativas: Fayol",
+      "content_markdown": "O processo organizacional é composto por funções administrativas essenciais que atuam de forma integrada para que a instituição alcance seus objetivos. Segundo a perspectiva de Idalberto Chiavenato, esse processo apresenta características fundamentais em sua dinâmica:\n\n* **Cíclico e repetitivo:** Apresenta caráter permanente e contínuo. A cada novo ciclo realizado, o processo passa por aprimoramentos.\n* **Sistêmico:** Não deve ser analisado de maneira fragmentada. Cada função precisa ser compreendida como parte de um todo integrado.\n* **Interativo:** As funções influenciam-se mutuamente. Embora siga uma sequência lógica, o processo não é rigidamente estático, permitindo correções e melhorias constantes.\n\n> **Exemplo Prático:** O gestor define as metas e estratégias (**planejamento**), estrutura e distribui os recursos necessários (**organização**), lidera e orienta a equipe na execução (**direção**) e monitora os resultados para garantir que os objetivos traçados sejam alcançados (**controle**).\n\nA teoria clássica de Henri Fayol estabeleceu originalmente cinco funções básicas para o administrador, conhecidas pela sigla **POC3** (Previsão, Organização, Comando, Coordenação e Controle).",
+      "callouts": [
+        {
+          "text": "O processo administrativo é cíclico, sistêmico e interativo, o que significa que as funções não ocorrem de forma isolada ou estática, mas influenciam-se mutuamente em um fluxo contínuo.",
+          "type": "info",
+          "title": "Características do Processo Organizacional"
+        }
+      ],
+      "mnemonics": [
+        {
+          "key": "POC3",
+          "meaning": "Previsão, Organização, Comando, Coordenação, Controle",
+          "description": "As cinco funções básicas do administrador segundo a Teoria Clássica de Henri Fayol."
+        }
+      ],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart LR\n    A[\"Fayol\"] --> B[\"Previsão\"]\n    B --> C[\"Organização\"]\n    C --> D[\"Comando\"]\n    D --> E[\"Coordenação\"]\n    E --> F[\"Controle\"]"
+    },
+    {
+      "section_id": "processo-organizacional-e-funcoes-administrativas-sec-02",
+      "content_unit_id": "18aea93f-dfdd-41f2-ba89-219ad08a14ba",
+      "stable_key": "detalhamento-das-funcoes-administrativas-modernas",
+      "title": "Detalhamento das Funções Administrativas Modernas",
+      "content_markdown": "As funções administrativas atuais formam um ciclo integrado:\n\n| Função | Natureza predominante | Características principais |\n| :--- | :--- | :--- |\n| **Planejamento** | Impessoal | Define objetivos, metas, missão, atividades, recursos e meios de acompanhamento. |\n| **Organização** | Impessoal | Designa atividades, aloca recursos, distribui trabalho e atribui responsabilidades. |\n| **Direção** | Interpessoal | Comunica, lidera, motiva, orienta e coordena pessoas na execução. |\n| **Controle e avaliação** | Impessoal | Estabelece padrões, observa o desempenho, compara o realizado com o planejado e corrige desvios. |\n\nEm gestão, delegação é atribuir a outro a execução de atividade ou o exercício de autoridade. Na Administração Pública federal, a delegação pode alcançar outros órgãos ou titulares, mesmo sem subordinação hierárquica, observados os limites legais. **Descentralização**, em sentido organizacional, distribui autoridade decisória por níveis ou unidades; no Direito Administrativo, o termo também possui acepção jurídica própria e não se limita a “cargos e departamentos”.\n\nO controle administrativo é prospectivo quando produz aprendizado e correções para os ciclos seguintes. Não se confunde com avaliação de desempenho individual.\n\n[Lei nº 9.784/1999](https://www.planalto.gov.br/ccivil_03/leis/l9784.htm) · [Decreto-Lei nº 200/1967](https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm)",
+      "callouts": [
+        {
+          "text": "Não confunda Controle e Avaliação (processo global focado no desempenho e nos resultados da organização como um todo) com Avaliação de Desempenho (ferramenta de gestão de pessoas voltada para a apreciação sistemática do comportamento, competências, metas individuais e potencial de cada colaborador).",
+          "type": "warning",
+          "title": "Diferença entre Controle Organizacional e Avaliação de Desempenho"
+        },
+        {
+          "text": "Em gestão, a descentralização distribui autoridade decisória entre unidades ou níveis. No Direito Administrativo federal, a delegação pode envolver órgãos ou titulares sem subordinação, conforme os arts. 11 a 14 da Lei nº 9.784/1999.",
+          "type": "info",
+          "title": "Delegação vs. Descentralização"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TD\n    A[\"Etapas do Controle\"]\n    A --> B[\"1. Estabelecer Padrões\"]\n    B --> C[\"2. Observar Desempenho\"]\n    C --> D[\"3. Comparar Real x Padrão\"]\n    D --> E[\"4. Adotar Ação Corretiva\"]\n    E --> B\n    class A readableRoot;\n    class B,C,D,E readableItem;"
+    }
+  ]
+}

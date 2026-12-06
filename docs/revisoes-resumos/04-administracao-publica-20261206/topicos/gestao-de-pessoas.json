@@ -1,0 +1,85 @@
+{
+  "topic_id": "gestao-de-pessoas",
+  "discipline": "Administração Pública",
+  "topic_title": "Gestão de Pessoas",
+  "sections": [
+    {
+      "section_id": "gestao-de-pessoas-sec-01",
+      "content_unit_id": "bcd51c05-79dc-487a-9f5a-a84cdb453be1",
+      "stable_key": "avaliacao-de-desempenho",
+      "title": "Avaliação de Desempenho",
+      "content_markdown": "A avaliação de desempenho é um processo sistemático de análise da contribuição e do desempenho de cada empregado em relação a critérios definidos pela organização. Pode apoiar a identificação de pontos fortes e de aspectos a desenvolver.\n\nA gestão do desempenho pode considerar, entre outras, duas dimensões:\n* **Comportamentos:** ações e competências observadas no trabalho; podem ser avaliadas por indicadores qualitativos ou quantitativos, conforme critérios explícitos.\n* **Resultados:** entregas e efeitos relacionados ao trabalho; podem ser avaliados por indicadores quantitativos ou qualitativos, conforme os objetivos e critérios aplicáveis.\n\n### Objetivos da Avaliação de Desempenho\n* Subsidiar decisões sobre remuneração, desenvolvimento, movimentação ou desligamento, conforme o vínculo e as normas aplicáveis; no serviço público, os efeitos dependem do regime jurídico. Para servidor estável, a perda do cargo por avaliação periódica depende dos requisitos do art. 41, § 1º, III, da Constituição;\n* Fornecer subsídios para o planejamento e a execução de processos de treinamento e desenvolvimento;\n* Oferecer *feedback* ao funcionário, orientando-o sobre aspectos a desenvolver;\n* Apoiar a tomada de decisão por parte dos gestores.",
+      "callouts": [
+        {
+          "text": "Comportamentos e resultados são dimensões complementares que podem compor a avaliação de desempenho. A seleção e o peso dos critérios dependem do cargo, dos objetivos e do modelo adotado; indicadores qualitativos e quantitativos não se limitam necessariamente a uma única dimensão.",
+          "type": "info",
+          "title": "Foco da Gestão de Desempenho"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TD\n    A[\"Gestão do Desempenho\"] --> B[\"Comportamentos<br/>Ações e competências<br/>critérios explícitos\"]\n    A --> C[\"Resultados<br/>Entregas e efeitos<br/>critérios explícitos\"]\n    B --> D[\"Indicadores podem ser<br/>qualitativos ou quantitativos\"]\n    C --> D\n    class A readableRoot;\n    class B,C,D readableItem;"
+    },
+    {
+      "section_id": "gestao-de-pessoas-sec-02",
+      "content_unit_id": "bcab26b3-1a26-41cb-b088-969feb22c4f9",
+      "stable_key": "responsaveis-pela-avaliacao",
+      "title": "Responsáveis pela Avaliação",
+      "content_markdown": "A avaliação de desempenho pode ser realizada por diferentes agentes ou combinar fontes, conforme o cargo, os objetivos e o desenho adotado:\n\n* **Autoavaliação:** o próprio funcionário analisa seu desempenho com base em critérios definidos. A comparação com evidências e critérios explícitos pode apoiar a consistência, mas não elimina a subjetividade.\n* **Gerente:** o gerente pode avaliar o desempenho do empregado; a participação da equipe de Recursos Humanos (RH) varia conforme a organização.\n* **Equipe de trabalho:** membros do grupo podem realizar avaliações recíprocas, quando previsto no modelo.\n* **Comissão de avaliação:** grupo de pessoas pode avaliar segundo critérios comuns. A composição pode favorecer a uniformidade, mas seus efeitos sobre consistência, custo e tempo dependem do desenho e do contexto.\n* **Avaliação de baixo para cima:** subordinados avaliam aspectos do trabalho de seus superiores, quando o modelo prevê essa fonte. A frequência de uso depende da organização e não é presumida aqui.\n* **Avaliação 360 graus:** combina fontes selecionadas — por exemplo, chefia, pares, autoavaliação e, conforme o modelo, subordinados. Clientes ou usuários podem ser consultados quando pertinente. A pluralidade pode ampliar perspectivas, mas não garante redução de vieses, inclusive do efeito Halo.",
+      "callouts": [
+        {
+          "text": "A avaliação por comissão pode favorecer critérios comuns. Sua padronização efetiva, bem como o custo e o tempo necessários, depende da composição, dos procedimentos e do contexto organizacional.",
+          "type": "warning",
+          "title": "Desvantagens da Comissão de Avaliação"
+        },
+        {
+          "text": "A avaliação 360 graus pode combinar fontes selecionadas, como chefia, pares, autoavaliação e, conforme o desenho, subordinados. A inclusão de clientes depende da finalidade e do modelo; múltiplas fontes ampliam perspectivas, mas não eliminam automaticamente a subjetividade ou o efeito Halo.",
+          "type": "info",
+          "title": "Avaliação 360 Graus"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TB\n    inicio[\"Avaliação 360 Graus\"]\n    inicio --> superiores[\"Chefias, se selecionadas\"]\n    inicio --> pares[\"Pares, se selecionados\"]\n    inicio --> auto[\"Autoavaliação, se prevista\"]\n    inicio --> subordinados[\"Subordinados, se selecionados\"]\n    inicio --> usuarios[\"Clientes/usuários, se pertinente\"]\n    class inicio readableRoot;\n    class superiores,pares,auto,subordinados,usuarios readableItem;"
+    },
+    {
+      "section_id": "gestao-de-pessoas-sec-03",
+      "content_unit_id": "dfb2d250-5678-4eb0-9ff0-5ad740dc0a44",
+      "stable_key": "metodos-de-avaliacao-do-desempenho",
+      "title": "Métodos de Avaliação do Desempenho",
+      "content_markdown": "* **Método das Escalas Gráficas:** utiliza fatores previamente definidos e atribui notas ou conceitos (por exemplo, de 1 a 5 ou de “péssimo” a “excelente”). A clareza dos fatores e das âncoras influencia a consistência; o método não é necessariamente subjetivo nem imune a vieses como o efeito Halo.\n* **Escolha Forçada:** o avaliador escolhe entre frases predefinidas em blocos aquela que melhor descreve o desempenho. O formato pode reduzir algumas avaliações livres, mas não elimina a subjetividade ou outros vieses.\n* **Incidentes Críticos:** baseia-se na observação e no registro de comportamentos relevantes, positivos ou negativos, durante o período avaliado.\n* **Listas de Verificação (*checklists*):** apresentam afirmações ou comportamentos para verificação. A forma de registro e pontuação varia conforme o instrumento; não é necessariamente uma escala gráfica simplificada.\n* **Comparação de Pares (ou Comparação Binária):** compara os empregados dois a dois segundo critérios definidos. É um procedimento comparativo específico; outros métodos comparativos podem ter desenhos distintos.",
+      "callouts": [
+        {
+          "text": "Nas escalas gráficas, a clareza dos fatores e das âncoras e a forma de aplicação influenciam a consistência. Como em outros métodos, o desenho inadequado ou a aplicação enviesada pode afetar os resultados, inclusive por efeito Halo.",
+          "type": "warning",
+          "title": "Escalas Gráficas e Subjetividade"
+        },
+        {
+          "text": "Na escolha forçada, o avaliador seleciona entre frases predefinidas. O formato busca estruturar a comparação entre alternativas e pode reduzir algumas avaliações livres, mas não garante neutralidade nem elimina vieses.",
+          "type": "info",
+          "title": "Objetivo da Escolha Forçada"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TB\n    inicio[\"Métodos de Avaliação\"]\n    inicio --> escala[\"Escalas Gráficas<br/>Fatores e âncoras\"]\n    inicio --> escolha[\"Escolha Forçada<br/>Frases predefinidas\"]\n    inicio --> incidentes[\"Incidentes Críticos<br/>Registros de comportamentos\"]\n    inicio --> checklist[\"Lista de Verificação<br/>Afirmações a verificar\"]\n    inicio --> pares[\"Comparação de Pares<br/>Empregados dois a dois\"]\n    class inicio readableRoot;\n    class escala,escolha,incidentes,checklist,pares readableItem;"
+    },
+    {
+      "section_id": "gestao-de-pessoas-sec-04",
+      "content_unit_id": "aaf29b7b-2a2c-40a4-b9bf-664cc82a5437",
+      "stable_key": "problemas-e-erros-na-avaliacao-de-desempenho",
+      "title": "Problemas e Erros na Avaliação de Desempenho",
+      "content_markdown": "Os principais desvios e erros cometidos pelos avaliadores durante o processo de avaliação de desempenho são:\n\n* **Efeito Halo:** ocorre quando o avaliador generaliza um único aspecto do desempenho do funcionário — seja ele positivo ou negativo — e o estende para todos os demais quesitos avaliados.\n* **Tendência Central:** caracteriza-se pela postura do avaliador em evitar a atribuição de notas ou conceitos extremos, mantendo todas as avaliações em uma faixa média ou neutra.\n* **Recenticidade:** acontece quando o avaliador considera de forma desproporcional apenas os acontecimentos mais recentes do período de avaliação, desconsiderando o histórico completo do colaborador.\n* **Leniência ou Excesso de Rigor:** manifesta-se quando o avaliador adota uma postura excessivamente benevolente (leniência) ou excessivamente severa (rigor) ao julgar o desempenho dos colaboradores.\n* **Projeção:** ocorre quando o avaliador projeta no avaliado características, qualidades ou defeitos que, na realidade, pertencem ao próprio avaliador.",
+      "callouts": [
+        {
+          "text": "Não confunda: o Efeito Halo é a generalização de um único aspecto (positivo ou negativo) para toda a avaliação, enquanto a Recenticidade é o foco desproporcional nos fatos mais recentes do período avaliado.",
+          "type": "warning",
+          "title": "Efeito Halo vs. Recenticidade"
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TD\n    A[\"Erros de avaliação\"] --> B[\"Efeito halo\"]\n    A --> C[\"Tendência central\"]\n    A --> D[\"Recenticidade\"]\n    A --> E[\"Leniência ou rigor\"]\n    A --> F[\"Projeção\"]"
+    }
+  ]
+}
