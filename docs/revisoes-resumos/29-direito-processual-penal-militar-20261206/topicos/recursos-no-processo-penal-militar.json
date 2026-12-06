@@ -1,0 +1,92 @@
+{
+  "topic_id": "recursos-no-processo-penal-militar",
+  "discipline": "Direito Processual Penal Militar",
+  "topic_title": "Recursos no Processo Penal Militar (CPPM)",
+  "sections": [
+    {
+      "title": "Reconhecimento e efeitos das nulidades",
+      "content_markdown": "### Prejuízo e interesse\nO art. 499 exige prejuízo para acusação ou defesa. Pelo art. 502, o ato que não influenciou a apuração dos fatos ou a decisão não é anulado. A parte não pode alegar vício a que deu causa ou para o qual concorreu, nem formalidade que só interesse à parte contrária (art. 501).\n\n### Hipóteses e momento\nO art. 500 inclui vícios de competência, impedimento, suspeição e suborno do juiz, falta de termos ou formalidades essenciais e outras hipóteses enumeradas. O art. 504 disciplina o momento da arguição, inclusive o das nulidades ocorridas após a instrução e durante o julgamento. O silêncio sana formalidade de exclusivo interesse da parte nas condições do art. 505.\n\n### Saneamento e alcance\nO comparecimento antes de consumado o ato pode sanar falta ou nulidade da comunicação processual. Se o vício puder prejudicar direito da parte, o juiz deve suspender ou adiar o ato (art. 503). Vícios não sanados levam à renovação ou retificação. A decisão deve identificar os atos subsequentes abrangidos (art. 506). A incompetência anula somente os atos decisórios e leva à remessa ao juízo competente (art. 508). A regra do art. 509 sobre voto decisivo refere-se à sentença do Conselho de Justiça.\n\n[CPPM compilado](https://www.planalto.gov.br/ccivil_03/decreto-lei/del1002compilado.htm).",
+      "callouts": [
+        {
+          "type": "warning",
+          "title": "Ponto de prova",
+          "text": "A nulidade não se estende automaticamente a todo o processo. Verifique o prejuízo e os atos alcançados pela decisão."
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "",
+      "section_id": "recursos-no-processo-penal-militar-sec-01",
+      "content_unit_id": "4dff0451-5af2-5825-b5e5-fd9406401e04",
+      "stable_key": "recursos-no-processo-penal-militar-sec-01"
+    },
+    {
+      "title": "Regras gerais dos recursos",
+      "content_markdown": "O Ministério Público, o réu e seu procurador ou defensor podem recorrer nas hipóteses legais (art. 511). É necessário interesse na modificação ou reforma da decisão (art. 511, parágrafo único). O Ministério Público não pode desistir de recurso interposto (art. 512).\n\nSalvo má-fé, o erro na escolha do recurso pode ser corrigido mediante processamento pelo rito adequado (art. 514). A decisão favorável a um dos réus aproveita aos demais quando fundada em motivo que não seja exclusivamente pessoal (art. 515).\n\nAs regras do CPPM aqui expostas têm como referência a Justiça Militar da União. Para a Justiça Militar estadual, o art. 6º ressalva a disciplina dos recursos, da organização judiciária e da execução da sentença.\n\n[CPPM compilado](https://www.planalto.gov.br/ccivil_03/decreto-lei/del1002compilado.htm).",
+      "callouts": [
+        {
+          "type": "warning",
+          "title": "Ponto de prova",
+          "text": "O efeito favorável a corréus depende de fundamento comum. A fungibilidade não elimina os demais requisitos do recurso."
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "",
+      "section_id": "recursos-no-processo-penal-militar-sec-02",
+      "content_unit_id": "21bd9364-e608-5aae-b900-6c4ec8906ab5",
+      "stable_key": "recursos-no-processo-penal-militar-sec-02"
+    },
+    {
+      "title": "Recurso em sentido estrito e apelação",
+      "content_markdown": "| Via | Cabimento | Prazo de interposição |\n| --- | --- | --- |\n| Recurso em sentido estrito | Decisões enumeradas no art. 516, como a rejeição da denúncia e hipóteses de incompetência e cautelares. | **3 dias**, nos termos do art. 518. |\n| Apelação | Sentença definitiva condenatória ou absolutória e decisão definitiva ou com força de definitiva fora das hipóteses do recurso em sentido estrito (art. 526). | **5 dias**, nos termos do art. 529. |\n\n### Tramitação\nNo recurso em sentido estrito há razões e resposta, de **5 dias** para cada parte e juízo de retratação em **5 dias** (arts. 519 e 520). Na apelação, apelante e apelado têm vista sucessiva de **10 dias** cada para razões. O assistente dispõe de **3 dias** após o Ministério Público para arrazoar, e o prazo é comum quando houver mais de um apelante ou apelado (art. 531).\n\nO texto histórico do art. 527 contém exigência de prisão para apelar com ressalvas. A Súmula 347 do STJ enuncia que o conhecimento da apelação independe da prisão. Para o processo militar, cumpre distinguir o texto específico do CPPM da orientação sumulada e da necessidade de fundamentação própria para eventual prisão cautelar.\n\n[CPPM compilado](https://www.planalto.gov.br/ccivil_03/decreto-lei/del1002compilado.htm). [STJ, Súmula 347](https://scon.stj.jus.br/SCON/sumstj/toc.jsp?livre=%40num%3D347).",
+      "callouts": [
+        {
+          "type": "warning",
+          "title": "Ponto de prova",
+          "text": "Quando cabe apelação, o CPPM afasta o recurso em sentido estrito até para impugnar apenas parte da decisão (art. 526, parágrafo único)."
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "flowchart TB\n    A[\"Decisão de primeira instância\"] --> B[\"Hipótese do art. 516\"]\n    A --> C[\"Sentença ou decisão do art. 526\"]\n    B --> D[\"Recurso em sentido estrito: 3 dias\"]\n    C --> E[\"Apelação: 5 dias\"]\n    E --> F[\"Razões sucessivas: 10 dias para cada parte\"]",
+      "section_id": "recursos-no-processo-penal-militar-sec-03",
+      "content_unit_id": "94443aa5-446d-565f-88a4-dbd122563813",
+      "stable_key": "recursos-no-processo-penal-militar-sec-03"
+    },
+    {
+      "title": "Embargos no Superior Tribunal Militar",
+      "content_markdown": "O art. 538 distingue embargos de nulidade, infringentes do julgado e de declaração. O art. 540 estabelece **5 dias** no CPPM. No Superior Tribunal Militar, a 6ª edição do Regimento Interno, compilada em 2026, detalha o cabimento e o rito.\n\n- Nulidade e infringentes. Nos casos não unânimes do art. 124, I, o recurso limita-se ao ponto divergente. O inciso II também trata de certas decisões definitivas, ou com força de definitivas, em ação penal originária e em representação ligada ao oficialato. O prazo é de **5 dias** da intimação eletrônica (art. 125).\n- Declaração. Serve para esclarecer ambiguidade, obscuridade, contradição ou omissão, mediante petição eletrônica em **5 dias** (art. 130). O art. 132 prevê interrupção dos demais prazos e disciplina suspensão para os embargos manifestamente protelatórios.\n\n[CPPM compilado](https://www.planalto.gov.br/ccivil_03/decreto-lei/del1002compilado.htm). [Regimento Interno do STM, arts. 124 a 132](https://dspace.stm.jus.br/handle/123456789/204707?show=full).",
+      "callouts": [
+        {
+          "type": "warning",
+          "title": "Ponto de prova",
+          "text": "Separe o cabimento de cada espécie de embargo. A coincidência do prazo não torna os recursos intercambiáveis."
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "",
+      "section_id": "recursos-no-processo-penal-militar-sec-04",
+      "content_unit_id": "30e49daa-57ee-5743-92a1-45f4fed93317",
+      "stable_key": "recursos-no-processo-penal-militar-sec-04"
+    },
+    {
+      "title": "Revisão criminal militar",
+      "content_markdown": "A revisão criminal incide sobre processo findo. Os arts. 550 e 551 contemplam condenação contrária à evidência dos autos, prova em que se fundou a decisão comprovadamente falsa e prova nova que invalide a condenação ou sustente a redução da pena.\n\nPode ser requerida a qualquer tempo. A repetição exige prova nova ou fundamento novo (art. 552). São legitimados o condenado ou procurador e, após o falecimento, cônjuge, ascendente, descendente ou irmão (art. 553). Na Justiça Militar da União, o STM julga a revisão (art. 554).\n\nReconhecido o pedido, o tribunal pode modificar a classificação, absolver, alterar a pena ou anular o processo. A pena da sentença revista não pode ser agravada (art. 558).\n\n[CPPM compilado](https://www.planalto.gov.br/ccivil_03/decreto-lei/del1002compilado.htm).",
+      "callouts": [
+        {
+          "type": "warning",
+          "title": "Ponto de prova",
+          "text": "Revisão criminal pressupõe processo findo. Confirme as hipóteses do art. 551 antes de usar a regra de inexistência de prazo."
+        }
+      ],
+      "mnemonics": [],
+      "flashcards": [],
+      "mermaid_mindmap": "",
+      "section_id": "recursos-no-processo-penal-militar-sec-05",
+      "content_unit_id": "2c2b9ac3-8666-5282-86bc-d6fdf3a0d861",
+      "stable_key": "recursos-no-processo-penal-militar-sec-05"
+    }
+  ]
+}

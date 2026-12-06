@@ -1,3 +1,7 @@
+## 2026-12-06 — Direito Processual Penal Militar
+
+- Revisado o resumo de origem e publicados os quatro módulos com 27 seções sobre IPM, competência, ação penal, cautelares e recursos. O catálogo e o leitor autenticado foram conferidos.
+
 ## 2026-12-06 — Direito Penal Militar
 
 - Revisado o resumo de origem contra o Código Penal Militar vigente. Primeira publicação dos quatro tópicos da disciplina com 34 seções, conferidas no catálogo e no leitor autenticado.
