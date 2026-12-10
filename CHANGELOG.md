@@ -1,5 +1,9 @@
 ## 2026-12-06 — Direito Processual Penal Militar
 
+## 2026-12-09
+
+- PRO Legis: migração 055 protege a importação de rascunhos e restaura revisão e publicação humanas com MFA e auditoria.
+
 - Revisado o resumo de origem e publicados os quatro módulos com 27 seções sobre IPM, competência, ação penal, cautelares e recursos. O catálogo e o leitor autenticado foram conferidos.
 
 ## 2026-12-06 — Direito Penal Militar
