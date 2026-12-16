@@ -1,3 +1,5 @@
-npm.cmd run content -- import-batch `
-  C Divisoroutputdireito-tributario-divididomodules `
-  --apply
+Abra o terminal na pasta do site e informe a pasta que contém os JSONs.
+
+npm run content -- import-batch "../site_conteudo/4json_importar/NOME_DA_DISCIPLINA" --dry-run
+
+Consulte docs/ADMINISTRACAO_CONTEUDO.md para revisar o relatório e publicar.

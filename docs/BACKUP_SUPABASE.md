@@ -4,7 +4,7 @@
 
 O procedimento deriva automaticamente das migrations todas as tabelas do schema `public`, exporta o detalhe de cada usuário e suas identidades acessíveis pela Auth Admin API, buckets, objetos do Storage e as migrations versionadas. O pacote é um TAR criptografado com AES-256-GCM. A chave aleatória é protegida pelo DPAPI do usuário Windows que executou o backup.
 
-O destino padrão é `C:\PRO\backups\pro-resumos`, fora do repositório e fora do Supabase. A retenção padrão é de 30 dias.
+O destino padrão é a pasta `backups/pro-resumos` ao lado da pasta do repositório. Use `--output` no backup manual ou `-OutputDirectory` no agendamento para indicar outro destino. A retenção padrão é de 30 dias.
 
 Limitações importantes:
 
@@ -20,7 +20,6 @@ O teste `test:backup` compara o inventário com as migrations. Uma tabela nova n
 ## Execução manual
 
 ```powershell
-cd C:\PRO\site
 npm run backup:supabase
 ```
 
@@ -33,10 +32,10 @@ PRO_BACKUP_OFFSITE_DIRECTORY=<unidade externa ou diretório sincronizado>
 
 Quando `PRO_BACKUP_OFFSITE_DIRECTORY` estiver configurado, o backup recusa a cópia se não houver chave portátil. A cópia é feita por arquivo temporário, conferida por SHA-256 e somente então renomeada no destino.
 
-No Windows, prefira o configurador interativo. Ele não imprime a frase, guarda somente uma cópia protegida pelo DPAPI do usuário atual e reinstala a tarefa agendada com o destino off-site:
+No Windows, execute o configurador interativo na raiz do clone e informe a pasta externa existente. Ele não imprime a frase, guarda somente uma cópia protegida pelo DPAPI do usuário atual e reinstala a tarefa agendada com o destino off-site:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File .\scripts\configure-supabase-backup-offsite.ps1
+& .\scripts\configure-supabase-backup-offsite.ps1 -OffsiteDirectory "D:\Backup externo\PRO Resumos"
 ```
 
 A frase ainda deve ser registrada pelo responsável em um gerenciador de senhas ou suporte físico separado. O arquivo DPAPI local não substitui esse registro, pois depende do mesmo usuário e computador.
@@ -46,7 +45,7 @@ O comando lê `NEXT_PUBLIC_SUPABASE_URL` e `SUPABASE_SERVICE_ROLE_KEY` de `.env.
 Para verificar e ensaiar a extração de um backup:
 
 ```powershell
-npm run backup:verify -- --backup "C:\PRO\backups\pro-resumos\ARQUIVO.probackup"
+npm run backup:verify -- --backup "../backups/pro-resumos\ARQUIVO.probackup"
 ```
 
 O arquivo `.probackup.key.dpapi` correspondente deve estar ao lado do backup. A verificação falha se a autenticação AES-GCM, qualquer hash ou qualquer contagem divergir.
@@ -63,7 +62,7 @@ O comando abaixo é destrutivo somente para o projeto Supabase local confirmado.
 
 ```powershell
 supabase start -x studio,imgproxy,edge-runtime,logflare,vector
-npm run backup:restore:local -- --backup "C:\PRO\backups\pro-resumos\ARQUIVO.probackup" --db-container supabase_db_site --confirm-local-project site
+npm run backup:restore:local -- --backup "../backups/pro-resumos\ARQUIVO.probackup" --db-container supabase_db_site --confirm-local-project site
 ```
 
 O ensaio confere hashes do pacote, contagens de todas as tabelas, usuários, identidades, buckets e objetos, valida todas as chaves estrangeiras e executa o gate RLS para assinante, usuário sem assinatura e administrador em AAL1/AAL2. O teste não comprova o login Google ponta a ponta, porque segredo OAuth, configuração do provedor e fatores TOTP não fazem parte do backup lógico.
@@ -73,10 +72,10 @@ O ensaio confere hashes do pacote, contagens de todas as tabelas, usuários, ide
 Execute uma vez, com o usuário Windows que manterá a chave DPAPI:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File .\scripts\install-supabase-backup-task.ps1
+& .\scripts\install-supabase-backup-task.ps1
 ```
 
-A tarefa roda diariamente às 03:30 e tenta recuperar execuções perdidas quando o computador voltar a ficar disponível. Ela depende de o computador estar ligado, do repositório permanecer em `C:\PRO\site` e de `.env.local` continuar válido.
+A tarefa roda diariamente às 03:30 e grava os caminhos do clone no momento da instalação. Depois de mover o projeto, reinstale a tarefa a partir do novo clone com o mesmo nome e os mesmos destinos usados antes. Se o backup externo já estiver configurado para o mesmo usuário Windows e PC, execute o configurador com `-UseExistingSecret` e informe também o caminho original em `-RecoverySecretFile`. Use um caminho disponível para o usuário da tarefa quando ela rodar.
 
 ## Recuperação de desastre
 

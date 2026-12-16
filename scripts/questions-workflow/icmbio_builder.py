@@ -4,6 +4,8 @@
 from __future__ import annotations
 
 import fitz
+
+from campaign_paths import campaign_pdf_path
 import json
 import hashlib
 import re
@@ -11,7 +13,7 @@ from typing import Any
 
 def build_icmbio_questions() -> tuple[list[dict], list[dict]]:
     """Retorna (lista_questoes_prontas, lista_registros_manifesto_todos_70)."""
-    doc = fitz.open(r"C:\PRO\questoes\novas_pdf_30-10\analista_adm_conhec_especi.pdf")
+    doc = fitz.open(campaign_pdf_path("analista_adm_conhec_especi.pdf"))
     exam_sha = "d8c03b91d3c32b5b55dab88c7944470da07d3d4d3cdf414c5ae24f587e067257"
     ans_sha = "9f23ee5804e928beb51b9e2311da9379ca21c2798efbae9b72458358d6d078e5"
 

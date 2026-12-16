@@ -4,6 +4,8 @@
 from __future__ import annotations
 
 import fitz
+
+from campaign_paths import campaign_pdf_path
 import json
 import hashlib
 import re
@@ -11,7 +13,7 @@ from typing import Any
 
 def build_pmsp_questions() -> tuple[list[dict], list[dict]]:
     """Retorna (lista_questoes_prontas, lista_registros_manifesto_todos_60)."""
-    doc = fitz.open(r"C:\PRO\questoes\novas_pdf_30-10\soldado_pm_de_2_classe.pdf")
+    doc = fitz.open(campaign_pdf_path("soldado_pm_de_2_classe.pdf"))
     exam_sha = "e323ea610b98d251d8b753bca4399575929bb6e2f59c75629c7ae881da654bc9"
     ans_sha = "ed7030a1c31745a31d1bd6deb53097753246c355184cc1b78acd3d2c49f76115"
     

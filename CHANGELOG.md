@@ -1,3 +1,10 @@
+## 2026-12-16 — Portabilidade do site
+
+- Documentados a instalação em outro computador, o mapa dos módulos e o fluxo de edição e importação de conteúdo.
+- Backup e campanha de questões passaram a localizar o clone em uso. O ambiente local do Supabase aponta para os callbacks das duas aplicações e deixa o conteúdo para importação.
+- A verificação visual do GitHub usa Node.js 22, a mesma versão principal do verificador de release.
+- A preparação de questões PDF reconhece Matemática Financeira quando o catálogo oferece um único tópico e o enunciado contém evidência específica.
+
 ## 2026-12-06 — Direito Processual Penal Militar
 
 ## 2026-12-09

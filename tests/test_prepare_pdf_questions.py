@@ -58,7 +58,20 @@ class PreparePdfQuestionsTests(unittest.TestCase):
             prepare.select_topic(question, "matematica-financeira", {"matematica-financeira"})[0],
             "matematica-financeira",
         )
-        self.assertEqual(prepare.select_topic(question, "portugues", {"sintaxe"})[1], "fixed_topic_missing")
+        question["statement_markdown"] = "Quais são as funções desse órgão?"
+        self.assertEqual(
+            prepare.select_topic(question, "matematica-financeira", {"matematica-financeira"}),
+            (None, "topic_not_identified"),
+        )
+        question["statement_markdown"] = "Calcule o montante com juros compostos."
+        self.assertEqual(
+            prepare.select_topic(
+                question, "matematica-financeira", {"matematica-financeira", "juros-simples-e-compostos"}
+            )[0],
+            "juros-simples-e-compostos",
+        )
+        official = {"subject": "Redação Oficial", "statement_markdown": "O ofício usa qual vocativo?"}
+        self.assertEqual(prepare.select_topic(official, "portugues", {"sintaxe"})[1], "fixed_topic_missing")
 
     def test_quantitative_disciplines_remain_separated(self):
         subject_cases = {

@@ -5,6 +5,8 @@ Gabarito nas páginas 31 (itens 1-60) e 3 (itens 61-120).
 from __future__ import annotations
 
 import fitz
+
+from campaign_paths import campaign_pdf_path
 import json
 import hashlib
 import re
@@ -12,7 +14,7 @@ from typing import Any
 
 def build_stm_questions() -> tuple[list[dict], list[dict]]:
     """Retorna (lista_questoes_prontas, lista_registros_manifesto_todos_120)."""
-    doc = fitz.open(r"C:\PRO\questoes\novas_pdf_30-10\stm10_003_11.pdf")
+    doc = fitz.open(campaign_pdf_path("stm10_003_11.pdf"))
     exam_sha = "327b2a46532c54e7cb72aac681b20b659dded107aa9541599daa3a497d4719a1"
     ans_sha = "c5962834a4c6a4d78feb18f353bad34a4f39a5ffd408213c1254f74b6c68da74"
 

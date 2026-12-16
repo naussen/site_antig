@@ -4,6 +4,8 @@ Marcadas com ressalva expressa de gabarito sem status definitivo comprovado, con
 from __future__ import annotations
 
 import fitz
+
+from campaign_paths import campaign_pdf_path
 import json
 import hashlib
 import re
@@ -11,7 +13,7 @@ from typing import Any
 
 def build_bb_questions() -> tuple[list[dict], list[dict]]:
     """Retorna (lista_questoes_prontas, lista_registros_manifesto_todos_70)."""
-    doc = fitz.open(r"C:\PRO\questoes\novas_pdf_30-10\escriturario_agente_comercial (1).pdf")
+    doc = fitz.open(campaign_pdf_path("escriturario_agente_comercial (1).pdf"))
     exam_sha = "7f1b6b8810edd46e58da6a447f5fb84897ce7ef151b6f7a6717714e70eca98b7"
     ans_sha = "8af9e479431ba4b6bd7ab5a8c3d30ba502ef50cc66ba1da8dd11fb9569a6b512"
 

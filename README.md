@@ -4,9 +4,11 @@ Aplicação web para estudo de concursos públicos, com foco em resumos jurídic
 
 O projeto recebe materiais em JSON, normalmente gerados por um pipeline externo como PYGEM2/LEIAUT, valida o payload e salva os tópicos/seções no Supabase. O front-end renderiza esse conteúdo em uma experiência responsiva e didática para concurseiros.
 
+Para clonar o site, instalar o ambiente e trabalhar com os módulos e materiais, consulte o [guia para um novo PC](docs/GUIA_GITHUB_NOVO_PC.md).
+
 ## Stack
 
-- Next.js `16.2.10` com App Router em `src/app`.
+- Next.js 16 com App Router em `src/app`.
 - React `19.2.4`.
 - TypeScript.
 - Tailwind CSS v4 com tokens em `src/app/globals.css`.
@@ -16,7 +18,7 @@ O projeto recebe materiais em JSON, normalmente gerados por um pipeline externo 
 - React Markdown com GFM.
 - Lucide React para ícones.
 
-> Importante: este projeto usa Next.js 16. Antes de alterar rotas, layouts, APIs dinâmicas, cache, imagens ou proxy, leia a documentação local em `node_modules/next/dist/docs/`, conforme `AGENTS.md`.
+> Importante: este projeto usa Next.js 16. Antes de alterar rotas, layouts, APIs dinâmicas, cache, imagens ou proxy, leia a documentação local em `node_modules/next/dist/docs/`, gerada pela versão instalada.
 
 ## Funcionalidades atuais
 
@@ -83,11 +85,7 @@ src/
 
 Outros documentos relevantes:
 
-- `AGENTS.md`: regras obrigatórias para agentes de IA neste projeto.
-- `ECOSSISTEMA.md`: visão unificada do pipeline PYGEM2 → Site.
-- `plano_redesenho.md`: roadmap técnico consolidado.
-- `PROXIMOS_PASSOS_SITE.md`: backlog operacional curto e estado atual.
-- `guia_envio_materiais.md`: guia operacional para preparar e enviar materiais.
+- [Administração de conteúdo](docs/ADMINISTRACAO_CONTEUDO.md): preparação, validação e envio de materiais.
 - `supabase/migrations/*`: schema e políticas do banco.
 
 ## Variáveis de ambiente
@@ -121,14 +119,14 @@ Regras de segurança:
 - `CONTENT_ADMIN_TOKEN` autentica somente os endpoints HTTP administrativos e deve ter pelo menos 32 bytes aleatórios.
 - Nunca reutilize a Service Role como `CONTENT_ADMIN_TOKEN`.
 - Credenciais de pagamento são exclusivamente server-side. Consulte `docs/PAGAMENTOS.md` para configurar os sandboxes, planos e webhooks.
-- O cadastro de usuários não usa service role; ele respeita a confirmação de e-mail configurada no Supabase.
+- O login e o cadastro de usuários usam o provedor Google configurado no Supabase.
 
 ## Rodando localmente
 
-Instale dependências:
+Instale as dependências com Node.js 22.x:
 
 ```powershell
-npm install
+npm ci
 ```
 
 Inicie o servidor de desenvolvimento:
@@ -140,7 +138,7 @@ npm run dev
 Acesse:
 
 ```text
-http://localhost:3000
+http://localhost:3000/resumos
 ```
 
 Scripts disponíveis:
@@ -205,7 +203,7 @@ npm run content -- import C:\caminho\material_processado.json --apply --replace 
 
 > A exclusão de seções antigas também remove, por `ON DELETE CASCADE`, o progresso e as notas vinculados àquelas seções. Por isso, `--replace` exige confirmação literal.
 
-Consulte `guia_envio_materiais.md` para o fluxo completo de criação, validação e envio.
+Consulte o [guia de administração de conteúdo](docs/ADMINISTRACAO_CONTEUDO.md) para o fluxo completo de criação, validação e envio.
 
 ## Endpoints administrativos
 
@@ -259,4 +257,4 @@ Quando a alteração tocar interface, verificar manualmente:
 
 ## Estado do roadmap
 
-Consulte [`plano_redesenho.md`](./plano_redesenho.md) para o roadmap técnico consolidado e [`PROXIMOS_PASSOS_SITE.md`](./PROXIMOS_PASSOS_SITE.md) para o backlog operacional curto.
+Consulte [Operação de lançamento](docs/OPERACAO_LANCAMENTO.md) e o [histórico de mudanças](CHANGELOG.md).

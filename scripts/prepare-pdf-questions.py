@@ -198,6 +198,13 @@ def select_topic(question: dict, discipline_slug: str, topic_ids: set[str]) -> t
     matches = [topic for topic in matches if topic in topic_ids]
     if len(matches) == 1:
         return matches[0], "specific_statement_term"
+    # O catálogo pode oferecer um único tópico que reúne toda a disciplina.
+    if discipline_slug == "matematica-financeira" and topic_ids == {"matematica-financeira"}:
+        specific_patterns = TOPIC_PATTERNS[discipline_slug].values()
+        if re.search(r"\btaxas? (?:de )?juros\b", text) or any(
+            re.search(normalized_pattern(pattern), text) for pattern in specific_patterns
+        ):
+            return "matematica-financeira", "specific_statement_term"
     return None, "ambiguous_topic" if matches else "topic_not_identified"
 
 

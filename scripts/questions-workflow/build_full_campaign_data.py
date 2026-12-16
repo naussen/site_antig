@@ -9,12 +9,11 @@ from __future__ import annotations
 
 import hashlib
 import json
-import os
-from pathlib import Path
 import subprocess
-import sys
 
-BASE_DIR = Path(r"C:\PRO\worktrees\questoes-fluxo-20261030")
+from campaign_paths import PROJECT_DIRECTORY
+
+BASE_DIR = PROJECT_DIRECTORY
 SCRATCH_DIR = BASE_DIR / "scratch" / "workflow-campanha-20261030"
 SOURCES_DIR = SCRATCH_DIR / "sources"
 BATCHES_DIR = SCRATCH_DIR / "batches"
@@ -22,8 +21,6 @@ GATES_DIR = SCRATCH_DIR / "gates"
 
 for d in [BATCHES_DIR, GATES_DIR, SOURCES_DIR]:
     d.mkdir(parents=True, exist_ok=True)
-
-sys.path.insert(0, str(BASE_DIR / "scripts" / "questions-workflow"))
 
 from conab_builder import build_conab_questions
 from pmsp_builder import build_pmsp_questions

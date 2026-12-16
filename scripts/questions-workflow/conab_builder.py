@@ -4,12 +4,14 @@
 from __future__ import annotations
 
 import fitz
+
+from campaign_paths import campaign_pdf_path
 import re
 from typing import Any
 
 def build_conab_questions() -> tuple[list[dict], list[dict]]:
     """Retorna (lista_questoes_prontas, lista_registros_manifesto_todos_50)."""
-    doc = fitz.open(r"C:\PRO\questoes\novas_pdf_30-10\201_assistente_administrativo_tipo_a.pdf")
+    doc = fitz.open(campaign_pdf_path("201_assistente_administrativo_tipo_a.pdf"))
     exam_sha = "56f71c63056584fa1e95709273b57ced60ebf443e620e883acce1107ea9bb856"
     ans_sha = "c65a93a4fbe7d4a2f4ea05094252b32f30e4d28a554c684a1aa7df37df9ddfa0"
     

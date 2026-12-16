@@ -1,13 +1,15 @@
 import { readdir, readFile, writeFile, mkdir } from "node:fs/promises";
-import { resolve, join } from "node:path";
+import { join } from "node:path";
 import { execFile } from "node:child_process";
+import { fileURLToPath } from "node:url";
 import { promisify } from "node:util";
 
 const execFileAsync = promisify(execFile);
+const projectDirectory = fileURLToPath(new URL("../../", import.meta.url));
 
 async function main() {
-  const batchesDir = resolve("scratch/workflow-campanha-20261030/batches");
-  const receiptsDir = resolve("scratch/workflow-campanha-20261030/receipts");
+  const batchesDir = join(projectDirectory, "scratch", "workflow-campanha-20261030", "batches");
+  const receiptsDir = join(projectDirectory, "scratch", "workflow-campanha-20261030", "receipts");
   await mkdir(receiptsDir, { recursive: true });
 
   const files = (await readdir(batchesDir))
@@ -25,8 +27,8 @@ async function main() {
     receipts: [],
   };
 
-  const adminScript = resolve("scripts/questions-admin.mjs");
-  const envFile = "C:\\PRO\\site\\.env.local";
+  const adminScript = join(projectDirectory, "scripts", "questions-admin.mjs");
+  const envFile = join(projectDirectory, ".env.local");
 
   for (let i = 0; i < files.length; i++) {
     const file = files[i];

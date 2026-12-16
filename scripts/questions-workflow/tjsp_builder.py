@@ -18,12 +18,14 @@ import re
 from pathlib import Path
 from typing import TYPE_CHECKING, Any
 
+from campaign_paths import campaign_pdf_path
+
 if TYPE_CHECKING:
     import fitz
 
 EXAM_PDF_PATH = Path(
     os.environ.get("TJSP_EXAM_PDF")
-    or r"C:\PRO\questoes\novas_pdf_30-10\escrevente_tecnico_judiciario.pdf"
+    or campaign_pdf_path("escrevente_tecnico_judiciario.pdf")
 )
 
 def clean_pdf_text(text: str | None) -> str | None:

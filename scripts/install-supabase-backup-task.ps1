@@ -1,7 +1,7 @@
 param(
-  [string]$ProjectDirectory = "C:\PRO\site",
-  [string]$EnvironmentFile = "C:\PRO\site\.env.local",
-  [string]$OutputDirectory = "C:\PRO\backups\pro-resumos",
+  [string]$ProjectDirectory = (Split-Path -Parent $PSScriptRoot),
+  [string]$EnvironmentFile = (Join-Path $ProjectDirectory ".env.local"),
+  [string]$OutputDirectory = (Join-Path (Split-Path -Parent $ProjectDirectory) "backups\pro-resumos"),
   [string]$OffsiteDirectory = "",
   [string]$RecoverySecretFile = "",
   [string]$TaskName = "PRO Resumos - Backup Supabase",

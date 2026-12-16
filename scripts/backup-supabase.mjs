@@ -1,6 +1,7 @@
 import { createHash, randomBytes } from "node:crypto";
 import { copyFile, mkdir, readdir, rename, rm, stat, writeFile } from "node:fs/promises";
 import { dirname, join, relative, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
 import { createClient } from "@supabase/supabase-js";
 import {
   backupBaseName,
@@ -18,7 +19,8 @@ import {
 } from "./supabase-backup-core.mjs";
 
 const PAGE_SIZE = 500;
-const DEFAULT_OUTPUT = "C:\\PRO\\backups\\pro-resumos";
+const projectDirectory = fileURLToPath(new URL("../", import.meta.url));
+const DEFAULT_OUTPUT = resolve(projectDirectory, "..", "backups", "pro-resumos");
 const DEFAULT_RETENTION_DAYS = 30;
 
 function argumentValue(name, fallback) {
@@ -146,7 +148,7 @@ async function copyOffsite(files, destinationDirectory) {
 
 async function main() {
   const outputDirectory = argumentValue("--output", DEFAULT_OUTPUT);
-  const migrationsDirectory = resolve(process.cwd(), "supabase", "migrations");
+  const migrationsDirectory = join(projectDirectory, "supabase", "migrations");
   const publicTables = await discoverPublicTables(migrationsDirectory);
   const retentionDays = Number(argumentValue("--retention-days", DEFAULT_RETENTION_DAYS));
   if (!Number.isInteger(retentionDays) || retentionDays < 7) {

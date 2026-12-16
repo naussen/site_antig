@@ -1,9 +1,10 @@
 param(
   [string]$ProjectDirectory = (Split-Path -Parent $PSScriptRoot),
-  [string]$EnvironmentFile = "C:\PRO\site\.env.local",
-  [string]$OutputDirectory = "C:\PRO\backups\pro-resumos",
-  [string]$OffsiteDirectory = "C:\Users\Naussen\OneDrive\PRO\Backups\PRO Resumos",
-  [string]$RecoverySecretFile = "C:\PRO\backups\pro-resumos\.secrets\recovery-passphrase.dpapi",
+  [string]$EnvironmentFile = (Join-Path $ProjectDirectory ".env.local"),
+  [string]$OutputDirectory = (Join-Path (Split-Path -Parent $ProjectDirectory) "backups\pro-resumos"),
+  [Parameter(Mandatory = $true)]
+  [string]$OffsiteDirectory,
+  [string]$RecoverySecretFile = (Join-Path $OutputDirectory ".secrets\recovery-passphrase.dpapi"),
   [string]$TaskName = "PRO Resumos - Backup Supabase",
   [string]$DailyAt = "03:30",
   [switch]$UseExistingSecret
