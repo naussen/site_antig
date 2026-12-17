@@ -62,18 +62,13 @@ test("rejeita marcador técnico @@@ no corpo do Markdown", () => {
   );
 });
 
-test("rejeita flashcard sem questão rastreável e aceita C/E com fonte válida", () => {
-  const invalid = validPayload();
-  invalid.sections[0].flashcards = [{
-    question: "[CERTO/ERRADO] Uma análise estatística define o conteúdo da disciplina.",
-    answer: "Gabarito: ERRADO. Justificativa: Não é questão de concurso.",
-  }];
-  assert.throws(() => validateImportPayload(invalid), /source|fonte/i);
-
-  const valid = validPayload();
-  valid.sections[0].flashcards = [{
-    question: "[CERTO/ERRADO] A assertiva foi adaptada ao modelo C/E sem alterar o ponto cobrado.",
-    answer: "Gabarito: CERTO. Justificativa: A adaptação preserva o conteúdo da questão.",
+test("aceita flashcards C/E com e sem identificação da prova", () => {
+  const original = {
+    question: "[CERTO/ERRADO] A assertiva segue o modelo Certo/Errado.",
+    answer: "Gabarito: CERTO. Justificativa: O item apresenta uma assertiva julgável.",
+  };
+  const sourced = {
+    ...original,
     source: {
       board: "CEBRASPE",
       year: 2025,
@@ -81,8 +76,31 @@ test("rejeita flashcard sem questão rastreável e aceita C/E com fonte válida"
       question_id: "Q-17",
       status: "valid",
     },
-  }];
-  assert.doesNotThrow(() => validateImportPayload(valid));
+  };
+  const payload = validPayload();
+  payload.sections[0].flashcards = [original, sourced];
+  assert.deepEqual(validateImportPayload(payload).sections[0].flashcards, [original, sourced]);
+});
+
+test("valida o formato C/E e rejeita dados de prova inválidos quando informados", () => {
+  const card = {
+    question: "[CERTO/ERRADO] A assertiva segue o modelo Certo/Errado.",
+    answer: "Gabarito: CERTO. Justificativa: O item apresenta uma assertiva julgável.",
+  };
+  const payload = validPayload();
+  for (const [invalid, message] of [
+    [{ ...card, question: "Assertiva sem indicação de formato" }, /enunciado/i],
+    [{ ...card, answer: "CERTO" }, /resposta C\/E inválida/i],
+    [{ ...card, source: {} }, /source/i],
+    [{ ...card, source: null }, /source/i],
+    [{
+      ...card,
+      source: { board: "CEBRASPE", year: 2025, exam: "Concurso de teste", question_id: "Q-17", status: "annulled" },
+    }, /source\.status/i],
+  ]) {
+    payload.sections[0].flashcards = [invalid];
+    assert.throws(() => validateImportPayload(payload), message);
+  }
 });
 
 test("identifica análise estatística sem excluir flashcard C/E de conteúdo", () => {
@@ -230,12 +248,12 @@ test("classifica flashcards de Administração Pública nas seções temáticas"
   assert.equal(buildPublicAdministrationFlashcards([{ fileName: "anexo.csv", content: '"A governabilidade depende de apoio político.","Gabarito: CERTO. Justificativa: Há apoio político."\\n' }]).length, 1);
 });
 
-test("preserva flashcards legados sem afrouxar o validador padrão", () => {
+test("preserva flashcards legados sem aceitar formato inválido na importação padrão", () => {
   const payload = validPayload();
   payload.sections[0].flashcards = [{ question: "Legado", answer: "Resposta" }];
   const snapshot = structuredClone(payload);
 
-  assert.throws(() => validateImportPayload(payload), /source|fonte/i);
+  assert.throws(() => validateImportPayload(payload), /enunciado/i);
   const parsed = validateImportPayloadPreservingFlashcards(payload);
   assert.deepEqual(parsed.sections[0].flashcards, []);
   assert.deepEqual(payload, snapshot);

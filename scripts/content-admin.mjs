@@ -14,9 +14,8 @@ import {
 } from "../src/lib/content/topic-id.mjs";
 import { getTechnicalMarkdownMarkerIssue } from "../src/lib/content/technical-markers.mjs";
 import {
-  FLASHCARD_BOARDS,
+  FlashcardSchema,
   getFlashcardContentIssue,
-  getFlashcardSourceIssue,
 } from "../src/lib/content/flashcard.mjs";
 import { repairMermaidTransportNoise } from "../src/lib/mermaid/repair-transport-noise.mjs";
 import {
@@ -50,21 +49,6 @@ const MnemonicSchema = z.object({
   key: z.string().min(1),
   meaning: z.string().min(1),
   description: z.string().min(1),
-});
-
-const FlashcardSchema = z.object({
-  question: z.string().min(1),
-  answer: z.string().min(1),
-  source: z.object({
-    board: z.enum([...FLASHCARD_BOARDS]),
-    year: z.number().int().min(2000).max(new Date().getFullYear()),
-    exam: z.string().min(1),
-    question_id: z.string().min(1),
-    status: z.literal("valid"),
-  }),
-}).superRefine((flashcard, context) => {
-  const issue = getFlashcardSourceIssue(flashcard);
-  if (issue) context.addIssue({ code: "custom", message: issue });
 });
 
 const MermaidSourceSchema = z

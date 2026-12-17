@@ -9,7 +9,7 @@ import {
 } from "@/lib/mermaid/security.mjs";
 import { getTopicIdIssue } from "@/lib/content/topic-id.mjs";
 import { getTechnicalMarkdownMarkerIssue } from "@/lib/content/technical-markers.mjs";
-import { FLASHCARD_BOARDS, getFlashcardSourceIssue } from "@/lib/content/flashcard.mjs";
+import { FlashcardSchema } from "@/lib/content/flashcard.mjs";
 import { parseQuantitativeChart } from "@/lib/quantitative-chart";
 import {
   ChangeManifestSchema,
@@ -39,21 +39,6 @@ const MnemonicSchema = z.object({
   key: z.string().min(1),
   meaning: z.string().min(1),
   description: z.string().min(1),
-});
-
-const FlashcardSchema = z.object({
-  question: z.string().min(1),
-  answer: z.string().min(1),
-  source: z.object({
-    board: z.enum([...FLASHCARD_BOARDS] as ["CESPE", "CEBRASPE", "FCC", "FGV"]),
-    year: z.number().int().min(2000).max(new Date().getFullYear()),
-    exam: z.string().min(1),
-    question_id: z.string().min(1),
-    status: z.literal("valid"),
-  }),
-}).superRefine((flashcard, context) => {
-  const issue = getFlashcardSourceIssue(flashcard);
-  if (issue) context.addIssue({ code: "custom", message: issue });
 });
 
 const MermaidSourceSchema = z

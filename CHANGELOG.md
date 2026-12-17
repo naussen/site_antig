@@ -1,3 +1,7 @@
+## 2026-12-17 — Origem opcional nos flashcards do PRO Resumos
+
+- A API e a CLI de importação aceitam cartões Certo/Errado sem metadados de prova. A fonte de prova é validada quando informada. A aprovação do conteúdo continua exigindo auditoria editorial.
+
 ## 2026-12-17 — Caminhos das correções históricas
 
 - Os scripts de Administração Pública, Análise de Balanços e Direito Administrativo localizam a pasta de trabalho ao lado do repositório do Site.

@@ -31,6 +31,8 @@ Use `--json` em `list` ou `inspect` quando quiser saída processável por outro 
 
 ## Importar ou atualizar um JSON
 
+Os flashcards seguem o formato Certo/Errado com gabarito e justificativa. O campo `source` é opcional e deve identificar uma questão válida da prova quando informado. A conferência da correção, da atualidade e da relevância do conteúdo segue o [prompt de auditoria editorial](PROMPT_AUDITORIA_FLASHCARDS.md).
+
 Primeiro, valide e visualize o impacto sem escrever:
 
 ```powershell
