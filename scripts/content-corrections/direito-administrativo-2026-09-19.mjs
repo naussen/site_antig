@@ -1,12 +1,12 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 import { applyCoreCorrections } from "./direito-administrativo-core-2026-09-19.mjs";
 import { applyRemainingCorrections } from "./direito-administrativo-remaining-2026-09-19.mjs";
 
-const INPUT_DIR =
-  "C:\\PRO\\agente\\direito_administrativo_revisao\\backups\\2026-09-19-pre-revisao";
-const OUTPUT_DIR =
-  "C:\\PRO\\agente\\direito_administrativo_revisao\\revisado";
+const REVIEW_DIR = fileURLToPath(new URL("../../../agente/direito_administrativo_revisao/", import.meta.url));
+const INPUT_DIR = path.join(REVIEW_DIR, "backups", "2026-09-19-pre-revisao");
+const OUTPUT_DIR = path.join(REVIEW_DIR, "revisado");
 
 const TOPIC_IDS = [
   "conceitos-introdutorios-do-direito-administrativo",

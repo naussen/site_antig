@@ -1,11 +1,13 @@
 import { cp, mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 
 const APPLY = process.argv.includes("--apply");
 const SKIP_BACKUP = process.argv.includes("--skip-backup");
-const JSON_DIR = "C:\\PRO\\agente\\json_reescrito_processado\\Análise de Balanços";
-const MD_DIR = "C:\\PRO\\agente\\md_reescrito\\Análise de Balanços";
-const BACKUP_DIR = "C:\\PRO\\agente\\analise_balancos\\backups\\2026-09-19-pre-revisao";
+const AGENTE_DIR = fileURLToPath(new URL("../../../agente/", import.meta.url));
+const JSON_DIR = path.join(AGENTE_DIR, "json_reescrito_processado", "Análise de Balanços");
+const MD_DIR = path.join(AGENTE_DIR, "md_reescrito", "Análise de Balanços");
+const BACKUP_DIR = path.join(AGENTE_DIR, "analise_balancos", "backups", "2026-09-19-pre-revisao");
 const ARTIFACT_BACKUP_DIR = path.join(BACKUP_DIR, "artefatos-locais");
 const INPUT_JSON_DIR = SKIP_BACKUP ? path.join(ARTIFACT_BACKUP_DIR, "json") : JSON_DIR;
 
