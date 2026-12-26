@@ -16,6 +16,13 @@ const eslintConfig = defineConfig([
     ".next/**",
     ".next-*/**",
     ".netlify/**",
+    // Cópias locais, relatórios e saídas de verificação.
+    ".worktrees/**",
+    "docs/controle/**",
+    "backups/**",
+    "scratch/**",
+    "playwright-report/**",
+    "test-results/**",
     "tmp/**",
     "out/**",
     "build/**",

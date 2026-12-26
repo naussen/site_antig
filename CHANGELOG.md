@@ -1,3 +1,7 @@
+## 2026-12-26 — Estabilização do ambiente compartilhado
+
+- A G2 retira cópias locais e material de auditoria da varredura do projeto e atualiza dependências indiretas sinalizadas na auditoria de produção.
+
 ## 2026-12-17 — Origem opcional nos flashcards do PRO Resumos
 
 - A API e a CLI de importação aceitam cartões Certo/Errado sem metadados de prova. A fonte de prova é validada quando informada. A aprovação do conteúdo continua exigindo auditoria editorial.
