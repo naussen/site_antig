@@ -1,0 +1,32 @@
+{
+  "data": "2026-12-28",
+  "resultado": "aprovado",
+  "verificacoes": {
+    "linhas_e_chaves_unicas": 4286,
+    "estados_sem_liberacao_inferida": {
+      "fora da oferta": 516,
+      "publicado pendente": 2710,
+      "somente local": 1060
+    },
+    "campos_e_unicode": "aprovado",
+    "reconciliacao_independente": "aprovado",
+    "fontes_reconferidas_por_hash": 1029,
+    "comparacao_http_arquivada": {
+      "observacoes": 13,
+      "recursos_legis": 14,
+      "recursos_resumos": 15,
+      "diferencas_resumos": 1
+    },
+    "sintaxe_gerador": "aprovada sem criar cache",
+    "links_locais_existentes": 22
+  },
+  "nao_testado": [
+    "extrato remoto atual",
+    "sessão sintética autenticada",
+    "painel atual da Netlify",
+    "leitor individual",
+    "auditoria jurídica",
+    "imagens e vínculos embutidos",
+    "testes de aplicação: escopo documental"
+  ]
+}

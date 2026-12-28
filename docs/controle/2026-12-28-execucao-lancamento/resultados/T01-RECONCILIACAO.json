@@ -1,0 +1,60 @@
+{
+  "data_conferencia": "2026-12-28",
+  "provisorio": true,
+  "totais": [
+    {
+      "modulo": "Legis",
+      "itens": 106,
+      "publicado_conferido": 0,
+      "publicado_pendente": 0,
+      "somente_local": 0,
+      "fora_da_oferta": 106,
+      "sem_prova_atual": 106,
+      "primeira_linha": "T01-00001",
+      "ultima_linha": "T01-00106"
+    },
+    {
+      "modulo": "Questões",
+      "itens": 3637,
+      "publicado_conferido": 0,
+      "publicado_pendente": 2374,
+      "somente_local": 1060,
+      "fora_da_oferta": 203,
+      "sem_prova_atual": 3637,
+      "primeira_linha": "T01-00107",
+      "ultima_linha": "T01-03743"
+    },
+    {
+      "modulo": "Resumos",
+      "itens": 543,
+      "publicado_conferido": 0,
+      "publicado_pendente": 336,
+      "somente_local": 0,
+      "fora_da_oferta": 207,
+      "sem_prova_atual": 543,
+      "primeira_linha": "T01-03744",
+      "ultima_linha": "T01-04286"
+    }
+  ],
+  "base_resumos_54_disciplinas": {
+    "topicos": 543,
+    "secoes": 2008
+  },
+  "questoes_outubro": 1349,
+  "piloto_manifesto": 1228,
+  "piloto_publicado_recibo": 1025,
+  "piloto_retido": 203,
+  "questoes_locais_dezembro": 1060,
+  "fragmentos_legis": 98329,
+  "ids_em_grupos_enunciado_igual": 882,
+  "grupos_com_mais_de_um_id_publicado_no_piloto": 85,
+  "questoes_sem_disciplina_no_extrato": 75,
+  "anomalias_por_tipo": {
+    "topico_sem_secoes_no_corte": 207,
+    "secao_sem_texto": 3,
+    "cadastro_paralelo_documentado": 6,
+    "enunciado_igual_ids_distintos": 383
+  },
+  "fontes": 1029,
+  "versoes_resumos": 111
+}
