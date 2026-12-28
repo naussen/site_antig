@@ -21,7 +21,7 @@ Produzir catálogo por item de Resumos, Questões e Legis com procedência e lac
 | Reconciliar totais, duplicados, vazios e vínculos | [x] | T01-ANOMALIAS.csv e T01-RECONCILIACAO.json |
 | Entregar T01 e tabela reutilizável com linhas sem prova | [x] | resultados/T01.md; todos os intervalos e códigos de lacuna identificados |
 | Revisar completude, formatação, links e dados pessoais | [x] | T01-REVISAO_EXTERNA.md; T01-VALIDACAO.json |
-| Commit e push em main | [~] | Verificações aprovadas em resultados/T01-VALIDACAO.json; executar commit e push documental |
+| Commit e push em main | [x] | 1127573 enviado a origin/main; saída b5b4345..1127573, com [skip netlify] |
 
 ## Decisões
 - Catálogo candidato não representa autorização de venda nem alteração da oferta pública.
@@ -38,4 +38,8 @@ Produzir catálogo por item de Resumos, Questões e Legis com procedência e lac
 Sem alteração jurídica nesta tarefa.
 
 ## Próxima ação
-Conferir validação documental, commitar e enviar somente os arquivos T01 em main, com [skip netlify]. A confirmação atual da oferta depende dos passos humanos registrados no relatório.
+Inventário provisório entregue e enviado em 1127573. Obter com os responsáveis as provas atuais descritas em resultados/T01.md antes de promover qualquer linha a publicado conferido; seguir T02–T07 para fechamento editorial.
+
+## Log de encerramento
+- 28/12/2026: validação local aprovada; 1.029 fontes reconferidas por hash, 22 links locais existentes, 4.286 chaves únicas.
+- 28/12/2026: inventário e relatório no commit 1127573, push em main confirmado. Registro documental de encerramento em commit posterior, também com supressão de deploy.
