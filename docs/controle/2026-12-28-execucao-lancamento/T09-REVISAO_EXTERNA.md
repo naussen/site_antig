@@ -1,0 +1,3 @@
+# Revisão externa da tarefa 09
+
+Comparar o diff a partir de 8019135 nos arquivos T09-CONTROLE.md, T09-REVISAO_EXTERNA.md, resultados/T09.md e resultados/T09-ensaio.py desta pasta. Conferir no [relatório](resultados/T09.md) o alcance da comparação de 18 estados e dois objetos em cada destino e a diferença entre tempo parcial e retorno pelo site. A evidência mais limitada é a de recuperabilidade operacional: há comparação dos pacotes cifrados e resultado histórico do provedor, sem restauração do pacote operacional, autenticação Google, sessão Legis ou repetição por outra pessoa. Nenhuma dessas etapas recebeu aceite.
