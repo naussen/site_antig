@@ -15,7 +15,7 @@ Obter corte atual somente de conteúdo e conferir a leitura autenticada, preserv
 | Conferir leitores autenticados dos itens publicados | [!] | 373 Resumos/2.162 seções identificados; 87 prefixos sem coincidência. Faltam provas individuais integrais de 1.025 questões e 106 normas. Conexão da extensão indisponível, depois entrada do usuário interrompeu controle nativo |
 | Reconciliar com T01 por ID e versão | [x] | T01-ATUAL-CATALOGO.csv, DIFERENCAS e VALIDACAO; 106 hashes integrais Legis idênticos, 1.025 UUIDs/IDs iguais à seleção 07/12 |
 | Documentar resultados, lacunas e limites de perfil | [x] | resultados/T01-ATUAL.md; T01 histórico aponta ao novo corte; pendências por ID |
-| Revisar, verificar, commitar e enviar sem deploy | [~] | Validação local aprovada: 1.680 chaves, hashes dos 4 arquivos e 41 links locais; concluir Git documental |
+| Revisar, verificar, commitar e enviar sem deploy | [x] | Validação aprovada; c51d8a8 enviado a origin/main (f7e7fb7..c51d8a8), [skip netlify]. Pendência funcional individual mantida como bloqueada |
 
 ## Decisões
 - Não copiar ou exportar sessão, cookies, tokens, credenciais ou dados pessoais.
@@ -39,3 +39,4 @@ Com a conexão do navegador restaurada pelo responsável, retomar as 1.025 quest
 - Extratos e checkpoint validados; catálogo atual de 1.680 chaves, com lacunas sem promoção indevida a aceite editorial.
 - Trabalho concorrente detectado em main e AGENTS.md não rastreado; preservar alterações e incluir somente caminhos da tarefa.
 - Antes do commit, main avançada por fast-forward de 2eb7e12 para f7e7fb7 (trabalho de degustação de outro fluxo); alterações preservadas sem inclusão no commit T01. O corte desta coleta não é prova dessa versão posterior.
+- Entrega documental e extratos enviados em c51d8a8, main. Bloqueio funcional individual permanece explícito; nenhuma liberação comercial.
