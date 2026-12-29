@@ -1,0 +1,44 @@
+[
+  {
+    "case": "lei_integral",
+    "clients": 1,
+    "n": 12,
+    "p95_ms": 15.58,
+    "backup_active_at_end": false
+  },
+  {
+    "case": "busca_ampla",
+    "clients": 1,
+    "n": 60,
+    "p95_ms": 1.305,
+    "backup_active_at_end": false
+  },
+  {
+    "case": "identidade_simulada",
+    "clients": 1,
+    "n": 60,
+    "p95_ms": 0.26,
+    "backup_active_at_end": false
+  },
+  {
+    "case": "imagem_sql",
+    "clients": 1,
+    "n": 40,
+    "p95_ms": 0.762,
+    "backup_active_at_end": false
+  },
+  {
+    "case": "pico",
+    "clients": 100,
+    "n": 300,
+    "p95_ms": 44.338,
+    "backup_active_at_end": false
+  },
+  {
+    "case": "copia_em_fundo",
+    "clients": 25,
+    "n": 500,
+    "p95_ms": 3.365,
+    "backup_active_at_end": true
+  }
+]

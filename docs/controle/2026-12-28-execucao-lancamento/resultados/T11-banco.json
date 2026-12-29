@@ -1,0 +1,135 @@
+{
+  "version": "PostgreSQL 18.7 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit",
+  "topics": 549,
+  "sections": 2162,
+  "questions": 1025,
+  "laws": 106,
+  "fragments": 98329,
+  "largest": 10218,
+  "stages": [
+    {
+      "stage": "aquecimento",
+      "clients": 5,
+      "seconds": 10,
+      "failed": 0,
+      "host_cpu_pct": 23.1,
+      "writes": 0,
+      "stored_delta": 0,
+      "journeys": {
+        "resumos": {
+          "n": 5,
+          "p95_ms": 18.453
+        },
+        "questoes": {
+          "n": 4,
+          "p95_ms": 7.555
+        },
+        "legis": {
+          "n": 1,
+          "p95_ms": 13.023
+        },
+        "gravacao": {
+          "n": 0,
+          "p95_ms": null
+        },
+        "planner": {
+          "n": 1,
+          "p95_ms": 11.77
+        }
+      }
+    },
+    {
+      "stage": "p25",
+      "clients": 25,
+      "seconds": 60,
+      "failed": 0,
+      "host_cpu_pct": 14.5,
+      "writes": 28,
+      "stored_delta": 28,
+      "journeys": {
+        "resumos": {
+          "n": 140,
+          "p95_ms": 12.564
+        },
+        "questoes": {
+          "n": 103,
+          "p95_ms": 15.063
+        },
+        "legis": {
+          "n": 76,
+          "p95_ms": 14.951
+        },
+        "gravacao": {
+          "n": 28,
+          "p95_ms": 14.692
+        },
+        "planner": {
+          "n": 33,
+          "p95_ms": 16.667
+        }
+      }
+    },
+    {
+      "stage": "p50",
+      "clients": 50,
+      "seconds": 60,
+      "failed": 0,
+      "host_cpu_pct": 7.0,
+      "writes": 73,
+      "stored_delta": 73,
+      "journeys": {
+        "resumos": {
+          "n": 255,
+          "p95_ms": 13.964
+        },
+        "questoes": {
+          "n": 186,
+          "p95_ms": 14.343
+        },
+        "legis": {
+          "n": 140,
+          "p95_ms": 13.944
+        },
+        "gravacao": {
+          "n": 73,
+          "p95_ms": 16.454
+        },
+        "planner": {
+          "n": 73,
+          "p95_ms": 13.255
+        }
+      }
+    },
+    {
+      "stage": "p100",
+      "clients": 100,
+      "seconds": 60,
+      "failed": 0,
+      "host_cpu_pct": 6.6,
+      "writes": 151,
+      "stored_delta": 151,
+      "journeys": {
+        "resumos": {
+          "n": 522,
+          "p95_ms": 14.486
+        },
+        "questoes": {
+          "n": 371,
+          "p95_ms": 14.49
+        },
+        "legis": {
+          "n": 321,
+          "p95_ms": 13.959
+        },
+        "gravacao": {
+          "n": 151,
+          "p95_ms": 15.954
+        },
+        "planner": {
+          "n": 157,
+          "p95_ms": 15.975
+        }
+      }
+    }
+  ]
+}
