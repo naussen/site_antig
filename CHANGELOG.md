@@ -1,3 +1,6 @@
+## 2026-12-29 — Reenvio de resposta em Questões
+- Ao repetir a mesma resposta depois de uma falha de conexão, o cartão aberto reutiliza a tentativa. Trocar de alternativa cria outra tentativa.
+
 ## 2026-12-29 — Login diário
 - A entrada reaproveita a sessão Google válida. O código administrativo vale por 24 horas na mesma sessão, sem extensão ao renovar o acesso.
 

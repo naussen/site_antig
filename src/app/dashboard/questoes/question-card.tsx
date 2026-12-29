@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import Link from "next/link";
 import { Bookmark, CheckCircle2, EyeOff, Link2, Loader2, X, XCircle } from "lucide-react";
 import ReactMarkdown from "react-markdown";
@@ -64,6 +64,7 @@ export function QuestionCard({ question, position, onAnswered, onHidden, onBusyC
   const primarySubtopic = question.subtopics?.find((subtopic) => subtopic.is_primary) ?? question.subtopics?.[0];
   const relatedTopics = question.topics.filter((topic) => topic.topic_id !== primaryTopic?.topic_id);
   const [selectedOptionId, setSelectedOptionId] = useState<string | null>(null);
+  const pendingSubmission = useRef<{ questionId: string; optionId: string; id: string } | null>(null);
   const [answer, setAnswer] = useState<QuestionAnswerResult | null>(null);
   const [revealedAnswer, setRevealedAnswer] = useState<QuestionRevealResult | null>(null);
   const [markedForReview, setMarkedForReview] = useState(question.preference?.marked_for_review ?? false);
@@ -79,13 +80,20 @@ export function QuestionCard({ question, position, onAnswered, onHidden, onBusyC
     onBusyChange(true);
     setError(null);
     try {
+      // A confirmação pode se perder depois que o banco já registrou a tentativa.
+      let submission = pendingSubmission.current;
+      if (submission?.questionId !== question.id || submission.optionId !== selectedOptionId) {
+        submission = { questionId: question.id, optionId: selectedOptionId, id: crypto.randomUUID() };
+        pendingSubmission.current = submission;
+      }
       const { data, error: requestError } = await createClient().rpc("submit_question_answer", {
-        p_submission_id: crypto.randomUUID(),
+        p_submission_id: submission.id,
         p_question_id: question.id,
         p_selected_option_id: selectedOptionId,
         p_duration_ms: null,
       });
       if (requestError) throw requestError;
+      pendingSubmission.current = null;
       setAnswer(data as QuestionAnswerResult);
       onAnswered();
     } catch {

@@ -149,3 +149,46 @@ test("revisão do dia abre fila de cinco e permite deixar para depois", async ({
   await expect(page.getByRole("button", { name: "Uma por vez" })).toBeDisabled();
   await expect(page.getByRole("link", { name: "Revisar mais tarde" })).toHaveAttribute("href", "/resumos/dashboard");
 });
+
+const retryCases = [390, 1440].flatMap((width) =>
+  ["light", "dark", "sepia"].map((theme) => ({ width, theme, changeOption: false })),
+);
+retryCases.push({ width: 390, theme: "light", changeOption: true });
+
+for (const { width, theme, changeOption } of retryCases) {
+  test(`confirmação perdida: ${width}px / ${theme} / ${changeOption ? "mudar a alternativa inicia nova tentativa" : "reenviar preserva a tentativa"}`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await page.context().addCookies([{ name: "pro-resumos-theme", value: theme, url: "http://127.0.0.1:3199" }]);
+    const submissions: string[] = [];
+    await page.route("**/rest/v1/rpc/get_question_stats", (route) => route.fulfill({ json: null }));
+    await page.route("**/rest/v1/rpc/submit_question_answer", async (route) => {
+      const body = route.request().postDataJSON();
+      expect(body.p_submission_id).toBeTruthy();
+      submissions.push(body.p_submission_id);
+      if (submissions.length === 1) {
+        await route.abort("connectionreset");
+        return;
+      }
+      const correctOption = "33333333-3333-4333-8333-333333333333";
+      await route.fulfill({ json: {
+        is_correct: body.p_selected_option_id === correctOption,
+        correct_option_id: correctOption,
+        replayed: submissions[0] === body.p_submission_id,
+        explanation_markdown: "As colunas originais passam a ocupar E e F.",
+      } });
+    });
+    await page.goto("landing/questions-visual-regression", { waitUntil: "networkidle" });
+    const card = page.getByRole("article", { name: "Questão 1", exact: true });
+    const submit = card.getByRole("button", { name: "Responder", exact: true });
+    await card.getByRole("radio").nth(changeOption ? 0 : 1).check();
+    await submit.click();
+    await expect(card.getByText("Não foi possível registrar sua resposta. Tente novamente.")).toBeVisible();
+    if (changeOption) await card.getByRole("radio").nth(1).check();
+    await submit.click();
+    await expect(card.getByRole("heading", { name: "Resposta correta" })).toBeVisible();
+    await expect(page.locator("html")).toHaveAttribute("data-theme", theme);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+    expect(submissions).toHaveLength(2);
+    expect(new Set(submissions).size).toBe(changeOption ? 2 : 1);
+  });
+}
