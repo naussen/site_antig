@@ -1,10 +1,11 @@
+import { OPEN_GUIDES } from "@/lib/open-guides.mjs";
 import Link from "next/link";
 import { createPublicPageMetadata } from "@/lib/seo.mjs";
 
 export const metadata = createPublicPageMetadata({
-  title: "Como estudar para concursos em 30 minutos",
+  title: "Guias de estudo e resumos grátis para concursos",
   description:
-    "Monte uma sessão de estudo para concursos em 30 minutos. Veja como dividir o tempo, praticar com uma questão e montar um caderno de erros.",
+    "Estude Direito Administrativo, Constitucional e Tributário com resumos e questões comentadas. Use o roteiro de 30 minutos e o modelo de caderno de erros.",
   path: "/guias",
 });
 
@@ -15,7 +16,19 @@ export default function GuidesPage() {
       <h1 className="mt-3 max-w-3xl text-4xl font-black tracking-tight">Guias de estudo para concursos</h1>
       <p className="mt-5 max-w-3xl text-lg leading-8 text-[var(--text-secondary)]">Tem meia hora para estudar? Separe um tópico do edital, uma questão sobre ele e uma folha para anotar o que faltou. O roteiro abaixo pode ser feito sem cadastro.</p>
 
-      <section className="mt-10 max-w-3xl" aria-labelledby="plano">
+      <section className="mt-8 max-w-3xl" aria-labelledby="resumos">
+        <h2 id="resumos" className="font-serif text-3xl">Resumos por disciplina</h2>
+        <ul className="mt-4 divide-y divide-[var(--border)] border-y border-[var(--border)]">
+          {Object.values(OPEN_GUIDES).map(guide => (
+            <li key={guide.path} className="py-5">
+              <p className="text-sm text-[var(--text-secondary)]">{guide.subject}</p>
+              <h3><Link prefetch={false} href={guide.path} className="inline-flex min-h-11 items-center text-lg font-bold underline underline-offset-4">{guide.title}</Link></h3>
+              <p className="leading-7">{guide.description}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
+      <section id="roteiro" className="mt-10 max-w-3xl scroll-mt-6" aria-labelledby="plano">
         <h2 id="plano" className="font-serif text-3xl">Como estudar para concursos em 30 minutos</h2>
         <ol className="mt-5 divide-y divide-[var(--border)] border-y border-[var(--border)]">
           {[

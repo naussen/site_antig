@@ -1,3 +1,4 @@
+import { OPEN_GUIDE_PATHS } from "./open-guides.mjs";
 import { withSiteBasePath } from "./site-paths.mjs";
 
 export const SITE_ORIGIN = "https://proconcursos.com.br";
@@ -11,6 +12,7 @@ export const INDEXABLE_PUBLIC_PATHS = [
   "/politica-de-ia",
   "/correcoes",
   "/guias",
+  ...OPEN_GUIDE_PATHS,
   "/termos",
   "/privacidade",
   "/suporte",

@@ -1,3 +1,4 @@
+import { OPEN_GUIDES, OPEN_GUIDE_PATHS } from "../src/lib/open-guides.mjs";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
@@ -30,6 +31,9 @@ test("gera somente URLs públicas canônicas", () => {
     "/politica-de-ia",
     "/correcoes",
     "/guias",
+    "/guias/atos-administrativos",
+    "/guias/direitos-fundamentais",
+    "/guias/principios-tributarios",
     "/termos",
     "/privacidade",
     "/suporte",
@@ -263,7 +267,7 @@ test("oferece conteúdo aberto desde a página inicial e preserva a revisão pen
     read("src/components/brand/concursos-logo.tsx"),
   ]);
   assert.match(home, /Resumos e questões comentadas para concursos/u);
-  assert.match(landing, /href="\/guias"/u);
+  assert.match(landing, /href="\/guias#roteiro"/u);
   assert.match(landing, /href="\/amostra"/u);
   assert.match(sample, /isAccessibleForFree: true/u);
   assert.match(sample, /serializeJsonLd\(resource\)/u);
@@ -272,4 +276,25 @@ test("oferece conteúdo aberto desde a página inicial e preserva a revisão pen
   assert.match(hub, /href="\/amostra"/u);
   assert.equal(INDEXABLE_PUBLIC_PATHS.includes("/guias/como-estudar-por-resumos"), false);
   assert.equal((logo.match(/sizes="/gu) ?? []).length, 2);
+});
+
+test("resumos gratuitos são explícitos e independentes de dados de assinantes", async () => {
+  assert.equal(new Set(OPEN_GUIDE_PATHS).size, 3);
+  const template = await read("src/components/landing/open-guide.tsx");
+  assert.match(template, /isAccessibleForFree: true/u);
+  assert.match(template, /serializeJsonLd/u);
+  for (const guide of Object.values(OPEN_GUIDES)) {
+    assert.equal(INDEXABLE_PUBLIC_PATHS.filter(path => path === guide.path).length, 1);
+    assert.equal(isPublicPageRequest("GET", guide.path), true);
+    assert.equal(isPublicPageRequest("HEAD", guide.path), true);
+    assert.equal(isPublicPageRequest("POST", guide.path), false);
+    assert.equal(isPublicPageRequest("GET", guide.path + "/privado"), false);
+    assert.equal(isPublicPageRequest("GET", guide.path.slice(6)), false);
+    const page = await read("src/app/(institutional)" + guide.path + "/page.tsx");
+    assert.match(page, /createPublicPageMetadata\(guide\)/u);
+    assert.match(page, /source="https:\/\/www\.planalto\.gov\.br/u);
+    assert.doesNotMatch(page + template, /supabase|createAdminClient|dangerouslySetInnerHTML|index: false/u);
+    assert.equal((page.match(/, (?:true|false), "/gu) ?? []).length, 2);
+    assert.equal(createPublicPageMetadata(guide).alternates.canonical, SITE_ORIGIN + "/resumos" + guide.path);
+  }
 });

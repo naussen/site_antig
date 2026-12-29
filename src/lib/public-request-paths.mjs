@@ -1,3 +1,4 @@
+import { OPEN_GUIDE_PATHS } from "./open-guides.mjs";
 const SAFE_PUBLIC_METHODS = new Set(["GET", "HEAD"]);
 
 export const SESSION_AWARE_REQUEST_HEADER = "x-pro-session-aware";
@@ -10,6 +11,7 @@ const PUBLIC_PAGE_PATHS = new Set([
   "/politica-de-ia",
   "/correcoes",
   "/guias",
+  ...OPEN_GUIDE_PATHS,
   "/guias/como-estudar-por-resumos",
   "/termos",
   "/privacidade",

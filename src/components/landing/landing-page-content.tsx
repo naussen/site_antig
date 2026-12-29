@@ -1,4 +1,5 @@
 import { BrandLogo } from "@/components/brand/concursos-logo";
+import { OPEN_GUIDES } from "@/lib/open-guides.mjs";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { SiteStructuredData } from "@/components/seo/site-structured-data";
@@ -69,14 +70,22 @@ export function LandingPageContent() {
             <QuestionsPreview />
           </div>
           <section aria-labelledby="estudo-aberto" className="grid gap-6 border-t border-[var(--border)] py-10 md:grid-cols-2">
-            <h2 id="estudo-aberto" className="font-serif text-4xl tracking-tight">O que estudar hoje?</h2>
+            <div>
+              <h2 id="estudo-aberto" className="font-serif text-4xl tracking-tight">O que estudar hoje?</h2>
+              <p className="mb-2 mt-5 leading-7">Resumos gratuitos com questões comentadas</p>
+              {Object.values(OPEN_GUIDES).map(guide => (
+                <Link key={guide.path} prefetch={false} href={guide.path} className="flex min-h-11 items-center gap-2 font-semibold underline underline-offset-4">
+                  {guide.name} <ArrowRight aria-hidden size={16} />
+                </Link>
+              ))}
+            </div>
             <div className="space-y-4 leading-7">
               <div>
                 <Link href="/amostra" className="inline-flex min-h-11 items-center font-bold underline underline-offset-4">Soberania popular na Constituição</Link>
                 <p>Confira o art. 1º e descubra por que uma palavra pode mudar o gabarito da questão.</p>
               </div>
               <div>
-                <Link prefetch={false} href="/guias" className="inline-flex min-h-11 items-center font-bold underline underline-offset-4">Plano de estudo de 30 minutos</Link>
+                <Link prefetch={false} href="/guias#roteiro" className="inline-flex min-h-11 items-center font-bold underline underline-offset-4">Plano de estudo de 30 minutos</Link>
                 <p>Divida o tempo entre leitura, prática e revisão. Use o modelo de caderno de erros para decidir o que retomar amanhã.</p>
               </div>
             </div>
