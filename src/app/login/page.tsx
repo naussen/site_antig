@@ -40,10 +40,10 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
             className="text-2xl font-bold mb-2"
             style={{ color: "var(--text-primary)" }}
           >
-            Bem-vindo de volta
+            {returnTo === "/resumos/dashboard/assinatura" ? "Um mês grátis" : "Bem-vindo de volta"}
           </h1>
           <p className="text-sm" style={{ color: "var(--text-secondary)" }}>
-            Faça login para salvar seu progresso e anotações.
+            {returnTo === "/resumos/dashboard/assinatura" ? "Entre com o Google. Depois, confirme seu celular brasileiro por SMS para ativar o teste." : "Faça login para salvar seu progresso e anotações."}
           </p>
         </div>
 

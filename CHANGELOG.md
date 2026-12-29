@@ -1,3 +1,8 @@
+## 2026-12-28 — Degustação de lançamento
+
+- Página inicial com questão interativa, amostra e oferta de um mês gratuito sem renovação.
+- Ativação exige Google e SMS brasileiro, condicionada à migração 056 e à configuração do provedor.
+
 ## 2026-12-26 — Estabilização do ambiente compartilhado
 
 - A G2 retira cópias locais e material de auditoria da varredura do projeto e atualiza dependências indiretas sinalizadas na auditoria de produção.

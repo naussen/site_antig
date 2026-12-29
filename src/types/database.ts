@@ -859,3 +859,12 @@ export interface SectionWithUserData extends SectionRow {
 
 /** Tema visual da aplicação */
 export type Theme = 'light' | 'dark' | 'sepia';
+
+export type LaunchSmsStep = {
+  p_step: "reserve" | "sent" | "check" | "approve";
+  p_user: string;
+  p_google: string;
+  p_phone: string;
+  p_request?: string;
+  p_sid?: string;
+};

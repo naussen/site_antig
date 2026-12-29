@@ -4,7 +4,7 @@ import { createPublicPageMetadata } from "@/lib/seo.mjs";
 export const metadata = createPublicPageMetadata({
   title: "PRO Concursos — Plataforma de estudos para concursos públicos",
   description:
-    "Resumos jurídicos estruturados, questões comentadas, legislação oficial e ferramentas de estudo em uma única assinatura mensal.",
+    "Resumos, questões comentadas e legislação para concursos. Conheça a promoção de lançamento de um mês grátis com Google e SMS brasileiro.",
   path: "/",
   absoluteTitle: true,
 });

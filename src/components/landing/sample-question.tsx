@@ -2,7 +2,7 @@
 
 import { useRef, useState } from "react";
 
-export function SampleQuestion() {
+export function SampleQuestion({ preview = false }: { preview?: boolean }) {
   const [answer, setAnswer] = useState<boolean | null>(null);
   const firstAnswerRef = useRef<HTMLButtonElement>(null);
 
@@ -12,9 +12,9 @@ export function SampleQuestion() {
   }
 
   return (
-    <section aria-labelledby="sample-question-title" className="border-t border-[var(--border)] pt-8">
+    <section aria-labelledby="sample-question-title" className={preview ? "" : "border-t border-[var(--border)] pt-8"}>
       <p className="text-xs font-bold uppercase tracking-widest text-[var(--accent)]">Pratique · questão autoral C/E</p>
-      <h2 id="sample-question-title" className="mt-3 text-2xl font-extrabold">Teste o que acabou de ler</h2>
+      <h2 id="sample-question-title" className="mt-3 text-2xl font-extrabold">{preview ? "Certo ou errado?" : "Teste o que acabou de ler"}</h2>
       <p id="sample-question-statement" className="mt-4 text-lg leading-8 text-[var(--text-secondary)]">
         Segundo a Constituição Federal, o povo exerce o poder exclusivamente por meio de representantes eleitos.
       </p>
@@ -39,7 +39,7 @@ export function SampleQuestion() {
             <p className="mt-3 leading-7 text-[var(--text-secondary)]">
               O art. 1º, parágrafo único, prevê o exercício por meio de representantes eleitos ou diretamente, nos termos da Constituição. Por isso, a palavra “exclusivamente” torna a afirmação incorreta.
             </p>
-            <p className="mt-3 text-sm text-[var(--text-muted)]">Comentário baseado apenas na literalidade do dispositivo reproduzido acima.</p>
+            <p className="mt-3 text-sm text-[var(--text-muted)]">{preview ? "Constituição Federal, art. 1º, parágrafo único." : "Comentário baseado apenas na literalidade do dispositivo reproduzido acima."}</p>
           </div>
         )}
       </div>

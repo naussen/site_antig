@@ -1,3 +1,5 @@
+import { TrialForm } from "./trial-form";
+import { launchConfig } from "@/lib/launch-config";
 import Link from "next/link";
 import { Check, CreditCard, RefreshCw, ShieldCheck, Sparkles, WalletCards } from "lucide-react";
 import { redirect } from "next/navigation";
@@ -44,6 +46,21 @@ export default async function SubscriptionPage({
     "provider" | "provider_subscription_id" | "status" | "access_until"
   > | null;
   const isAdmin = user.app_metadata?.role === "admin";
+  const trialEnabled = Boolean(launchConfig());
+  const trial = !isAdmin && (trialEnabled || hasContentAccess)
+    ? await supabase.rpc("launch_trial_end")
+    : null;
+  const end = typeof trial?.data?.ends_at === "string" ? new Date(trial.data.ends_at) : null;
+  if (hasContentAccess && end && trial?.data?.active && !trial.data.paid) {
+    return (
+      <main className="mx-auto w-full max-w-3xl px-6 py-10">
+        <DashboardBackLink />
+        <h1 className="mt-8 font-serif text-4xl">Seu mês grátis está ativo</h1>
+        <p className="my-5 leading-7">Estude até {end.toLocaleString("pt-BR", { timeZone: "America/Sao_Paulo", dateStyle: "long", timeStyle: "short" })} (horário de Brasília). O acesso termina sozinho, sem cobrança.</p>
+        <Link href="/dashboard" className="inline-flex min-h-11 items-center font-bold underline">Continuar estudando</Link>
+      </main>
+    );
+  }
   const mercadoPagoEnabled = Boolean(
     process.env.MERCADO_PAGO_ACCESS_TOKEN &&
     process.env.MERCADO_PAGO_WEBHOOK_SECRET &&
@@ -115,15 +132,20 @@ export default async function SubscriptionPage({
     return (
       <main className="min-h-screen bg-[var(--bg-primary)] px-4 py-6 sm:px-6 md:px-10 md:py-10">
         <div className="mx-auto max-w-5xl">
+          {trialEnabled && trial && !trial.error && !end &&
+            entitlement?.status !== "pending" && entitlement?.status !== "past_due" && <TrialForm />}
+          {end && trial?.data?.active === false && (
+            <p className="mb-6 text-lg">Seu mês grátis terminou. Para continuar estudando, escolha uma forma de pagamento.</p>
+          )}
           <header className="relative overflow-hidden rounded-3xl border border-[var(--accent)] bg-gradient-to-br from-[var(--accent-soft)] via-[var(--bg-card)] to-[var(--bg-card)] p-6 shadow-xl sm:p-10">
             <div className="pointer-events-none absolute -right-20 -top-24 h-64 w-64 rounded-full bg-[var(--accent-soft)] blur-3xl" />
             <div className="relative grid items-center gap-8 md:grid-cols-[1fr_19rem]">
               <div>
                 <p className="inline-flex items-center gap-2 rounded-full bg-[var(--accent)] px-4 py-2 text-xs font-extrabold uppercase tracking-[0.14em] text-white">
-                  <Sparkles size={15} aria-hidden="true" /> Oferta especial de lançamento
+                  <Sparkles size={15} aria-hidden="true" /> Assinatura paga
                 </p>
                 <h1 className="mt-6 max-w-2xl text-3xl font-black leading-tight tracking-tight text-[var(--text-primary)] sm:text-4xl md:text-5xl">
-                  Prepare-se melhor com todo o ecossistema PRO Concursos
+                  Plano mensal do PRO Concursos
                 </h1>
                 <p className="mt-5 max-w-2xl text-base leading-7 text-[var(--text-secondary)] sm:text-lg">
                   Uma assinatura mensal para estudar com conteúdo organizado, revisão ativa e ferramentas que acompanham sua evolução.
