@@ -34,6 +34,33 @@ test("gera somente URLs públicas canônicas", () => {
     "/guias/atos-administrativos",
     "/guias/direitos-fundamentais",
     "/guias/principios-tributarios",
+    "/guias/direitos-do-administrado",
+    "/guias/requerimento-administrativo",
+    "/guias/competencia-delegacao-avocacao",
+    "/guias/impedimento-e-suspeicao",
+    "/guias/intimacao-administrativa",
+    "/guias/provas-no-processo-administrativo",
+    "/guias/dever-de-decidir",
+    "/guias/recursos-administrativos",
+    "/guias/prazos-administrativos",
+    "/guias/fundamentos-da-republica",
+    "/guias/inviolabilidade-do-domicilio",
+    "/guias/direito-de-peticao",
+    "/guias/remedios-constitucionais",
+    "/guias/direitos-politicos-voto",
+    "/guias/concurso-publico",
+    "/guias/fiscalizacao-contabil",
+    "/guias/comissoes-parlamentares-de-inquerito",
+    "/guias/emenda-constitucional",
+    "/guias/competencia-tributaria",
+    "/guias/taxas-tributarias",
+    "/guias/obrigacao-tributaria",
+    "/guias/sujeito-passivo-tributario",
+    "/guias/solidariedade-tributaria",
+    "/guias/domicilio-tributario",
+    "/guias/lancamento-tributario",
+    "/guias/suspensao-do-credito-tributario",
+    "/guias/certidao-negativa-de-debitos",
     "/termos",
     "/privacidade",
     "/suporte",
@@ -279,7 +306,14 @@ test("oferece conteúdo aberto desde a página inicial e preserva a revisão pen
 });
 
 test("resumos gratuitos são explícitos e independentes de dados de assinantes", async () => {
-  assert.equal(new Set(OPEN_GUIDE_PATHS).size, 3);
+  assert.equal(new Set(OPEN_GUIDE_PATHS).size, 30);
+  const guides = Object.values(OPEN_GUIDES);
+  assert.equal(new Set(guides.map(item => item.title)).size, 30);
+  assert.equal(new Set(guides.map(item => item.description)).size, 30);
+  for (const area of ["Administrativo", "Constitucional", "Tributário"]) {
+    assert.equal(guides.filter(item => item.subject === "Direito " + area).length, 10);
+  }
+  const statements = new Set();
   const template = await read("src/components/landing/open-guide.tsx");
   assert.match(template, /isAccessibleForFree: true/u);
   assert.match(template, /serializeJsonLd/u);
@@ -291,12 +325,18 @@ test("resumos gratuitos são explícitos e independentes de dados de assinantes"
     assert.equal(isPublicPageRequest("GET", guide.path + "/privado"), false);
     assert.equal(isPublicPageRequest("GET", guide.path.slice(6)), false);
     const page = await read("src/app/(institutional)" + guide.path + "/page.tsx");
+    assert.match(page, /example="[^"]+"/u);
+    for (const [, statement] of page.matchAll(/\["([^"]+)", (?:true|false), "/gu)) {
+      assert.equal(statements.has(statement), false);
+      statements.add(statement);
+    }
     assert.match(page, /createPublicPageMetadata\(guide\)/u);
     assert.match(page, /source="https:\/\/www\.planalto\.gov\.br/u);
     assert.doesNotMatch(page + template, /supabase|createAdminClient|dangerouslySetInnerHTML|index: false/u);
     assert.equal((page.match(/, (?:true|false), "/gu) ?? []).length, 2);
     assert.equal(createPublicPageMetadata(guide).alternates.canonical, SITE_ORIGIN + "/resumos" + guide.path);
   }
+  assert.equal(statements.size, 60);
 });
 
 test("identifica apenas a página inicial no Bing Webmaster Tools", () => {

@@ -1,5 +1,5 @@
 import { BrandLogo } from "@/components/brand/concursos-logo";
-import { OPEN_GUIDES } from "@/lib/open-guides.mjs";
+import { FEATURED_GUIDES, OPEN_GUIDE_PATHS } from "@/lib/open-guides.mjs";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { SiteStructuredData } from "@/components/seo/site-structured-data";
@@ -73,11 +73,14 @@ export function LandingPageContent() {
             <div>
               <h2 id="estudo-aberto" className="font-serif text-4xl tracking-tight">O que estudar hoje?</h2>
               <p className="mb-2 mt-5 leading-7">Resumos gratuitos com questões comentadas</p>
-              {Object.values(OPEN_GUIDES).map(guide => (
+              {FEATURED_GUIDES.map(guide => (
                 <Link key={guide.path} prefetch={false} href={guide.path} className="flex min-h-11 items-center gap-2 font-semibold underline underline-offset-4">
                   {guide.name} <ArrowRight aria-hidden size={16} />
                 </Link>
               ))}
+              <Link prefetch={false} href="/guias#resumos" className="flex min-h-11 items-center font-bold underline underline-offset-4">
+                Ver os {OPEN_GUIDE_PATHS.length} resumos gratuitos
+              </Link>
             </div>
             <div className="space-y-4 leading-7">
               <div>

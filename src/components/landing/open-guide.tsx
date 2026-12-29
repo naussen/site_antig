@@ -14,6 +14,9 @@ type GuideProps = {
 };
 
 export function OpenGuide({ guide, reference, source, lead, sections, example, questions }: GuideProps) {
+  const subject = Object.values(OPEN_GUIDES).filter(item => item.subject === guide.subject);
+  const index = subject.findIndex(item => item.path === guide.path);
+  const related = [subject[(index + subject.length - 1) % subject.length], subject[(index + 1) % subject.length]];
   const resource = {
     "@context": "https://schema.org",
     "@type": "LearningResource",
@@ -38,7 +41,7 @@ export function OpenGuide({ guide, reference, source, lead, sections, example, q
       <article>
         <header className="mt-6 border-b border-[var(--border)] pb-8">
           <p className="text-sm font-semibold text-[var(--text-secondary)]">{guide.subject} · Resumo gratuito</p>
-          <h1 className="mt-3 font-serif text-4xl leading-tight tracking-tight sm:text-5xl">{guide.title}</h1>
+          <h1 className="mt-3 font-serif text-3xl [overflow-wrap:anywhere] leading-tight tracking-tight sm:text-5xl">{guide.title}</h1>
           <p className="mt-5 text-lg leading-8">{lead}</p>
           <a href="#questoes" className="mt-3 inline-flex min-h-11 items-center underline underline-offset-4">Ir às questões comentadas</a>
         </header>
@@ -69,14 +72,15 @@ export function OpenGuide({ guide, reference, source, lead, sections, example, q
         </section>
         <footer className="mt-5 space-y-3 border-t border-[var(--border)] pt-6 text-sm leading-6">
           <p>Fonte oficial · <a href={source} className="underline underline-offset-4">{reference}</a></p>
-          <p>Resumo e questões autorais elaborados com apoio de IA. Conferência automatizada dos dispositivos em <time dateTime="2026-12-28">28/12/2026</time>. <Link href="/contato" className="underline">Informar um erro</Link></p>
+          <p>Resumo e questões autorais elaborados com apoio de IA. Revisão editorial e conferência legal automatizadas em <time dateTime="2026-12-29">29/12/2026</time>. <Link href="/contato" className="underline">Informar um erro</Link></p>
         </footer>
       </article>
       <nav className="mt-10" aria-label="Outros resumos">
         <h2 className="font-serif text-2xl">Continue revisando</h2>
-        {Object.values(OPEN_GUIDES).filter(other => other.path !== guide.path).map(other => (
-          <Link key={other.path} href={other.path} className="flex min-h-11 items-center underline underline-offset-4">{other.title}</Link>
+        {related.map(other => (
+          <Link key={other.path} prefetch={false} href={other.path} className="flex min-h-11 items-center underline underline-offset-4">{other.title}</Link>
         ))}
+        <Link href="/guias#resumos" className="flex min-h-11 items-center font-semibold underline">Todos os resumos gratuitos</Link>
         <Link href="/guias#caderno-de-erros" className="flex min-h-11 items-center underline underline-offset-4">Montar meu caderno de erros</Link>
         <Link href="/login" prefetch={false} className="mt-4 inline-flex min-h-11 items-center rounded-md bg-[var(--text-primary)] px-5 font-semibold text-[var(--bg-primary)]">Entrar na área do assinante</Link>
       </nav>

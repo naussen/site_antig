@@ -10,23 +10,32 @@ export const metadata = createPublicPageMetadata({
 });
 
 export default function GuidesPage() {
+  const guides = Object.values(OPEN_GUIDES);
+  const subjects = [...new Set(guides.map(guide => guide.subject))];
   return (
     <main className="mx-auto w-full max-w-5xl px-5 py-12 sm:px-8 sm:py-16">
       <p className="text-xs font-bold uppercase tracking-[0.16em] text-[var(--accent)]">Conteúdo gratuito</p>
       <h1 className="mt-3 max-w-3xl text-4xl font-black tracking-tight">Guias de estudo para concursos</h1>
-      <p className="mt-5 max-w-3xl text-lg leading-8 text-[var(--text-secondary)]">Tem meia hora para estudar? Separe um tópico do edital, uma questão sobre ele e uma folha para anotar o que faltou. O roteiro abaixo pode ser feito sem cadastro.</p>
+      <p className="mt-5 max-w-3xl text-lg leading-8 text-[var(--text-secondary)]">Escolha entre {guides.length} resumos gratuitos. Cada um traz um exemplo e duas questões comentadas para resolver sem cadastro.</p>
 
-      <section className="mt-8 max-w-3xl" aria-labelledby="resumos">
+      <section className="mt-8" aria-labelledby="resumos">
         <h2 id="resumos" className="font-serif text-3xl">Resumos por disciplina</h2>
-        <ul className="mt-4 divide-y divide-[var(--border)] border-y border-[var(--border)]">
-          {Object.values(OPEN_GUIDES).map(guide => (
-            <li key={guide.path} className="py-5">
-              <p className="text-sm text-[var(--text-secondary)]">{guide.subject}</p>
-              <h3><Link prefetch={false} href={guide.path} className="inline-flex min-h-11 items-center text-lg font-bold underline underline-offset-4">{guide.title}</Link></h3>
-              <p className="leading-7">{guide.description}</p>
-            </li>
+        <div className="mt-6 grid gap-8 lg:grid-cols-3">
+          {subjects.map(subject => (
+            <section key={subject}>
+              <h3 className="text-xl font-bold">{subject}</h3>
+              <ul className="mt-3 divide-y divide-[var(--border)] border-y border-[var(--border)]">
+                {guides.filter(guide => guide.subject === subject).map(guide => (
+                  <li key={guide.path}>
+                    <Link prefetch={false} href={guide.path} className="flex min-h-11 items-center py-3 leading-6 underline decoration-[var(--border)] underline-offset-4 hover:decoration-current">
+                      {guide.title}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </section>
           ))}
-        </ul>
+        </div>
       </section>
       <section id="roteiro" className="mt-10 max-w-3xl scroll-mt-6" aria-labelledby="plano">
         <h2 id="plano" className="font-serif text-3xl">Como estudar para concursos em 30 minutos</h2>
@@ -68,7 +77,7 @@ export default function GuidesPage() {
       </section>
 
       <aside className="mt-10 rounded-2xl border border-[var(--border)] bg-[var(--bg-card)] p-6 text-sm leading-6 text-[var(--text-secondary)]">
-        <p><strong className="text-[var(--text-primary)]">Transparência:</strong> os guias podem ser estruturados com apoio de inteligência artificial, mas passam por conferência editorial manual. Consulte a <Link href="/metodologia-editorial" className="font-bold text-[var(--accent)] underline underline-offset-4">metodologia editorial</Link> e a <Link href="/politica-de-ia" className="font-bold text-[var(--accent)] underline underline-offset-4">política de IA</Link>.</p>
+        <p><strong className="text-[var(--text-primary)]">Transparência:</strong> os resumos por disciplina foram elaborados com apoio de IA e passaram por revisão automatizada com base nas fontes oficiais indicadas. Consulte a <Link href="/metodologia-editorial" className="font-bold text-[var(--accent)] underline underline-offset-4">metodologia editorial</Link> e a <Link href="/politica-de-ia" className="font-bold text-[var(--accent)] underline underline-offset-4">política de IA</Link>.</p>
       </aside>
     </main>
   );
