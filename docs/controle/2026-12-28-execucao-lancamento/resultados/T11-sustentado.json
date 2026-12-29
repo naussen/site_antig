@@ -1,0 +1,176 @@
+{
+  "version": "PostgreSQL 18.7 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit",
+  "topics": 373,
+  "sections": 2162,
+  "questions": 1025,
+  "laws": 106,
+  "fragments": 98329,
+  "largest": 10218,
+  "stages": [
+    {
+      "stage": "aquecimento",
+      "clients": 10,
+      "seconds": 60,
+      "failed": 0,
+      "start_utc": "2026-12-29T17:03:47.951498+00:00",
+      "end_utc": "2026-12-29T17:04:48.087661+00:00",
+      "host_cpu_pct": 6.1,
+      "writes": 20,
+      "stored_delta": 20,
+      "journeys": {
+        "resumos": {
+          "n": 52,
+          "p95_ms": 13.701
+        },
+        "questoes": {
+          "n": 29,
+          "p95_ms": 8.601
+        },
+        "legis": {
+          "n": 41,
+          "p95_ms": 10.458
+        },
+        "gravacao": {
+          "n": 20,
+          "p95_ms": 11.347
+        },
+        "planner": {
+          "n": 14,
+          "p95_ms": 15.128
+        }
+      }
+    },
+    {
+      "stage": "p25",
+      "clients": 25,
+      "seconds": 1800,
+      "failed": 0,
+      "start_utc": "2026-12-29T17:04:48.155433+00:00",
+      "end_utc": "2026-12-29T17:34:47.730637+00:00",
+      "host_cpu_pct": 5.0,
+      "writes": 1121,
+      "stored_delta": 1121,
+      "journeys": {
+        "resumos": {
+          "n": 3986,
+          "p95_ms": 13.248
+        },
+        "questoes": {
+          "n": 2763,
+          "p95_ms": 13.257
+        },
+        "legis": {
+          "n": 2272,
+          "p95_ms": 13.353
+        },
+        "gravacao": {
+          "n": 1121,
+          "p95_ms": 14.481
+        },
+        "planner": {
+          "n": 1152,
+          "p95_ms": 13.58
+        }
+      }
+    },
+    {
+      "stage": "p50",
+      "clients": 50,
+      "seconds": 1800,
+      "failed": 0,
+      "start_utc": "2026-12-29T17:34:47.796126+00:00",
+      "end_utc": "2026-12-29T18:04:47.832360+00:00",
+      "host_cpu_pct": 2.8,
+      "writes": 2297,
+      "stored_delta": 2297,
+      "journeys": {
+        "resumos": {
+          "n": 7732,
+          "p95_ms": 14.391
+        },
+        "questoes": {
+          "n": 5540,
+          "p95_ms": 14.292
+        },
+        "legis": {
+          "n": 4379,
+          "p95_ms": 14.281
+        },
+        "gravacao": {
+          "n": 2297,
+          "p95_ms": 15.3
+        },
+        "planner": {
+          "n": 2242,
+          "p95_ms": 14.177
+        }
+      }
+    },
+    {
+      "stage": "p100",
+      "clients": 100,
+      "seconds": 1800,
+      "failed": 0,
+      "start_utc": "2026-12-29T18:04:47.905189+00:00",
+      "end_utc": "2026-12-29T18:34:47.911534+00:00",
+      "host_cpu_pct": 3.0,
+      "writes": 4454,
+      "stored_delta": 4454,
+      "journeys": {
+        "resumos": {
+          "n": 15583,
+          "p95_ms": 14.258
+        },
+        "questoes": {
+          "n": 11307,
+          "p95_ms": 14.275
+        },
+        "legis": {
+          "n": 9053,
+          "p95_ms": 14.352
+        },
+        "gravacao": {
+          "n": 4454,
+          "p95_ms": 15.002
+        },
+        "planner": {
+          "n": 4478,
+          "p95_ms": 14.323
+        }
+      }
+    },
+    {
+      "stage": "sustentado",
+      "clients": 50,
+      "seconds": 7200,
+      "failed": 0,
+      "start_utc": "2026-12-29T18:34:47.996725+00:00",
+      "end_utc": "2026-12-29T20:34:48.096507+00:00",
+      "host_cpu_pct": 6.2,
+      "writes": 9101,
+      "stored_delta": 9101,
+      "journeys": {
+        "resumos": {
+          "n": 31463,
+          "p95_ms": 15.098
+        },
+        "questoes": {
+          "n": 22552,
+          "p95_ms": 15.08
+        },
+        "legis": {
+          "n": 18090,
+          "p95_ms": 15.101
+        },
+        "gravacao": {
+          "n": 9101,
+          "p95_ms": 16.028
+        },
+        "planner": {
+          "n": 9128,
+          "p95_ms": 15.165
+        }
+      }
+    }
+  ]
+}

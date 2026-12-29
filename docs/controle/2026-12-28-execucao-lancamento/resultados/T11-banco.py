@@ -8,6 +8,7 @@ import socket
 import subprocess
 import sys
 import tempfile
+from datetime import datetime, timezone
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
@@ -113,21 +114,40 @@ def run(root):
                                   backup_active_at_end=overlap_at_end))
             print(json.dumps(stats, indent=2))
             return
+        sustained = sys.argv[1:] == ["--sustentado"]
+        if sustained:
+            query("""
+                create table catalogo as
+                select row_number() over(order by topico) as posicao, topico
+                from (select distinct topico from secao) ativos;
+                analyze catalogo;
+            """)
+            topic_count = int(query("select count(*) from catalogo"))
+        else:
+            topic_count = len(topics)
         scripts = []
         for i, sql in enumerate(QUERIES):
+            if sustained and i == 0:
+                sql = "select corpo from secao where topico=(select topico from catalogo where posicao=:topic);"
             script = root / f"j{i}.sql"
             script.write_text(
-                f"\\set topic random(1,{len(topics)})\n\\set q random(1,{len(questions)})\n"
+                f"\\set topic random(1,{topic_count})\n\\set q random(1,{len(questions)})\n"
                 f"\\set law random(1,{len(laws)})\n\\set student random(1,500)\n" + sql, "ascii")
             scripts.extend(["-f", f"{script}@{[35,25,20,10,10][i]}"])
         results = []
-        for tag, clients, seconds in [("aquecimento",5,10),("p25",25,60),("p50",50,60),("p100",100,60)]:
+        stages = [("aquecimento",5,10),("p25",25,60),("p50",50,60),("p100",100,60)]
+        if sustained:
+            stages = [("aquecimento", 10, 60), ("p25", 25, 1800), ("p50", 50, 1800),
+                      ("p100", 100, 1800), ("sustentado", 50, 7200)]
+        for tag, clients, seconds in stages:
+            started = datetime.now(timezone.utc)
             before = int(query("select count(*) from nota"))
             idle0, total0 = host_times()
             output = command("pgbench", "-n", "-c", str(clients), "-j", "4", "-T", str(seconds),
                              "-R", str(clients / 4), "--random-seed=11500", "-l",
                              f"--log-prefix={tag}", *scripts)
             idle1, total1 = host_times()
+            finished = datetime.now(timezone.utc)
             times = [[] for _ in NAMES]
             for log in root.glob(tag + ".*"):
                 for line in log.read_text("ascii").splitlines():
@@ -137,11 +157,14 @@ def run(root):
             failed = next(line for line in output.splitlines() if "failed transactions:" in line)
             failed_count = int(failed.split(":")[1].split()[0])
             results.append(dict(stage=tag, clients=clients, seconds=seconds, failed=failed_count,
+                start_utc=started.isoformat(), end_utc=finished.isoformat(),
                 host_cpu_pct=round(100*(1-(idle1-idle0)/(total1-total0)),1),
                 writes=len(times[3]), stored_delta=after-before,
                 journeys={name:dict(n=len(vals),p95_ms=sorted(vals)[math.ceil(.95*len(vals))-1]
                                     if vals else None) for name,vals in zip(NAMES,times)}))
-        print(json.dumps(dict(version=query("select version()"), topics=len(topics),sections=len(sections),
+            if sustained:
+                print(json.dumps(results[-1]), file=sys.stderr, flush=True)
+        print(json.dumps(dict(version=query("select version()"), topics=topic_count,sections=len(sections),
               questions=len(questions),laws=len(laws),fragments=sum(laws),largest=max(laws),
               stages=results), indent=2))
     finally:

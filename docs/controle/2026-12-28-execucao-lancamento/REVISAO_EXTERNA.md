@@ -6,3 +6,6 @@ Verificados 17 destinos internos, 17 instruções copiáveis, 17 nomes distintos
 Entrega apenas documental. Os resultados operacionais serão produzidos ao executar os prompts. A premissa é de 500 contas totais, com ensaio adicional caso sejam exigidas 500 simultâneas. Validar em especial a correspondência entre versão publicada e auditada, a recuperação integral e a capacidade do ambiente real.
 ## Arquivos
 CONTROLE.md, TAREFAS.md e REVISAO_EXTERNA.md nesta pasta. Conferir com git diff 2eb744c..HEAD por caminho.
+
+## Revisão da retomada da T11
+Em 29/12/2026, comparados os quatro intervalos de carga SQL, as contagens de inserções e os picos de conexões com os arquivos T11-sustentado.json e T11-conexoes.csv. Alterações desde c674043 no controle, relatório, gerador, duas evidências e esta revisão. Distinguir 500 identidades numéricas de sessões autenticadas e conferir a margem real com a aplicação e os serviços de homologação. O ensaio isolado deixa em aberto o aceite comercial e as medições de tráfego por jornada.
