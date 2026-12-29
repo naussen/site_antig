@@ -1,4 +1,5 @@
 ## 2026-12-28 — Resumos gratuitos
+- Identificação pública da página inicial para verificação no Bing Webmaster Tools.
 - Três páginas públicas de Direito com exemplos, seis questões comentadas e fontes legais. A inicial, os guias e o mapa do site apontam para os três endereços. O acervo completo mantém a exigência de acesso ativo.
 
 ## 2026-12-28 — Busca orgânica

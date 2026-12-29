@@ -44,6 +44,10 @@ export function createPublicPageMetadata({
     title: absoluteTitle ? { absolute: title } : title,
     description,
     alternates: { canonical: url },
+    // Identificação pública da página inicial no Bing Webmaster Tools.
+    ...(path === "/" ? {
+      verification: { other: { "msvalidate.01": "2E04ACC58CB5F110FA72F0BA59525263" } },
+    } : {}),
     openGraph: {
       title,
       description,

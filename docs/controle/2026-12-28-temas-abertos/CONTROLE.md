@@ -6,10 +6,11 @@ Publicar três resumos autorais sem cadastro com questões comentadas, fonte ofi
 
 ## Checklist
 - [x] Search Console do domínio já verificado, sitemap processado em 25/12. Relatório de 28 dias com quatro indicadores habilitados.
-- [!] Bing aguardando consentimento pessoal para compartilhar dados básicos com o serviço. Revisão automática bloqueou o prosseguimento.
+- [x] Bing com sessão disponível após bloqueio inicial do login pela revisão automática. Domínio cadastrado manualmente com a mesma conta do Search Console. Identificação pública msvalidate.01 em seo.mjs. Conferência final pelo painel após publicação.
+- [x] Versão 1d63bfb no ar, 14 URLs canônicas no sitemap com HTTP 200.
 - [x] Planalto, Lei 9.784/1999 e CF, arts. 5º, 150 e 153 · Fontes legais e redação das três páginas
 - [x] OPEN_GUIDE_PATHS em seo.mjs e public-request-paths.mjs · Navegação, metadados, isolamento e mapa do site
-- [x] 295 testes aprovados, tipos, lint e build aprovados. Chrome sem sessão, 18 combinações de tema, largura e assunto, dois redirecionamentos privados.
+- [x] 296 testes aprovados, tipos, lint e build aprovados. Chrome sem sessão, 18 combinações de tema, largura e assunto, dois redirecionamentos privados.
 - [x] [Revisão e acompanhamento](REVISAO_EXTERNA.md)
 
 ## Decisões e próxima ação

@@ -298,3 +298,9 @@ test("resumos gratuitos são explícitos e independentes de dados de assinantes"
     assert.equal(createPublicPageMetadata(guide).alternates.canonical, SITE_ORIGIN + "/resumos" + guide.path);
   }
 });
+
+test("identifica apenas a página inicial no Bing Webmaster Tools", () => {
+  const page = (path) => createPublicPageMetadata({ path, title: SITE_NAME, description: SITE_NAME });
+  assert.match(page("/").verification.other["msvalidate.01"], /^[A-F0-9]{32}$/u);
+  for (const path of INDEXABLE_PUBLIC_PATHS) assert.equal(page(path).verification, undefined);
+});
