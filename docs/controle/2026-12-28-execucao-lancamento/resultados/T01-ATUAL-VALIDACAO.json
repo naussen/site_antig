@@ -1,0 +1,59 @@
+{
+  "escopo": "extrato atual de metadados/hashes, sem texto integral de todos os itens; leitura autenticada parcial",
+  "atomico_entre_modulos": false,
+  "arquivos": [
+    {
+      "arquivo": "T01-ATUAL-ESQUEMA.json",
+      "bytes": 14059,
+      "sha256": "e3eb71780cab53a88056897abf76f7ca38a591a3d305b35a04940986fa06c7a8"
+    },
+    {
+      "arquivo": "T01-ATUAL-EXTRATO-RESUMOS.json",
+      "bytes": 1310602,
+      "sha256": "76411ed857e9780fe1ba861a54412ed1d459c4566fd0529e69caff63c1ab9f27"
+    },
+    {
+      "arquivo": "T01-ATUAL-EXTRATO-QUESTOES-LEGIS.json",
+      "bytes": 2274948,
+      "sha256": "93bbb6384da2385a3c4b9946e61dd16db0a46a23fd608fb9817c1ad6d2ccd31d"
+    },
+    {
+      "arquivo": "T01-ATUAL-LEITOR.json",
+      "bytes": 353719,
+      "sha256": "b551030edb12aa1896b287255d1c2a1b8ac6044da5e4db37d4e9eeb9b2458f34"
+    }
+  ],
+  "totais": {
+    "cadastros_resumos": 549,
+    "ativos_resumos": 542,
+    "resumos_com_conteudo": 373,
+    "resumos_vazios": 169,
+    "secoes": 2162,
+    "questoes_publicadas": 1025,
+    "normas_publicadas": 106,
+    "fragmentos": 98329,
+    "linhas_catalogo": 1680,
+    "resumos_conferidos": 373,
+    "secoes_com_prefixo_conferido": 2075,
+    "secoes_sem_coincidencia_de_prefixo": 87
+  },
+  "verificacoes": {
+    "legis_replay_integral_igual_f4": 106,
+    "questoes_identicas_a_selecao_07_12_por_uuid_e_external_id": true,
+    "questoes_com_gabarito_e_explicacao_publicada": 1025,
+    "catalogo_chaves_unicas": 1680,
+    "anomalias": {
+      "prefixo_sem_coincidencia": 87,
+      "topico_ativo_sem_secoes": 169,
+      "secao_sem_texto": 3,
+      "enunciado_sha256_igual": 85
+    }
+  },
+  "limites": [
+    "sem revisão jurídica nova",
+    "sem conta sintética/isolamento",
+    "sem escrita remota de conteúdo",
+    "sem prova preservada individual das 1.025 questões e 106 leitores legais",
+    "recurso de leitura estruturada do navegador indisponível na retomada; interface nativa sem coleta integral por ID"
+  ]
+}

@@ -1,0 +1,668 @@
+[
+  {
+    "captured_at_utc": "2026-12-28 23:26:24.664319",
+    "database_name": "postgres",
+    "database_role": "postgres",
+    "row_security": "on",
+    "table_name": "disciplines",
+    "columns": [
+      {
+        "type": "uuid",
+        "column": "id"
+      },
+      {
+        "type": "text",
+        "column": "slug"
+      },
+      {
+        "type": "text",
+        "column": "name"
+      },
+      {
+        "type": "text",
+        "column": "status"
+      },
+      {
+        "type": "timestamp with time zone",
+        "column": "created_at"
+      },
+      {
+        "type": "timestamp with time zone",
+        "column": "updated_at"
+      }
+    ]
+  },
+  {
+    "captured_at_utc": "2026-12-28 23:26:24.664319",
+    "database_name": "postgres",
+    "database_role": "postgres",
+    "row_security": "on",
+    "table_name": "law_flashcards",
+    "columns": [
+      {
+        "type": "uuid",
+        "column": "id"
+      },
+      {
+        "type": "uuid",
+        "column": "legal_fragment_id"
+      },
+      {
+        "type": "text",
+        "column": "card_type"
+      },
+      {
+        "type": "text",
+        "column": "statement_markdown"
+      },
+      {
+        "type": "boolean",
+        "column": "correct_answer"
+      },
+      {
+        "type": "text",
+        "column": "explanation_markdown"
+      },
+      {
+        "type": "text",
+        "column": "status"
+      },
+      {
+        "type": "timestamp with time zone",
+        "column": "created_at"
+      },
+      {
+        "type": "timestamp with time zone",
+        "column": "updated_at"
+      },
+      {
+        "type": "text",
+        "column": "content_hash"
+      }
+    ]
+  },
+  {
+    "captured_at_utc": "2026-12-28 23:26:24.664319",
+    "database_name": "postgres",
+    "database_role": "postgres",
+    "row_security": "on",
+    "table_name": "law_versions",
+    "columns": [
+      {
+        "type": "uuid",
+        "column": "id"
+      },
+      {
+        "type": "uuid",
+        "column": "law_id"
+      },
+      {
+        "type": "text",
+        "column": "version_label"
+      },
+      {
+        "type": "date",
+        "column": "effective_from"
+      },
+      {
+        "type": "date",
+        "column": "effective_until"
+      },
+      {
+        "type": "text",
+        "column": "source_url"
+      },
+      {
+        "type": "text",
+        "column": "raw_source_hash"
+      },
+      {
+        "type": "text",
+        "column": "canonicalization"
+      },
+      {
+        "type": "text",
+        "column": "canonical_content_hash"
+      },
+      {
+        "type": "timestamp with time zone",
+        "column": "checked_at"
+      },
+      {
+        "type": "jsonb",
+        "column": "coverage"
+      },
+      {
+        "type": "text",
+        "column": "status"
+      },
+      {
+        "type": "uuid",
+        "column": "created_by"
+      },
+      {
+        "type": "uuid",
+        "column": "reviewed_by"
+      },
+      {
+        "type": "timestamp with time zone",
+        "column": "reviewed_at"
+      },
+      {
+        "type": "uuid",
+        "column": "published_by"
+      },
+      {
+        "type": "timestamp with time zone",
+        "column": "published_at"
+      },
+      {
+        "type": "text",
+        "column": "rejection_reason"
+      },
+      {
+        "type": "timestamp with time zone",
+        "column": "created_at"
+      },
+      {
+        "type": "timestamp with time zone",
+        "column": "updated_at"
+      }
+    ]
+  },
+  {
+    "captured_at_utc": "2026-12-28 23:26:24.664319",
+    "database_name": "postgres",
+    "database_role": "postgres",
+    "row_security": "on",
+    "table_name": "laws",
+    "columns": [
+      {
+        "type": "uuid",
+        "column": "id"
+      },
+      {
+        "type": "text",
+        "column": "slug"
+      },
+      {
+        "type": "text",
+        "column": "acronym"
+      },
+      {
+        "type": "text",
+        "column": "name"
+      },
+      {
+        "type": "text",
+        "column": "law_type"
+      },
+      {
+        "type": "text",
+        "column": "jurisdiction"
+      },
+      {
+        "type": "text",
+        "column": "official_source_url"
+      },
+      {
+        "type": "uuid",
+        "column": "current_version_id"
+      },
+      {
+        "type": "text",
+        "column": "status"
+      },
+      {
+        "type": "timestamp with time zone",
+        "column": "created_at"
+      },
+      {
+        "type": "timestamp with time zone",
+        "column": "updated_at"
+      }
+    ]
+  },
+  {
+    "captured_at_utc": "2026-12-28 23:26:24.664319",
+    "database_name": "postgres",
+    "database_role": "postgres",
+    "row_security": "on",
+    "table_name": "legal_fragments",
+    "columns": [
+      {
+        "type": "uuid",
+        "column": "id"
+      },
+      {
+        "type": "uuid",
+        "column": "law_version_id"
+      },
+      {
+        "type": "text",
+        "column": "stable_key"
+      },
+      {
+        "type": "uuid",
+        "column": "parent_id"
+      },
+      {
+        "type": "text",
+        "column": "fragment_type"
+      },
+      {
+        "type": "text",
+        "column": "reference"
+      },
+      {
+        "type": "integer",
+        "column": "order_index"
+      },
+      {
+        "type": "text",
+        "column": "official_text"
+      },
+      {
+        "type": "text",
+        "column": "normalized_text"
+      },
+      {
+        "type": "timestamp with time zone",
+        "column": "created_at"
+      }
+    ]
+  },
+  {
+    "captured_at_utc": "2026-12-28 23:26:24.664319",
+    "database_name": "postgres",
+    "database_role": "postgres",
+    "row_security": "on",
+    "table_name": "question_answer_keys",
+    "columns": [
+      {
+        "type": "uuid",
+        "column": "question_id"
+      },
+      {
+        "type": "uuid",
+        "column": "correct_option_id"
+      },
+      {
+        "type": "uuid",
+        "column": "updated_by"
+      },
+      {
+        "type": "timestamp with time zone",
+        "column": "updated_at"
+      }
+    ]
+  },
+  {
+    "captured_at_utc": "2026-12-28 23:26:24.664319",
+    "database_name": "postgres",
+    "database_role": "postgres",
+    "row_security": "on",
+    "table_name": "question_discipline_relations",
+    "columns": [
+      {
+        "type": "uuid",
+        "column": "question_id"
+      },
+      {
+        "type": "uuid",
+        "column": "discipline_id"
+      },
+      {
+        "type": "boolean",
+        "column": "is_primary"
+      },
+      {
+        "type": "smallint",
+        "column": "sort_order"
+      },
+      {
+        "type": "timestamp with time zone",
+        "column": "created_at"
+      }
+    ]
+  },
+  {
+    "captured_at_utc": "2026-12-28 23:26:24.664319",
+    "database_name": "postgres",
+    "database_role": "postgres",
+    "row_security": "on",
+    "table_name": "question_explanations",
+    "columns": [
+      {
+        "type": "uuid",
+        "column": "question_id"
+      },
+      {
+        "type": "text",
+        "column": "body_markdown"
+      },
+      {
+        "type": "text",
+        "column": "source_reference"
+      },
+      {
+        "type": "text",
+        "column": "status"
+      },
+      {
+        "type": "uuid",
+        "column": "reviewed_by"
+      },
+      {
+        "type": "timestamp with time zone",
+        "column": "reviewed_at"
+      },
+      {
+        "type": "timestamp with time zone",
+        "column": "created_at"
+      },
+      {
+        "type": "timestamp with time zone",
+        "column": "updated_at"
+      }
+    ]
+  },
+  {
+    "captured_at_utc": "2026-12-28 23:26:24.664319",
+    "database_name": "postgres",
+    "database_role": "postgres",
+    "row_security": "on",
+    "table_name": "question_options",
+    "columns": [
+      {
+        "type": "uuid",
+        "column": "id"
+      },
+      {
+        "type": "uuid",
+        "column": "question_id"
+      },
+      {
+        "type": "text",
+        "column": "label"
+      },
+      {
+        "type": "text",
+        "column": "body_markdown"
+      },
+      {
+        "type": "smallint",
+        "column": "sort_order"
+      },
+      {
+        "type": "timestamp with time zone",
+        "column": "created_at"
+      }
+    ]
+  },
+  {
+    "captured_at_utc": "2026-12-28 23:26:24.664319",
+    "database_name": "postgres",
+    "database_role": "postgres",
+    "row_security": "on",
+    "table_name": "question_topic_relations",
+    "columns": [
+      {
+        "type": "uuid",
+        "column": "question_id"
+      },
+      {
+        "type": "text",
+        "column": "topic_id"
+      },
+      {
+        "type": "text",
+        "column": "relation_type"
+      },
+      {
+        "type": "smallint",
+        "column": "relevance"
+      },
+      {
+        "type": "smallint",
+        "column": "sort_order"
+      },
+      {
+        "type": "timestamp with time zone",
+        "column": "created_at"
+      }
+    ]
+  },
+  {
+    "captured_at_utc": "2026-12-28 23:26:24.664319",
+    "database_name": "postgres",
+    "database_role": "postgres",
+    "row_security": "on",
+    "table_name": "questions",
+    "columns": [
+      {
+        "type": "uuid",
+        "column": "id"
+      },
+      {
+        "type": "text",
+        "column": "external_id"
+      },
+      {
+        "type": "text",
+        "column": "question_type"
+      },
+      {
+        "type": "text",
+        "column": "statement_markdown"
+      },
+      {
+        "type": "text",
+        "column": "subject"
+      },
+      {
+        "type": "text",
+        "column": "exam_board"
+      },
+      {
+        "type": "text",
+        "column": "institution"
+      },
+      {
+        "type": "text",
+        "column": "position_name"
+      },
+      {
+        "type": "smallint",
+        "column": "exam_year"
+      },
+      {
+        "type": "text",
+        "column": "difficulty"
+      },
+      {
+        "type": "text",
+        "column": "source_reference"
+      },
+      {
+        "type": "text",
+        "column": "status"
+      },
+      {
+        "type": "timestamp with time zone",
+        "column": "published_at"
+      },
+      {
+        "type": "timestamp with time zone",
+        "column": "created_at"
+      },
+      {
+        "type": "timestamp with time zone",
+        "column": "updated_at"
+      },
+      {
+        "type": "tsvector",
+        "column": "search_document"
+      },
+      {
+        "type": "text",
+        "column": "source_content_hash"
+      },
+      {
+        "type": "jsonb",
+        "column": "source_metadata"
+      }
+    ]
+  },
+  {
+    "captured_at_utc": "2026-12-28 23:26:24.664319",
+    "database_name": "postgres",
+    "database_role": "postgres",
+    "row_security": "on",
+    "table_name": "sections",
+    "columns": [
+      {
+        "type": "text",
+        "column": "section_id"
+      },
+      {
+        "type": "text",
+        "column": "topic_id"
+      },
+      {
+        "type": "text",
+        "column": "title"
+      },
+      {
+        "type": "text",
+        "column": "content_markdown"
+      },
+      {
+        "type": "jsonb",
+        "column": "callouts"
+      },
+      {
+        "type": "jsonb",
+        "column": "mnemonics"
+      },
+      {
+        "type": "jsonb",
+        "column": "flashcards"
+      },
+      {
+        "type": "text",
+        "column": "mermaid_mindmap"
+      },
+      {
+        "type": "integer",
+        "column": "sort_order"
+      },
+      {
+        "type": "timestamp with time zone",
+        "column": "created_at"
+      },
+      {
+        "type": "uuid",
+        "column": "content_unit_id"
+      },
+      {
+        "type": "text",
+        "column": "stable_key"
+      },
+      {
+        "type": "timestamp with time zone",
+        "column": "archived_at"
+      },
+      {
+        "type": "uuid",
+        "column": "archived_by"
+      },
+      {
+        "type": "text",
+        "column": "archived_reason"
+      },
+      {
+        "type": "uuid",
+        "column": "current_revision_id"
+      }
+    ]
+  },
+  {
+    "captured_at_utc": "2026-12-28 23:26:24.664319",
+    "database_name": "postgres",
+    "database_role": "postgres",
+    "row_security": "on",
+    "table_name": "topic_legal_fragment_relations",
+    "columns": [
+      {
+        "type": "text",
+        "column": "topic_id"
+      },
+      {
+        "type": "text",
+        "column": "section_id"
+      },
+      {
+        "type": "uuid",
+        "column": "legal_fragment_id"
+      },
+      {
+        "type": "text",
+        "column": "relation_type"
+      },
+      {
+        "type": "smallint",
+        "column": "relevance"
+      },
+      {
+        "type": "text",
+        "column": "editorial_note"
+      },
+      {
+        "type": "timestamp with time zone",
+        "column": "created_at"
+      }
+    ]
+  },
+  {
+    "captured_at_utc": "2026-12-28 23:26:24.664319",
+    "database_name": "postgres",
+    "database_role": "postgres",
+    "row_security": "on",
+    "table_name": "topics",
+    "columns": [
+      {
+        "type": "text",
+        "column": "topic_id"
+      },
+      {
+        "type": "text",
+        "column": "title"
+      },
+      {
+        "type": "timestamp with time zone",
+        "column": "created_at"
+      },
+      {
+        "type": "text",
+        "column": "discipline"
+      },
+      {
+        "type": "integer",
+        "column": "sort_order"
+      },
+      {
+        "type": "timestamp with time zone",
+        "column": "archived_at"
+      },
+      {
+        "type": "uuid",
+        "column": "archived_by"
+      },
+      {
+        "type": "text",
+        "column": "archived_reason"
+      }
+    ]
+  }
+]
