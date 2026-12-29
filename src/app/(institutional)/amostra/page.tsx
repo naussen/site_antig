@@ -1,18 +1,34 @@
 import Link from "next/link";
 import { SampleQuestion } from "@/components/landing/sample-question";
-import { createPublicPageMetadata, SITE_HOME_URL } from "@/lib/seo.mjs";
+import { serializeJsonLd } from "@/lib/json-ld.mjs";
+import { createPublicPageMetadata, getPublicUrl, SITE_HOME_URL } from "@/lib/seo.mjs";
 
 const OFFICIAL_SOURCE_URL = "https://www.tse.jus.br/legislacao/codigo-eleitoral/constituicao-federal/constituicao-da-republica-federativa-do-brasil";
 
 export const metadata = createPublicPageMetadata({
-  title: "Amostra gratuita: soberania popular e questão comentada",
-  description: "Experimente uma leitura de Direito Constitucional e uma questão autoral de certo ou errado, com comentário e fonte oficial, sem cadastro.",
+  title: "Soberania popular na CF de 1988 — resumo e questão",
+  description: "Revise soberania popular no art. 1º da Constituição Federal. Leia o resumo e responda a uma questão de Direito Constitucional comentada, sem cadastro.",
   path: "/amostra",
 });
+
+const resource = {
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  name: metadata.title,
+  description: metadata.description,
+  inLanguage: "pt-BR",
+  url: getPublicUrl("/amostra"),
+  isAccessibleForFree: true,
+  learningResourceType: "Resumo e questão comentada",
+  about: "Soberania popular",
+  citation: OFFICIAL_SOURCE_URL,
+  publisher: { "@type": "Organization", name: "PRO Concursos", url: SITE_HOME_URL },
+};
 
 export default function SamplePage() {
   return (
     <main className="mx-auto w-full max-w-3xl px-5 py-12 sm:px-8 sm:py-16">
+      <script type="application/ld+json">{serializeJsonLd(resource)}</script>
       <nav aria-label="Navegação estrutural" className="text-sm text-[var(--text-muted)]">
         <Link href={SITE_HOME_URL} className="inline-flex min-h-11 items-center rounded hover:text-[var(--accent)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent)]">Início</Link>
         <span aria-hidden="true"> / </span>
@@ -44,9 +60,10 @@ export default function SamplePage() {
           <SampleQuestion />
 
           <section aria-labelledby="sample-next-title" className="border-t border-[var(--border)] pt-8">
-            <h2 id="sample-next-title" className="text-2xl font-extrabold">Conheça a proposta completa</h2>
-            <p className="mt-4 leading-7 text-[var(--text-secondary)]">O PRO Concursos reúne resumos, questões, legislação e ferramentas de estudo. Esta amostra curta permite experimentar a sequência de leitura e prática; suas respostas ficam apenas nesta página e não são salvas.</p>
-            <a href={`${SITE_HOME_URL}#aviso-lancamento`} className="mt-5 inline-flex min-h-11 items-center rounded-xl bg-[var(--action)] px-5 font-bold text-[var(--action-foreground)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent)]">Receber o aviso de lançamento</a>
+            <h2 id="sample-next-title" className="text-2xl font-extrabold">Como revisar esta questão</h2>
+            <p className="mt-4 leading-7 text-[var(--text-secondary)]">Feche o texto e tente explicar as duas formas de exercício do poder. Depois, volte ao enunciado e identifique a palavra que muda a resposta. Suas respostas nesta página não são salvas.</p>
+            <p className="mt-4 leading-7">Se precisar rever o tema, use o <Link href="/guias#caderno-de-erros" className="font-bold underline underline-offset-4">modelo de caderno de erros para concursos</Link>.</p>
+            <a href={SITE_HOME_URL} className="mt-5 inline-flex min-h-11 items-center rounded-xl bg-[var(--action)] px-5 font-bold text-[var(--action-foreground)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent)]">Conhecer o mês grátis</a>
           </section>
         </div>
 

@@ -1,3 +1,7 @@
+## 2026-12-28 — Busca orgânica
+- Página inicial e amostra com títulos descritivos, links para estudo sem cadastro e identificação da amostra como material educacional gratuito.
+- Roteiro de 30 minutos e caderno de erros nos guias. Imagens dimensionadas para a tela e menos carregamentos antecipados.
+
 ## 2026-12-28 — Degustação de lançamento
 
 - Página inicial com questão interativa, amostra e oferta de um mês gratuito sem renovação.

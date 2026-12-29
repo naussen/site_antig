@@ -253,3 +253,23 @@ test("publica hub e guia com conteúdo, schema e transparência", async () => {
   assert.match(guide, /pendente de validação final/u);
   assert.doesNotMatch(guide, /dangerouslySetInnerHTML/u);
 });
+
+test("oferece conteúdo aberto desde a página inicial e preserva a revisão pendente", async () => {
+  const [home, landing, sample, hub, logo] = await Promise.all([
+    read("src/app/landing/page.tsx"),
+    read("src/components/landing/landing-page-content.tsx"),
+    read("src/app/(institutional)/amostra/page.tsx"),
+    read("src/app/(institutional)/guias/page.tsx"),
+    read("src/components/brand/concursos-logo.tsx"),
+  ]);
+  assert.match(home, /Resumos e questões comentadas para concursos/u);
+  assert.match(landing, /href="\/guias"/u);
+  assert.match(landing, /href="\/amostra"/u);
+  assert.match(sample, /isAccessibleForFree: true/u);
+  assert.match(sample, /serializeJsonLd\(resource\)/u);
+  assert.match(sample, /\/guias#caderno-de-erros/u);
+  assert.match(hub, /id="caderno-de-erros"/u);
+  assert.match(hub, /href="\/amostra"/u);
+  assert.equal(INDEXABLE_PUBLIC_PATHS.includes("/guias/como-estudar-por-resumos"), false);
+  assert.equal((logo.match(/sizes="/gu) ?? []).length, 2);
+});

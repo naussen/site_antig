@@ -1,23 +1,11 @@
-import Image from "next/image";
+import { BrandLogo } from "@/components/brand/concursos-logo";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { SiteStructuredData } from "@/components/seo/site-structured-data";
 import { launchConfig } from "@/lib/launch-config";
 import { LAUNCH_MONTHLY_PRICE_LABEL } from "@/lib/payments/launch-price";
-import { withSiteBasePath } from "@/lib/site-paths.mjs";
 import { LaunchInterestForm } from "./launch-interest-form";
 import { SampleQuestion } from "./sample-question";
-
-function BrandLogo({ preload }: { preload: boolean }) {
-  return (
-    <span className="block w-36 sm:w-48">
-      <Image src={withSiteBasePath("/brand/pro-concursos-logo-transparent.png")} alt="PRO Concursos"
-        width={1200} height={350} preload={preload} className="pro-logo__light h-auto w-full" />
-      <Image src={withSiteBasePath("/brand/pro-concursos-logo-dark.png")} alt="PRO Concursos"
-        width={1200} height={350} className="pro-logo__dark h-auto w-full" />
-    </span>
-  );
-}
 
 function QuestionsPreview() {
   return (
@@ -51,7 +39,7 @@ export function LandingPageContent() {
           <Link href="https://proconcursos.com.br/"><BrandLogo preload /></Link>
           <nav className="flex items-center gap-7 text-sm font-semibold">
             <Link href="/amostra" className="hidden hover:underline sm:block">Amostra gratuita</Link>
-            <Link href="/login" className="inline-flex min-h-11 items-center gap-2 hover:underline">Entrar <ArrowRight size={16} aria-hidden /></Link>
+            <Link prefetch={false} href="/login" className="inline-flex min-h-11 items-center gap-2 hover:underline">Entrar <ArrowRight size={16} aria-hidden /></Link>
           </nav>
         </header>
         <main>
@@ -61,37 +49,50 @@ export function LandingPageContent() {
                 {open ? "Promoção de lançamento" : "Em breve · lançamento"}
               </p>
               <h1 className="mt-5 font-serif text-5xl leading-[1.03] tracking-tight sm:text-7xl">
-                Um mês grátis<br /> para estudar <em className="block text-[var(--accent)]">com a gente.</em>
+                Estude para concursos <em className="block text-[var(--accent)]">um mês grátis.</em>
               </h1>
               <p className="mt-6 max-w-md text-lg leading-8">
-                Leia um resumo, resolva questões e consulte a lei enquanto revisa. Suas notas ficam junto do texto para a próxima leitura.
+                Comece por Direito Constitucional. Leia o resumo, resolva a questão de certo ou errado e confira o comentário com a Constituição em mãos.
               </p>
               <p className="mt-5 max-w-md leading-7 text-[var(--text-secondary)]">
-                Entre com o Google e confirme um celular brasileiro por SMS. Seu mês começa na confirmação. Um teste por conta e por número.
+                A amostra é aberta. Para ativar o mês grátis, você precisa entrar com o Google e confirmar um celular brasileiro por SMS. Um teste por conta e por número.
               </p>
               <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-3">
-                <Link href={open ? "/login?next=/resumos/dashboard/assinatura" : "#aviso-lancamento"}
+                <Link prefetch={false} href={open ? "/login?next=/resumos/dashboard/assinatura" : "#aviso-lancamento"}
                   className="inline-flex min-h-12 items-center gap-3 rounded-md bg-[var(--text-primary)] px-5 font-bold text-[var(--bg-primary)] hover:underline">
                   {open ? "Começar meu mês grátis" : "Quero o aviso por e-mail"} <ArrowRight size={18} aria-hidden />
                 </Link>
-                <Link href="/amostra" className="inline-flex min-h-11 items-center font-semibold underline underline-offset-4">Ver amostra</Link>
+                <Link href="/amostra" className="inline-flex min-h-11 items-center font-semibold underline underline-offset-4">Ler sem cadastro</Link>
               </div>
               <p className="mt-4 text-sm">Sem cartão. Sem cobrança automática.</p>
             </section>
             <QuestionsPreview />
           </div>
+          <section aria-labelledby="estudo-aberto" className="grid gap-6 border-t border-[var(--border)] py-10 md:grid-cols-2">
+            <h2 id="estudo-aberto" className="font-serif text-4xl tracking-tight">O que estudar hoje?</h2>
+            <div className="space-y-4 leading-7">
+              <div>
+                <Link href="/amostra" className="inline-flex min-h-11 items-center font-bold underline underline-offset-4">Soberania popular na Constituição</Link>
+                <p>Confira o art. 1º e descubra por que uma palavra pode mudar o gabarito da questão.</p>
+              </div>
+              <div>
+                <Link prefetch={false} href="/guias" className="inline-flex min-h-11 items-center font-bold underline underline-offset-4">Plano de estudo de 30 minutos</Link>
+                <p>Divida o tempo entre leitura, prática e revisão. Use o modelo de caderno de erros para decidir o que retomar amanhã.</p>
+              </div>
+            </div>
+          </section>
           <section id="modulos" className="grid gap-6 border-y border-[var(--border)] py-10 md:grid-cols-2">
             <h2 className="font-serif text-4xl tracking-tight">E depois do mês grátis?</h2>
             <div className="space-y-3 leading-7">
               <p>O teste termina sozinho. Se quiser continuar, você pode assinar por <strong>{LAUNCH_MONTHLY_PRICE_LABEL} por mês</strong>, com renovação mensal.</p>
               <p>O plano inclui PRO Resumos, PROQuestões e PRO Legis.</p>
-              <Link href="/termos" className="inline-flex min-h-11 items-center underline underline-offset-4">Consultar os termos de uso</Link>
+              <Link prefetch={false} href="/termos" className="inline-flex min-h-11 items-center underline underline-offset-4">Consultar os termos de uso</Link>
             </div>
           </section>
           {!open && <div className="mx-auto my-10 max-w-xl rounded-xl bg-[var(--dashboard-sidebar)] text-[var(--dashboard-sidebar-text)]"><LaunchInterestForm /></div>}
         </main>
         <footer className="flex flex-wrap gap-x-6 py-8 text-sm text-[var(--text-secondary)]">
-          {links.map(([href, label]) => <Link key={href} href={href} className="inline-flex min-h-11 items-center hover:underline">{label}</Link>)}
+          {links.map(([href, label]) => <Link prefetch={false} key={href} href={href} className="inline-flex min-h-11 items-center hover:underline">{label}</Link>)}
         </footer>
       </div>
     </div>

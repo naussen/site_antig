@@ -3,9 +3,9 @@ import { redirect } from "next/navigation";
 import { LandingPageContent } from "@/components/landing/landing-page-content";
 import { createPublicPageMetadata } from "@/lib/seo.mjs";
 
-const HOME_TITLE = "PRO Concursos — Plataforma de estudos para concursos públicos";
+const HOME_TITLE = "Resumos e questões comentadas para concursos | PRO Concursos";
 const HOME_DESCRIPTION =
-  "Resumos, questões comentadas e legislação para concursos. Conheça a promoção de lançamento de um mês grátis com Google e SMS brasileiro.";
+  "Estude para concursos públicos com resumos, questões comentadas e legislação. Resolva uma questão de Direito Constitucional grátis, sem cadastro.";
 
 export const metadata = {
   ...createPublicPageMetadata({

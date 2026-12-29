@@ -1,3 +1,4 @@
+import { getImageProps } from "next/image";
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import { headers } from "next/headers";
@@ -37,7 +38,12 @@ export const metadata: Metadata = {
     "PRO Concursos",
   ],
   icons: {
-    icon: withSiteBasePath("/brand/pro-resumos-favicon.png"),
+    icon: getImageProps({
+      src: withSiteBasePath("/brand/pro-resumos-favicon.png"),
+      alt: SITE_NAME,
+      width: 32,
+      height: 32,
+    }).props.src,
   },
 };
 
