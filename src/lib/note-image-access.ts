@@ -1,7 +1,7 @@
 import "server-only";
 
 import { NextResponse } from "next/server";
-import { hasGoogleSession } from "@/lib/auth/google-only.mjs";
+import { hasGoogleSession, hasRecentAdminMfa } from "@/lib/auth/google-only.mjs";
 import { createClient } from "@/lib/supabase/server";
 
 export async function authorizeNoteImageRequest() {
@@ -23,7 +23,7 @@ export async function authorizeNoteImageRequest() {
 
   if (user.app_metadata?.role === "admin") {
     const { data, error } = await supabase.auth.mfa.getAuthenticatorAssuranceLevel();
-    if (error || data?.currentLevel !== "aal2") {
+    if (error || !hasRecentAdminMfa(data?.currentLevel, claimsData?.claims)) {
       return { response: NextResponse.json({ error: "MFA necessário." }, { status: 403 }) } as const;
     }
   }

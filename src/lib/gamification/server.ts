@@ -1,6 +1,6 @@
 import "server-only";
 
-import { hasGoogleSession } from "@/lib/auth/google-only.mjs";
+import { hasGoogleSession, hasRecentAdminMfa } from "@/lib/auth/google-only.mjs";
 import { createClient } from "@/lib/supabase/server";
 import {
   isMissingColumnError,
@@ -105,7 +105,7 @@ export async function getApiContentAccess(): Promise<
   if (user.app_metadata?.role === "admin") {
     const { data: aalData, error: aalError } =
       await supabase.auth.mfa.getAuthenticatorAssuranceLevel();
-    if (aalError || aalData?.currentLevel !== "aal2") {
+    if (aalError || !hasRecentAdminMfa(aalData?.currentLevel, claimsData?.claims)) {
       return {
         ok: false,
         status: 403,

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { AdminLoginForm } from "@/components/auth/admin-login-form";
 import { ProLogoLink } from "@/components/brand/pro-logo";
-import { hasGoogleSession } from "@/lib/auth/google-only.mjs";
+import { hasGoogleSession, hasRecentAdminMfa } from "@/lib/auth/google-only.mjs";
 import { createClient } from "@/lib/supabase/server";
 import { SITE_HOME_URL } from "@/lib/seo.mjs";
 
@@ -20,16 +20,17 @@ export default async function AdminLoginPage() {
   const {
     data: { user },
   } = await supabase.auth.getUser();
-  const { data: claimsData } = user
+  const { data: claimsData, error: claimsError } = user
     ? await supabase.auth.getClaims()
-    : { data: null };
+    : { data: null, error: null };
   const hasAdminSession =
+    !claimsError && user !== null && claimsData?.claims.sub === user.id &&
     hasGoogleSession(user, claimsData?.claims) &&
     user?.app_metadata?.role === "admin";
 
   if (hasAdminSession) {
-    const { data } = await supabase.auth.mfa.getAuthenticatorAssuranceLevel();
-    if (data?.currentLevel === "aal2") {
+    const { data, error } = await supabase.auth.mfa.getAuthenticatorAssuranceLevel();
+    if (!error && hasRecentAdminMfa(data?.currentLevel, claimsData?.claims)) {
       redirect("/dashboard");
     }
   }

@@ -4,6 +4,7 @@ import test from "node:test";
 
 import {
   hasGoogleIdentity,
+  hasRecentAdminMfa,
   hasGoogleSession,
   hasOAuthAuthentication,
 } from "../src/lib/auth/google-only.mjs";
@@ -92,4 +93,21 @@ test("área de conta não mantém componente de recuperação por senha", () => 
     false
   );
   assert.doesNotMatch(read("../src/app/dashboard/conta/page.tsx"), /PasswordRecovery|redefinir senha/i);
+});
+
+test("segundo fator vale por 24 horas desde o TOTP e não desde a renovação da sessão", () => {
+  const now = 1_800_000_000;
+  const claims = (timestamp, method = "mfa/totp") => ({
+    aal: "aal2", iat: now, amr: [{ method: "oauth", timestamp: now }, { method, timestamp }],
+  });
+  assert.equal(hasRecentAdminMfa("aal2", claims(now - 86399), now), true);
+  assert.equal(hasRecentAdminMfa("aal2", claims(now, "totp"), now), true);
+  for (const time of [now - 86400, now - 90000, now + 1, String(now), null, undefined]) {
+    assert.equal(hasRecentAdminMfa("aal2", claims(time), now), false);
+  }
+  assert.equal(hasRecentAdminMfa("aal1", claims(now), now), false);
+  assert.equal(hasRecentAdminMfa("aal2", { ...claims(now), aal: "aal1" }, now), false);
+  assert.equal(hasRecentAdminMfa("aal2", claims(now, "mfa/phone"), now), false);
+  assert.equal(hasRecentAdminMfa("aal2", { aal: "aal2", amr: ["oauth", "totp"] }, now), false);
+  assert.equal(hasRecentAdminMfa("aal2", null, now), false);
 });

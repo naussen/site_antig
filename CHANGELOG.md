@@ -1,3 +1,6 @@
+## 2026-12-29 — Login diário
+- A entrada reaproveita a sessão Google válida. O código administrativo vale por 24 horas na mesma sessão, sem extensão ao renovar o acesso.
+
 ## 2026-12-29 — Acervo gratuito
 - 30 resumos em três disciplinas, 60 questões comentadas, referências oficiais, índice e navegação por matéria. Revisão automatizada.
 

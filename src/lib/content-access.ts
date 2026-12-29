@@ -1,7 +1,7 @@
 import "server-only";
 
 import { redirect } from "next/navigation";
-import { hasGoogleSession } from "@/lib/auth/google-only.mjs";
+import { hasGoogleSession, hasRecentAdminMfa } from "@/lib/auth/google-only.mjs";
 import { createClient } from "@/lib/supabase/server";
 
 export async function requireContentAccess() {
@@ -25,7 +25,7 @@ export async function requireContentAccess() {
     const { data, error } =
       await supabase.auth.mfa.getAuthenticatorAssuranceLevel();
 
-    if (error || data?.currentLevel !== "aal2") {
+    if (error || !hasRecentAdminMfa(data?.currentLevel, claimsData?.claims)) {
       redirect("/admin");
     }
   }

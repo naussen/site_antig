@@ -3,7 +3,7 @@ import { createClient } from "@/lib/supabase/server";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { DashboardNavigation } from "@/components/navigation/dashboard-navigation";
-import { hasGoogleSession } from "@/lib/auth/google-only.mjs";
+import { hasGoogleSession, hasRecentAdminMfa } from "@/lib/auth/google-only.mjs";
 import { NoteImageReconciler } from "@/components/note-image-reconciler";
 
 export const metadata: Metadata = {
@@ -35,7 +35,7 @@ export default async function DashboardLayout({
 
   if (user.app_metadata?.role === "admin") {
     const { data } = await supabase.auth.mfa.getAuthenticatorAssuranceLevel();
-    if (data?.currentLevel !== "aal2") {
+    if (!hasRecentAdminMfa(data?.currentLevel, claimsData?.claims)) {
       redirect("/admin");
     }
   }

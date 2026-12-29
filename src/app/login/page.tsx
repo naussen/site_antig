@@ -1,3 +1,9 @@
+import { isStudyPath } from "@/lib/site-paths.mjs";
+import { redirect } from "next/navigation";
+import { createClient } from "@/lib/supabase/server";
+import { hasGoogleSession, hasRecentAdminMfa } from "@/lib/auth/google-only.mjs";
+import { resolveUserStartPath } from "@/lib/user-start-page.mjs";
+import { sanitizeOAuthCallbackUrl } from "@/lib/auth/oauth-callback-url.mjs";
 import type { Metadata } from "next";
 import { LoginForm } from "@/components/auth/login-form";
 import { ProLogoLink } from "@/components/brand/pro-logo";
@@ -20,6 +26,39 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
   const returnTo = typeof requestedNext === "string" && isAllowedReturnPath(requestedNext)
     ? requestedNext
     : null;
+
+  // Evita substituir a sessão já verificada por outra sessão OAuth de nível inicial.
+  if (!errorCode) {
+    const supabase = await createClient();
+    const { data: { user }, error } = await supabase.auth.getUser();
+    if (user && !error) {
+      const { data, error: claimsError } = await supabase.auth.getClaims();
+      if (!claimsError && data?.claims.sub === user.id && hasGoogleSession(user, data.claims)) {
+        if (user.app_metadata?.role === "admin" && !hasRecentAdminMfa(data.claims.aal, data.claims)) {
+          redirect("/admin");
+        }
+        let destination = returnTo;
+        if (!destination) {
+          const { data: preferences } = await supabase
+            .from("user_dashboard_preferences")
+            .select("start_module, start_discipline")
+            .eq("user_id", user.id)
+            .maybeSingle();
+          destination = resolveUserStartPath(preferences);
+        }
+        const url = sanitizeOAuthCallbackUrl(new URL(destination, SITE_HOME_URL));
+        if (url.pathname === "/legis" || url.pathname.startsWith("/legis/")) {
+          redirect(url.href);
+        }
+        // O Next adiciona /resumos. Evita ciclos com /login e /auth/callback.
+        const path = url.pathname.replace(/^\/resumos\//u, "/");
+        if (path === "/dashboard" || path.startsWith("/dashboard/") || (!path.startsWith("//") && isStudyPath(path))) {
+          redirect(path + url.search + url.hash);
+        }
+        redirect("/dashboard");
+      }
+    }
+  }
 
   return (
     <main

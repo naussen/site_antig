@@ -34,3 +34,15 @@ export function hasOAuthAuthentication(claims) {
 export function hasGoogleSession(user, claims) {
   return hasGoogleIdentity(user) && hasOAuthAuthentication(claims);
 }
+
+// Usar somente depois de validar a sessão e as claims no servidor.
+// A renovação do token não reinicia o período de confiança.
+export function hasRecentAdminMfa(level, claims, now = Math.floor(Date.now() / 1000)) {
+  return level === "aal2" && claims?.aal === "aal2" && Array.isArray(claims.amr) &&
+    claims.amr.some(entry =>
+      (entry?.method === "mfa/totp" || entry?.method === "totp") &&
+      Number.isSafeInteger(entry.timestamp) &&
+      entry.timestamp > 0 && entry.timestamp <= now &&
+      now - entry.timestamp < 24 * 60 * 60
+    );
+}

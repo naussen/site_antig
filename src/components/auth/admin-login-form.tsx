@@ -59,15 +59,7 @@ export function AdminLoginForm({
         throw new Error("Esta conta não possui acesso administrativo.");
       }
 
-      const { data: assurance, error: assuranceError } =
-        await supabase.auth.mfa.getAuthenticatorAssuranceLevel();
-
-      if (assuranceError) throw assuranceError;
-      if (assurance.currentLevel === "aal2") {
-        redirectToDashboard();
-        return;
-      }
-
+      // O servidor já avaliou o prazo. A sessão pode continuar AAL2 após 24 horas.
       const { data: factors, error: factorsError } =
         await supabase.auth.mfa.listFactors();
 
