@@ -13,8 +13,8 @@ export function SampleQuestion({ preview = false }: { preview?: boolean }) {
 
   return (
     <section aria-labelledby="sample-question-title" className={preview ? "" : "border-t border-[var(--border)] pt-8"}>
-      <p className="text-xs font-bold uppercase tracking-widest text-[var(--accent)]">Pratique · questão autoral C/E</p>
-      <h2 id="sample-question-title" className="mt-3 text-2xl font-extrabold">{preview ? "Certo ou errado?" : "Teste o que acabou de ler"}</h2>
+      {!preview && <p className="text-xs font-bold uppercase tracking-widest text-[var(--accent)]">Pratique · questão autoral C/E</p>}
+      <h2 id="sample-question-title" className={preview ? "text-2xl font-extrabold" : "mt-3 text-2xl font-extrabold"}>{preview ? "Certo ou errado?" : "Teste o que acabou de ler"}</h2>
       <p id="sample-question-statement" className="mt-4 text-lg leading-8 text-[var(--text-secondary)]">
         Segundo a Constituição Federal, o povo exerce o poder exclusivamente por meio de representantes eleitos.
       </p>
