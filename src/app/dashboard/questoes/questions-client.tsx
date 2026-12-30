@@ -13,13 +13,14 @@ import type {
   QuestionStatsResult,
 } from "@/types/database";
 import { ExamsBrowser } from "./exams-browser";
-import type { ExamCatalogPage } from "./exams-catalog.mjs";
+import type { ExamSummary } from "./exam-loader";
 import { WeeklyExamHighlight } from "@/components/dashboard/weekly-exam-highlight";
 import { QuestionCard } from "./question-card";
 
 interface QuestionsClientProps {
   initialView?: "filtros" | "provas" | "questoes";
-  initialExams?: ExamCatalogPage;
+  initialExams?: ExamSummary[] | null;
+  initialExamSearch?: string;
   initialResult: QuestionListResult;
   initialStats: QuestionStatsResult;
   filterOptions: QuestionFilterOptions;
@@ -94,6 +95,7 @@ function filtersUrl(filters: QuestionFilters, currentMode: 1 | 5, start: number)
 export function QuestionsClient({
   initialView = "questoes",
   initialExams,
+  initialExamSearch = "",
   initialResult,
   initialStats,
   filterOptions,
@@ -278,7 +280,7 @@ export function QuestionsClient({
     const cleanFilters: QuestionFilters = {
       ...draftFilters,
       identifier: draftFilters.identifier.trim(),
-      search: draftFilters.search.trim(),
+      search: draftFilters.search.trim().replace(/\s+/gu, " "),
     };
     const loaded = await fetchPage({
       filters: cleanFilters,
@@ -413,7 +415,7 @@ export function QuestionsClient({
         {!hasStarted && <WeeklyExamHighlight />}
         <nav aria-label="Início do PRO Questões" className="mt-4 flex flex-wrap gap-2">
           {([['filtros', 'Filtros'], ['provas', 'Provas anteriores']] as const).map(([view, label]) => (
-            <Link key={view} href={`/dashboard/questoes?inicio=${view}`} aria-current={(initialView === "provas" ? "provas" : "filtros") === view ? "page" : undefined}
+            <Link key={view} prefetch={false} href={`/dashboard/questoes?inicio=${view}`} aria-current={(initialView === "provas" ? "provas" : "filtros") === view ? "page" : undefined}
               className={`inline-flex min-h-11 items-center rounded-xl border px-4 text-sm font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent)] ${((initialView === "provas" ? "provas" : "filtros") === view) ? "border-[var(--accent)] bg-[var(--accent-soft)] text-[var(--text-primary)]" : "border-[var(--border)] bg-[var(--bg-card)] text-[var(--text-secondary)]"}`}>
               {label}
             </Link>
@@ -426,7 +428,7 @@ export function QuestionsClient({
             className="inline-flex min-h-11 items-center px-3 text-sm font-semibold text-[var(--accent)] underline">Prova semanal</Link>}
         </nav>
 
-        {initialView === "provas" ? <ExamsBrowser initialResult={initialExams ?? { items: [], next_cursor: null, total_count: 0 }} initialError={initialError} /> : <>
+        {initialView === "provas" ? <ExamsBrowser exams={initialExams ?? null} initialSearch={initialExamSearch} /> : <>
         {!hasStarted && <p className="mt-4 text-sm text-[var(--text-secondary)]">Escolha os filtros e clique em Filtrar para começar a resolver questões.</p>}
         <button
           type="button"
@@ -444,11 +446,12 @@ export function QuestionsClient({
           className={`${filtersOpen ? "grid" : "hidden"} mt-3 gap-3 rounded-2xl border border-[var(--border)] bg-[var(--bg-card)] p-3 shadow-[var(--shadow)] sm:grid sm:grid-cols-2 sm:p-4 xl:grid-cols-4`}
           aria-label="Filtros de questões"
         >
-          <label className="block sm:col-span-2 xl:col-span-2">
-            <span className="text-xs font-semibold text-[var(--text-secondary)]">Buscar</span>
+          <div className="block sm:col-span-2 xl:col-span-2">
+            <label htmlFor="questions-text-search" className="text-xs font-semibold text-[var(--text-secondary)]">Buscar</label>
             <span className="relative mt-1 block">
               <Search className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-[var(--text-muted)]" size={17} />
               <input
+                id="questions-text-search"
                 value={draftFilters.search}
                 onChange={(event) => setDraftFilters((current) => ({ ...current, search: event.target.value }))}
                 disabled={busy}
@@ -457,7 +460,13 @@ export function QuestionsClient({
                 className="h-11 w-full rounded-xl border border-[var(--border)] bg-[var(--bg-primary)] pl-10 pr-3 text-sm text-[var(--text-primary)] outline-none transition focus:border-[var(--accent)] focus:ring-2 focus:ring-[var(--accent-soft)]"
               />
             </span>
-          </label>
+            {draftFilters.search.trim() && (
+              <Link prefetch={false} href={{ pathname: "/dashboard/questoes", query: { inicio: "provas", q: draftFilters.search.trim() } }}
+                className="inline-flex min-h-11 items-center text-xs font-semibold text-[var(--accent)] underline">
+                Buscar este termo em provas anteriores
+              </Link>
+            )}
+          </div>
           <label className="block">
             <span className="text-xs font-semibold text-[var(--text-secondary)]">Disciplina</span>
             <select

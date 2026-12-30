@@ -7,7 +7,7 @@ import type {
   QuestionReviewFilter,
   QuestionStatsResult,
 } from "@/types/database";
-import { projectExamPage } from "./exams-catalog.mjs";
+import { examSummaries } from "./exam-loader";
 import { QuestionsClient } from "./questions-client";
 
 export const metadata: Metadata = {
@@ -48,7 +48,8 @@ interface PageProps {
 }
 
 export default async function QuestionsPage(props: PageProps) {
-  const { supabase, user } = await requireContentAccess();
+  const access = await requireContentAccess();
+  const { supabase, user } = access;
   const searchParams = props.searchParams;
   const rawParams = searchParams ? await searchParams : {};
   const paramVal = (key: string): string => {
@@ -57,7 +58,7 @@ export default async function QuestionsPage(props: PageProps) {
   };
 
   const initialIdentifier = paramVal("id").slice(0, 160) || null;
-  const initialSearch = paramVal("busca").slice(0, 200) || null;
+  const initialSearch = paramVal("busca").replace(/\s+/gu, " ").slice(0, 200) || null;
   const initialDiscipline = paramVal("disciplina").slice(0, 120) || null;
   const initialTopic = paramVal("topico").slice(0, 200) || null;
   const initialSubtopic = paramVal("subtopico").slice(0, 200) || null;
@@ -83,11 +84,11 @@ export default async function QuestionsPage(props: PageProps) {
   const initialView = hasDeepLink ? "questoes" : paramVal("inicio") === "provas" ? "provas"
     : paramVal("inicio") === "filtros" ? "filtros" : parseQuestionsHome(user.user_metadata?.pro_questions_home);
 
-  const [questionsResponse, statsResponse, filtersResponse] = await Promise.all([
-    initialView === "filtros" ? Promise.resolve({ data: EMPTY_RESULT, error: null }) : supabase.rpc("list_questions_filtered_v2", {
+  const [questionsResponse, statsResponse, filtersResponse, exams] = await Promise.all([
+    initialView !== "questoes" ? Promise.resolve({ data: EMPTY_RESULT, error: null }) : supabase.rpc("list_questions_filtered_v2", {
       p_question_identifier: initialIdentifier,
       // Contrato: p_limit: 1 (modo individual) ou 5 (modo compacto)
-      p_limit: initialView === "provas" ? 20 : initialMode === 5 ? 5 : 1,
+      p_limit: initialMode === 5 ? 5 : 1,
       p_after_id: null,
       p_search: initialSearch,
       p_discipline_slug: initialDiscipline,
@@ -102,6 +103,7 @@ export default async function QuestionsPage(props: PageProps) {
     }),
     supabase.rpc("get_question_stats"),
     supabase.rpc("list_question_filters"),
+    initialView === "provas" ? examSummaries(access).catch(() => null) : undefined,
   ]);
 
   const initialError = questionsResponse.error
@@ -114,8 +116,9 @@ export default async function QuestionsPage(props: PageProps) {
     <QuestionsClient
       key={JSON.stringify(rawParams) + initialView}
       initialView={initialView}
-      initialExams={initialView === "provas" ? projectExamPage((questionsResponse.data as QuestionListResult | null) ?? EMPTY_RESULT) : undefined}
-      initialResult={initialView === "provas" ? EMPTY_RESULT : (questionsResponse.data as QuestionListResult | null) ?? EMPTY_RESULT}
+      initialExams={exams}
+      initialExamSearch={paramVal("q").slice(0, 200)}
+      initialResult={(questionsResponse.data as QuestionListResult | null) ?? EMPTY_RESULT}
       initialStats={(statsResponse.data as QuestionStatsResult | null) ?? EMPTY_STATS}
       filterOptions={(filtersResponse.data as QuestionFilterOptions | null) ?? EMPTY_FILTERS}
       initialError={initialError}

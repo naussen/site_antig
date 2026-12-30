@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { readFile } from "node:fs/promises";
-import { examPracticeUrl, examQuestionLabel, groupExamQuestions, projectExamPage } from "../src/app/dashboard/questoes/exams-catalog.mjs";
+import { examQuestionLabel, groupExamQuestions, projectExamPage } from "../src/app/dashboard/questoes/exams-catalog.mjs";
 
 const question = (id, patch = {}) => ({ id, external_id: `proconcursos:v2:tribunal:${id}`, institution: "Tribunal", position_name: "Analista", exam_board: "FCC", exam_year: 2025, ...patch });
 
@@ -17,13 +17,11 @@ test("provas agrupam metadados reais, preservam cargos e anos distintos e elimin
   assert.equal(groups.at(-1).year, 2024);
 });
 
-test("atalho combina órgão, cargo, banca e ano em busca textual e respeita limite da RPC", () => {
-  const [exam] = groupExamQuestions([question("1")]);
-  const url = new URL(examPracticeUrl(exam), "https://example.test");
-  assert.equal(url.searchParams.get("busca"), '"Tribunal" "Analista"');
-  assert.equal(url.searchParams.get("banca"), "FCC");
-  assert.equal(url.searchParams.get("ano"), "2025");
-  assert.equal(examPracticeUrl({ ...exam, institution: "x".repeat(200) }), null);
+test("catálogo nunca infere um caderno só por cargo nem abre busca textual", async () => {
+  assert.equal(groupExamQuestions([question("1", { external_id: "avulsa" })]).length, 0);
+  const browser = await readFile(new URL("../src/app/dashboard/questoes/exams-browser.tsx", import.meta.url), "utf8");
+  assert.match(browser, /"\/dashboard\/questoes\/provas\/" \+ exam.id/);
+  assert.doesNotMatch(browser, /p_search|examPracticeUrl|questoes\?id=/);
 });
 
 test("rótulo aproveita número original apenas no formato de identificação reconhecido", () => {
@@ -50,7 +48,7 @@ test("entrada abre filtros no celular, respeita preferência e links profundos, 
   const client = await readFile(new URL("../src/app/dashboard/questoes/questions-client.tsx", import.meta.url), "utf8");
   assert.match(page, /hasDeepLink \? "questoes"/u);
   assert.match(page, /parseQuestionsHome\(user\.user_metadata\?\.pro_questions_home\)/u);
-  assert.match(page, /initialView === "filtros" \? Promise\.resolve/u);
+  assert.match(page, /initialView !== "questoes" \? Promise\.resolve/u);
   assert.match(client, /useState\(initialView === "filtros"\)/u);
   assert.match(client, /useState\(initialView === "questoes"\)/u);
   assert.match(client, /new URLSearchParams\(\{ resolver: "1" \}\)/u);

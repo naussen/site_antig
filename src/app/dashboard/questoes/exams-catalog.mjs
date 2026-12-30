@@ -21,7 +21,9 @@ export function groupExamQuestions(questions) {
     // Sem órgão ou cargo, não há metadados suficientes para identificar uma prova.
     if (!question.institution || !question.position_name) continue;
     const baseKey = JSON.stringify([question.exam_board, question.institution, question.position_name, question.exam_year]);
-    const sourceId = /^proconcursos:v2:([^:]+):\d+$/u.exec(question.external_id)?.[1] ?? null;
+    const sourceId = /^((?:proconcursos:v2|pdf):[^:]+):\d+$/u.exec(question.external_id)?.[1] ?? null;
+    // Sem identificador de caderno, não inferimos vínculos por órgão e cargo.
+    if (!sourceId) continue;
     const key = JSON.stringify([baseKey, sourceId]);
     let group = groups.get(key);
     if (!group) {
@@ -40,32 +42,24 @@ export function groupExamQuestions(questions) {
     group.questions.sort((a, b) => originalQuestionNumber(a.external_id) - originalQuestionNumber(b.external_id));
   }
   for (const siblings of notebooks.values()) {
+    siblings.sort((a, b) => a.key.localeCompare(b.key));
     if (siblings.length > 1) siblings.forEach((group, index) => { group.notebook = index + 1; });
   }
-  return [...groups.values()].sort((a, b) => (b.year ?? 0) - (a.year ?? 0) || a.institution.localeCompare(b.institution, "pt-BR"));
+  return [...groups.values()].sort((a, b) => (b.year ?? 0) - (a.year ?? 0)
+    || a.institution.localeCompare(b.institution, "pt-BR")
+    || a.position.localeCompare(b.position, "pt-BR")
+    || a.board.localeCompare(b.board, "pt-BR")
+    || (a.notebook ?? 0) - (b.notebook ?? 0));
 }
 
 /** @param {string} externalId */
 function originalQuestionNumber(externalId) {
-  const value = /^proconcursos:v2:[^:]+:(\d+)$/u.exec(externalId)?.[1];
+  const value = /^(?:proconcursos:v2|pdf):[^:]+:(\d+)$/u.exec(externalId)?.[1];
   return value ? Number(value) : Number.MAX_SAFE_INTEGER;
 }
 
 /** @param {string} externalId @param {number} fallback */
 export function examQuestionLabel(externalId, fallback) {
-  const number = /^proconcursos:v2:[^:]+:(\d+)$/u.exec(externalId)?.[1];
+  const number = /^(?:proconcursos:v2|pdf):[^:]+:(\d+)$/u.exec(externalId)?.[1];
   return number ? `Questão ${Number(number)}` : `Abrir questão ${fallback}`;
-}
-
-/** Atalho por filtros: é busca textual, não identificação exata da prova.
- * @param {ReturnType<typeof groupExamQuestions>[number]} exam
- */
-export function examPracticeUrl(exam) {
-  const search = [exam.institution, exam.position].map((part) => `"${part.replaceAll('"', ' ')}"`).join(" ");
-  // O contrato da RPC limita busca a 200 caracteres; nunca corta um termo no meio.
-  if (search.length > 200) return null;
-  const params = new URLSearchParams({ busca: search });
-  if (exam.board !== "Banca não informada") params.set("banca", exam.board);
-  if (exam.year) params.set("ano", String(exam.year));
-  return `/dashboard/questoes?${params}`;
 }

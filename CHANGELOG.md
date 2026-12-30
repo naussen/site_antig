@@ -1,3 +1,8 @@
+## 2026-12-30 — Preferências e provas anteriores
+- PRO Questões como destino após login. Salvar disciplinas mantém o aluno nas configurações.
+- Busca de provas por cargo, órgão, banca e ano no catálogo disponível, com seis sugestões e índice por caderno. A busca de questões também permite transferir o termo para provas anteriores.
+- Diagnóstico das limitações para questões comuns a vários cargos em docs/controle/2026-12-30-provas/VINCULOS.md.
+
 ## 2026-12-30 — Notas e realces
 - Janelas de notas e realces no painel, com acesso direto às páginas preservado.
 - Na leitura, fechar notas mantém o rascunho na seção. Os realces permitem pesquisar por trecho, filtrar por cor e retornar ao texto.
