@@ -5,7 +5,7 @@ import { createPublicPageMetadata } from "@/lib/seo.mjs";
 
 const HOME_TITLE = "Resumos e questões comentadas para concursos | PRO Concursos";
 const HOME_DESCRIPTION =
-  "Estude para concursos públicos com resumos, questões comentadas e legislação. Resolva uma questão de Direito Constitucional grátis, sem cadastro.";
+  "Estude para concursos públicos com resumos, questões comentadas e legislação. Experimente três seções do acervo e sete flashcards sem cadastro.";
 
 export const metadata = {
   ...createPublicPageMetadata({

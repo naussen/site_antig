@@ -1,3 +1,6 @@
+## 2026-12-29 — Degustação do acervo
+- Capa com leitura e prática do PRO Resumos. Três seções públicas e sete flashcards na amostra, sem acesso direto ao banco.
+
 ## 2026-12-29 — Reenvio de resposta em Questões
 - Ao repetir a mesma resposta depois de uma falha de conexão, o cartão aberto reutiliza a tentativa. Trocar de alternativa cria outra tentativa.
 

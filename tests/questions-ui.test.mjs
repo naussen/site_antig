@@ -95,7 +95,10 @@ test("área do aluno e landing expõem PROQuestões", async () => {
   );
   assert.match(navigation, /href:\s*"\/landing", label:\s*"Início"/);
   assert.match(navigation, /Conta e preferências/);
-  assert.match(landing, /function QuestionsPreview\(\)/);
+  assert.match(landing, /<StudySample sample=\{samples\[0\]\} number=\{1\} preview \/>/);
+  const preview = await read("src/components/landing/study-sample.tsx");
+  assert.match(preview, /<MarkdownViewer content=\{sample.content\}/);
+  assert.match(preview, /<FlashcardDeck flashcards=\{sample.flashcards\}/);
   assert.match(landing, /PROQuestões/);
   assert.match(logo, /aria-label="PRO Questões"/);
   assert.match(logo, /pro-questoes-logo\.png/);
