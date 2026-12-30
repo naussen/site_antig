@@ -4,6 +4,9 @@ import { DashboardPageHero } from "@/components/dashboard/dashboard-page-hero";
 import { DashboardBackLink } from "@/components/navigation/dashboard-back-link";
 import { PreferencesForm } from "./preferences-form";
 import { SavePreferencesButton } from "./save-preferences-button";
+import { QuestionsHomeSettings } from "./questions-home-settings";
+import { FeaturedLawsSettings } from "./featured-laws-settings";
+import { parseQuestionsHome } from "@/lib/questions-home.mjs";
 import {
   getSafeSupabaseErrorCode,
   isMissingColumnError,
@@ -186,6 +189,9 @@ export default async function DashboardSettingsPage() {
             </SavePreferencesButton>
           </div>
         </PreferencesForm>
+
+        <QuestionsHomeSettings selectedHome={parseQuestionsHome(user.user_metadata?.pro_questions_home)} />
+        <FeaturedLawsSettings supabase={supabase} user={user} />
 
         {routineStatus.operationalEnabled && (
           <section

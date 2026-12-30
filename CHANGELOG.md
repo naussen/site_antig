@@ -1,3 +1,6 @@
+## 2026-12-29 — Preferências de módulos
+- Filtros e provas anteriores no PRO Questões, escolha de abertura por conta e configuração de até cinco leis em destaque além da Constituição. Remoção do botão Início no menu autenticado.
+
 ## 2026-12-29 — Degustação do acervo
 - Capa com leitura e prática do PRO Resumos. Três seções públicas e sete flashcards na amostra, sem acesso direto ao banco.
 
