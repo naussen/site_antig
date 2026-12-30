@@ -91,9 +91,12 @@ test("área do aluno e landing expõem PROQuestões", async () => {
   assert.match(navigation, /aria-label="Ir para o início do PRO Questões"/);
   assert.match(
     navigation,
-    /const primaryNavigationItems[\s\S]*label: "Início"[\s\S]*label: "PRO Questões"[\s\S]*label: "PRO Resumos"[\s\S]*const studyNavigationItems/,
+    /const primaryNavigationItems[\s\S]*label: "PRO Questões"[\s\S]*label: "PRO Resumos"[\s\S]*const studyNavigationItems/,
   );
-  assert.match(navigation, /href:\s*"\/landing", label:\s*"Início"/);
+  assert.doesNotMatch(navigation, /label:\s*"Início"|\/landing/);
+  const resumosLogo = await read("src/components/brand/pro-logo.tsx");
+  assert.match(resumosLogo, /href = "\/dashboard"/);
+  assert.match(navigation, /href="\/dashboard\/questoes"/);
   assert.match(navigation, /Conta e preferências/);
   assert.match(landing, /<StudySample sample=\{samples\[0\]\} number=\{1\} preview \/>/);
   const preview = await read("src/components/landing/study-sample.tsx");
