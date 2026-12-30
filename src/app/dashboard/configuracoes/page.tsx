@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { AlertTriangle, BookOpen, Check, NotebookPen, Scale, Settings2, SlidersHorizontal } from "lucide-react";
+import { AlertTriangle, BookOpen, Check, ListChecks, NotebookPen, Scale, Settings2, SlidersHorizontal } from "lucide-react";
 import { DashboardPageHero } from "@/components/dashboard/dashboard-page-hero";
 import { DashboardBackLink } from "@/components/navigation/dashboard-back-link";
 import { PreferencesForm } from "./preferences-form";
@@ -14,7 +14,7 @@ import {
 } from "@/lib/supabase/errors";
 import { requireContentAccess } from "@/lib/content-access";
 import { loadSettingsRoutineStatus } from "@/lib/gamification/server";
-import { START_PAGE_LEGIS, START_PAGE_NOTES, START_PAGE_RESUMOS, START_PAGE_SETTINGS } from "@/lib/user-start-page.mjs";
+import { START_PAGE_LEGIS, START_PAGE_NOTES, START_PAGE_QUESTIONS, START_PAGE_RESUMOS, START_PAGE_SETTINGS } from "@/lib/user-start-page.mjs";
 
 export default async function DashboardSettingsPage() {
   const { supabase, user } = await requireContentAccess();
@@ -61,9 +61,12 @@ export default async function DashboardSettingsPage() {
   ).sort((a, b) => a.localeCompare(b, "pt-BR"));
   const selectedDisciplines = preferences?.visible_disciplines as string[] | null | undefined;
   const showAll = !selectedDisciplines || selectedDisciplines.length === 0;
-  const savedStartPage = preferences?.start_module;
+  const savedStartPage = user.user_metadata?.pro_start_page === START_PAGE_QUESTIONS
+    ? START_PAGE_QUESTIONS
+    : preferences?.start_module;
   const selectedStartPage = [
     START_PAGE_RESUMOS,
+    START_PAGE_QUESTIONS,
     START_PAGE_LEGIS,
     START_PAGE_NOTES,
     START_PAGE_SETTINGS,
@@ -111,6 +114,7 @@ export default async function DashboardSettingsPage() {
             <div className="grid gap-3 sm:grid-cols-2">
               {[
                 { value: START_PAGE_RESUMOS, label: "PRO Resumos", detail: "Visão geral das matérias", icon: BookOpen },
+                { value: START_PAGE_QUESTIONS, label: "PRO Questões", detail: "Prática e revisão de questões", icon: ListChecks },
                 { value: START_PAGE_LEGIS, label: "PRO Legis", detail: "Consulta à legislação", icon: Scale },
                 { value: START_PAGE_NOTES, label: "Notas", detail: "Suas anotações de estudo", icon: NotebookPen },
                 { value: START_PAGE_SETTINGS, label: "Preferências", detail: "Preferências de estudo", icon: Settings2 },

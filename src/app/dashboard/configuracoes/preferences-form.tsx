@@ -1,8 +1,7 @@
 "use client";
 
-import { useActionState, useEffect } from "react";
+import { useActionState, useState } from "react";
 import { saveDashboardPreferences } from "@/app/actions/dashboard-preferences";
-import { withSiteBasePath } from "@/lib/site-paths.mjs";
 
 const INITIAL_STATE = { status: "idle" } as const;
 
@@ -11,27 +10,32 @@ type PreferencesFormProps = {
 };
 
 export function PreferencesForm({ children }: PreferencesFormProps) {
-  const [state, formAction] = useActionState(
+  const [hasUnsavedChanges, setHasUnsavedChanges] = useState(false);
+  const [state, formAction, pending] = useActionState(
     saveDashboardPreferences,
     INITIAL_STATE,
   );
 
-  useEffect(() => {
-    if (state.status === "success") {
-      window.location.assign(withSiteBasePath("/dashboard"));
-    }
-  }, [state.status]);
-
   return (
     <form
       action={formAction}
-      className="mt-6 rounded-3xl border p-5 sm:p-7"
-      style={{
-        background: "var(--bg-card)",
-        borderColor: "var(--border)",
-      }}
+      onChange={() => setHasUnsavedChanges(true)}
+      onSubmit={() => setHasUnsavedChanges(false)}
+      // React resets uncontrolled fields after an action; keep the user's choices visible.
+      onReset={(event) => event.preventDefault()}
+      className="mt-6 rounded-3xl border border-[var(--border)] bg-[var(--bg-card)] p-5 sm:p-7"
     >
       {children}
+      {!pending && !hasUnsavedChanges && state.status !== "idle" && (
+        <p
+          role={state.status === "error" ? "alert" : "status"}
+          className="mt-4 text-sm leading-6 text-[var(--text-secondary)]"
+        >
+          {state.status === "success"
+            ? "Preferências salvas. Você pode continuar nas configurações ou sair pelo menu."
+            : state.message}
+        </p>
+      )}
     </form>
   );
 }

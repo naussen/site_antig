@@ -44,7 +44,7 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
             .select("start_module, start_discipline")
             .eq("user_id", user.id)
             .maybeSingle();
-          destination = resolveUserStartPath(preferences);
+          destination = resolveUserStartPath(preferences, user.user_metadata);
         }
         const url = sanitizeOAuthCallbackUrl(new URL(destination, SITE_HOME_URL));
         if (url.pathname === "/legis" || url.pathname.startsWith("/legis/")) {

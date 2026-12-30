@@ -7,10 +7,11 @@ import {
   isMissingTableError,
 } from "@/lib/supabase/errors";
 import { requireContentAccess } from "@/lib/content-access";
-import { parseStartPageSelection } from "@/lib/user-start-page.mjs";
+import { parseStartPageSelection, START_PAGE_QUESTIONS, START_PAGE_RESUMOS } from "@/lib/user-start-page.mjs";
 
 export type SaveDashboardPreferencesState = {
-  status: "idle" | "success";
+  status: "idle" | "success" | "error";
+  message?: string;
 };
 
 export async function saveDashboardPreferences(
@@ -25,7 +26,7 @@ export async function saveDashboardPreferences(
     .is("archived_at", null);
 
   if (topicsError) {
-    throw new Error("Não foi possível validar as disciplinas disponíveis.");
+    return { status: "error", message: "Não foi possível validar as disciplinas disponíveis. Tente novamente." };
   }
 
   const availableDisciplines = Array.from(
@@ -45,6 +46,7 @@ export async function saveDashboardPreferences(
   const showAll =
     selectedDisciplines.length === 0 ||
     selectedDisciplines.length === availableDisciplines.length;
+  const hasStartPage = formData.has("startPage");
   const { startModule, startDiscipline } = parseStartPageSelection(
     formData.get("startPage"),
   );
@@ -53,8 +55,10 @@ export async function saveDashboardPreferences(
     {
       user_id: user.id,
       visible_disciplines: showAll ? null : selectedDisciplines,
-      start_module: startModule,
-      start_discipline: startDiscipline,
+      ...(hasStartPage && {
+        start_module: startModule === START_PAGE_QUESTIONS ? START_PAGE_RESUMOS : startModule,
+        start_discipline: startDiscipline,
+      }),
     },
     { onConflict: "user_id" }
   );
@@ -73,14 +77,30 @@ export async function saveDashboardPreferences(
     });
 
     if (preferencesSchemaUnavailable) {
-      throw new Error("As preferências estão temporariamente indisponíveis.");
+      return { status: "error", message: "As preferências estão temporariamente indisponíveis. Tente novamente mais tarde." };
     }
 
-    throw new Error("Não foi possível salvar as preferências do Dashboard.");
+    return { status: "error", message: "Não foi possível salvar as preferências. Tente novamente." };
   }
 
   revalidatePath("/dashboard");
   revalidatePath("/dashboard/configuracoes");
+
+  const questionsStartPage = startModule === START_PAGE_QUESTIONS ? START_PAGE_QUESTIONS : null;
+  const savedQuestionsStartPage = user.user_metadata?.pro_start_page === START_PAGE_QUESTIONS
+    ? START_PAGE_QUESTIONS
+    : null;
+  if (hasStartPage && questionsStartPage !== savedQuestionsStartPage) {
+    const { error: metadataError } = await supabase.auth.updateUser({
+      data: { pro_start_page: questionsStartPage },
+    });
+    if (metadataError) {
+      return {
+        status: "error",
+        message: "As disciplinas foram salvas, mas não foi possível atualizar a página inicial. Tente novamente.",
+      };
+    }
+  }
 
   return { status: "success" };
 }

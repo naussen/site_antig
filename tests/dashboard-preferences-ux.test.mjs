@@ -14,6 +14,10 @@ const dashboardPageSource = await readFile(
   new URL("../src/app/dashboard/page.tsx", import.meta.url),
   "utf8",
 );
+const preferencesFormSource = await readFile(
+  new URL("../src/app/dashboard/configuracoes/preferences-form.tsx", import.meta.url),
+  "utf8",
+);
 
 test("mensagens de preferências não expõem instruções internas", () => {
   const preferenceSources = [
@@ -51,4 +55,13 @@ test("diagnóstico de preferências registra somente código seguro e categoria"
     assert.match(source, /code: getSafeSupabaseErrorCode\(/);
     assert.match(source, /category:/);
   }
+});
+
+test("salvar preferências mantém a página aberta e informa sucesso sem apagar escolhas", () => {
+  assert.doesNotMatch(preferencesFormSource, /window\.location|router\.(push|replace)|redirect\(/);
+  assert.match(preferencesFormSource, /Preferências salvas\./);
+  assert.match(preferencesFormSource, /role=\{state.status === "error" \? "alert" : "status"\}/);
+  assert.match(preferencesFormSource, /onReset=\{\(event\) => event.preventDefault\(\)\}/);
+  assert.match(preferencesFormSource, /!pending && !hasUnsavedChanges/);
+  assert.match(settingsPageSource, /href="\/dashboard"/);
 });

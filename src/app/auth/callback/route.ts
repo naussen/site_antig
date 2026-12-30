@@ -33,7 +33,7 @@ export async function GET(request: Request) {
           .select("start_module, start_discipline")
           .eq("user_id", data.user.id)
           .maybeSingle();
-        destination = resolveUserStartPath(preferences);
+        destination = resolveUserStartPath(preferences, data.user.user_metadata);
       }
 
       const cleanDestination = sanitizeOAuthCallbackUrl(
