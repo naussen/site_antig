@@ -274,3 +274,42 @@ test("migration 057 permite publicar sem explicação preservando gabarito, disc
     /GRANT EXECUTE ON FUNCTION public\.get_question_answer\(UUID\) TO authenticated;/u,
   );
 });
+
+test("migration 058 cadastra 6 disciplinas faltantes de forma idempotente e sem tópicos vazios", async () => {
+  const migration058 = await readFile(
+    new URL("../supabase/migrations/058_seed_missing_question_disciplines.sql", import.meta.url),
+    "utf8",
+  );
+  const rollback058 = await readFile(
+    new URL("../supabase/scripts/rollback_058_seed_missing_question_disciplines.sql", import.meta.url),
+    "utf8",
+  );
+
+  const expectedDisciplines = [
+    ["historia", "História"],
+    ["ciencias-atuariais", "Ciências Atuariais"],
+    ["direito-digital", "Direito Digital"],
+    ["direito-urbanistico", "Direito Urbanístico"],
+    ["legislacao-do-ministerio-publico", "Legislação Institucional do Ministério Público"],
+    ["financas-corporativas", "Finanças Corporativas"],
+  ];
+
+  assert.match(migration058, /INSERT INTO public\.disciplines \(slug, name, status\)/u);
+  assert.match(migration058, /ON CONFLICT \(slug\) DO NOTHING;/u);
+  assert.doesNotMatch(migration058, /INSERT INTO public\.topics/iu);
+
+  for (const [slug, name] of expectedDisciplines) {
+    assert.ok(
+      migration058.includes(`('${slug}', '${name}', 'active')`),
+      `Disciplina ausente na migration 058: ${slug}`,
+    );
+    assert.ok(
+      rollback058.includes(`'${slug}'`),
+      `Slug ausente no rollback 058: ${slug}`,
+    );
+  }
+
+  assert.match(rollback058, /public\.question_discipline_relations/u);
+  assert.match(rollback058, /RAISE EXCEPTION/u);
+  assert.match(rollback058, /DELETE FROM supabase_migrations\.schema_migrations\s+WHERE version = '058';/u);
+});

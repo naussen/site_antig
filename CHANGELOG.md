@@ -1,3 +1,6 @@
+## 2026-12-30 — Cadastro de 6 disciplinas faltantes no catálogo de questões (Migration 058)
+- Migration 058 insere de forma idempotente em `public.disciplines` (`status = 'active'`) as 6 disciplinas canônicas ausentes (`historia`, `ciencias-atuariais`, `direito-digital`, `direito-urbanistico`, `legislacao-do-ministerio-publico` e `financas-corporativas`), elevando o catálogo ativo de 84 para 90 disciplinas sem criar linhas vazias em `public.topics`.
+
 ## 2026-12-30 — Notas e realces
 - Janelas de notas e realces no painel, com acesso direto às páginas preservado.
 - Na leitura, fechar notas mantém o rascunho na seção. Os realces permitem pesquisar por trecho, filtrar por cor e retornar ao texto.
