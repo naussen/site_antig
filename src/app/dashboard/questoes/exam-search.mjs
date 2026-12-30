@@ -37,7 +37,7 @@ function words(value) {
 /**
  * Filtra provas já agrupadas e completas, sem filtrar suas questões.
  * Termos são cumulativos nos metadados; carreiras compostas devem constar no cargo.
- * @template {{ institution: string, position: string, board: string, year: number | null }} T
+ * @template {{ institution: string, position: string, board: string, year: number | null, notebook?: string | number | null }} T
  * @param {T[]} exams
  * @param {string} query
  * @returns {T[]}
@@ -54,7 +54,7 @@ export function searchExams(exams, query) {
       word === first && position[index + 1] === second))) return false;
 
     const metadata = new Set([
-      ...position, ...words(exam.institution), ...words(exam.board), ...words(exam.year),
+      ...position, ...words(exam.institution), ...words(exam.board), ...words(exam.year), ...words(typeof exam.notebook === "string" ? exam.notebook : null),
     ]);
     return [...terms].every((term) => metadata.has(term));
   });

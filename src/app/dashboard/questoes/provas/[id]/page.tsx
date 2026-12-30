@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { requireContentAccess } from "@/lib/content-access";
-import { examQuestionLabel, groupExamQuestions } from "../../exams-catalog.mjs";
+import { examIndexes, examQuestionLabel } from "../../exams-catalog.mjs";
 import { loadExamCatalog } from "../../exam-loader";
 
 interface ExamPageProps {
@@ -12,17 +12,19 @@ interface ExamPageProps {
 export default async function ExamPage({ params, searchParams }: ExamPageProps) {
   const access = await requireContentAccess();
   const { id } = await params;
-  if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/iu.test(id)) notFound();
+  const match = /^(caderno-)?([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})$/iu.exec(id);
+  if (!match) notFound();
+  const notebookId = match[1] ? match[2].toLowerCase() : undefined;
 
   const query = await searchParams;
   const term = typeof query?.q === "string" ? query.q.trim().slice(0, 200) : "";
   const backParams = new URLSearchParams({ inicio: "provas" });
   if (term) backParams.set("q", term);
   const backHref = `/dashboard/questoes?${backParams}`;
-  const catalog = await loadExamCatalog(access);
-  const exam = groupExamQuestions(catalog.items).find((group) =>
-    group.questions.some((question) => question.id === id),
-  );
+  const catalog = await loadExamCatalog(access, notebookId);
+  const exam = examIndexes(catalog).find((group) => notebookId
+    ? group.indexId === "caderno-" + notebookId
+    : group.questions.some((question) => question.external_id && question.id === id));
   if (!exam) notFound();
 
   return (
@@ -44,7 +46,7 @@ export default async function ExamPage({ params, searchParams }: ExamPageProps) 
           {exam.questions.map((question, index) => (
             <li key={question.id} className="min-w-0">
               <Link prefetch={false} href={`/dashboard/questoes?${new URLSearchParams({ id: question.id })}`} className="inline-flex min-h-11 w-full items-center break-words rounded-xl border border-[var(--border)] bg-[var(--bg-card)] px-4 py-3 text-sm font-semibold text-[var(--text-primary)] hover:border-[var(--accent)] focus-visible:outline-2 focus-visible:outline-[var(--accent)]">
-                {examQuestionLabel(question.external_id, index + 1)}
+                {question.number ? `Questão ${question.number}` : examQuestionLabel(question.external_id ?? "", index + 1)}
               </Link>
             </li>
           ))}

@@ -184,6 +184,27 @@ export interface QuestionRow {
   updated_at: string;
 }
 
+export interface QuestionExamNotebookRow {
+  id: string;
+  source_key: string;
+  institution: string;
+  position_name: string | null;
+  exam_board: string | null;
+  exam_year: number | null;
+  notebook_label: string;
+}
+
+export interface QuestionExamOccurrenceRow {
+  id: string;
+  notebook_id: string;
+  question_id: string;
+  question_number: number;
+}
+
+export type QuestionExamOccurrenceMetadata =
+  Omit<QuestionExamOccurrenceRow, "id"> &
+  Omit<QuestionExamNotebookRow, "id" | "source_key"> & { occurrence_id: string };
+
 export interface QuestionImportBatchRow {
   id: string;
   batch_key: string;

@@ -1,8 +1,8 @@
 import "server-only";
 import { createAdminClient } from "@/lib/supabase/admin";
 import type { requireContentAccess } from "@/lib/content-access";
-import { groupExamQuestions, projectExamPage } from "./exams-catalog.mjs";
-import type { ExamCatalogPage, ExamQuestion } from "./exams-catalog.mjs";
+import { examIndexes, projectExamPage } from "./exams-catalog.mjs";
+import type { ExamCatalogPage, ExamOccurrence, ExamQuestion } from "./exams-catalog.mjs";
 
 type Access = Awaited<ReturnType<typeof requireContentAccess>>;
 const LIMIT = 500;
@@ -41,7 +41,7 @@ async function hiddenIds(db: ReturnType<typeof createAdminClient>, userId: strin
   return hidden;
 }
 
-export async function loadExamCatalog({ user, supabase }: Access): Promise<ExamCatalogPage> {
+async function loadLegacyExamCatalog({ user, supabase }: Access): Promise<ExamCatalogPage> {
   let db;
   try {
     db = createAdminClient();
@@ -68,10 +68,38 @@ export async function loadExamCatalog({ user, supabase }: Access): Promise<ExamC
   return { items, total_count: items.length, next_cursor: null };
 }
 
+export async function loadExamCatalog(access: Access, notebookId?: string): Promise<ExamCatalogPage> {
+  const [legacy, occurrences] = await Promise.all([
+    notebookId ? { items: [], total_count: 0, next_cursor: null } : loadLegacyExamCatalog(access),
+    loadExamOccurrences(access.supabase, notebookId),
+  ]);
+  return { ...legacy, occurrences };
+}
+
+async function loadExamOccurrences(supabase: Access["supabase"], notebookId?: string) {
+  const rows: ExamOccurrence[] = [];
+  let cursor: string | undefined;
+  for (;;) {
+    const { data, error } = await supabase.rpc("list_question_exam_occurrences", {
+      p_after_id: cursor ?? null,
+      p_notebook_id: notebookId ?? null,
+    });
+    // O catálogo legado segue disponível enquanto a migration aguarda aplicação.
+    if (!cursor && (error?.code === "PGRST202" || error?.code === "42883")) return rows;
+    if (error || !data) throw new Error("Cadernos indisponíveis");
+    const page = data as ExamOccurrence[];
+    if (!page.length) return rows;
+    const lastId = page.at(-1)?.occurrence_id;
+    if (!lastId || (cursor && lastId <= cursor)) throw new Error("Página repetida");
+    rows.push(...page);
+    cursor = lastId;
+  }
+}
+
 export async function examSummaries(access: Access) {
   const catalog = await loadExamCatalog(access);
-  return groupExamQuestions(catalog.items).map(({ institution, position, board, year, notebook, questions }) => ({
-    institution, position, board, year, notebook, id: questions[0].id, count: questions.length,
+  return examIndexes(catalog).map(({ institution, position, board, year, notebook, indexId, questions }) => ({
+    institution, position, board, year, notebook, id: indexId, count: questions.length,
   }));
 }
 

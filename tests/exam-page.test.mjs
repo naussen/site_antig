@@ -14,7 +14,7 @@ const compiled = ts.transpileModule(source, {
 const ids = ["12345678-1234-4234-8234-123456789001", "12345678-1234-4234-8234-123456789002", "12345678-1234-4234-8234-123456789003"];
 const item = (id, number, patch = {}) => ({ id, external_id: `proconcursos:v2:tribunal:${number}`, institution: "Tribunal", position_name: "Analista", exam_board: "FCC", exam_year: 2025, ...patch });
 
-function setup({ items = [], denied = false, failure = false } = {}) {
+function setup({ items = [], occurrences = [], denied = false, failure = false } = {}) {
   const events = [];
   const access = { user: { id: "user" }, supabase: {} };
   const exports = {};
@@ -31,7 +31,7 @@ function setup({ items = [], denied = false, failure = false } = {}) {
         events.push("catalog");
         assert.equal(received, access);
         if (failure) throw new Error("catalog unavailable");
-        return { items, next_cursor: null, total_count: items.length };
+        return { items, occurrences, next_cursor: null, total_count: items.length };
       } };
       if (name === "../../exams-catalog.mjs") return catalogFunctions;
       if (name === "next/navigation") return { notFound() { throw new Error("not found"); } };
@@ -86,4 +86,26 @@ test("voltar preserva termo de busca codificado sem criar parâmetros extras", a
 test("falha no catálogo não é anunciada como prova inexistente", async () => {
   const page = setup({ failure: true });
   await assert.rejects(page.render(), /catalog unavailable/);
+});
+
+test("cadernos com uma questão comum mostram seus próprios números e o mesmo link de resposta", async () => {
+  const occurrence = { question_id: ids[0], institution: "Tribunal", position_name: "Analista",
+    exam_board: "FCC", exam_year: 2025 };
+  const page = setup({
+    items: [item(ids[0], 42)],
+    occurrences: [
+      { ...occurrence, notebook_id: ids[1], notebook_label: "Azul", question_number: 12 },
+      { ...occurrence, notebook_id: ids[2], notebook_label: "Verde", question_number: 2 },
+      { ...occurrence, notebook_id: ids[1], question_id: ids[2], notebook_label: "Azul", question_number: 1 },
+    ],
+  });
+  const links = async (id) => elements(await page.render(id)).filter(({ type }) => type === "mock-link").slice(1);
+  const azul = await links(`caderno-${ids[1]}`);
+  const verde = await links(`caderno-${ids[2]}`);
+  const legacy = await links(ids[0]);
+  assert.deepEqual(azul.map(({ props }) => props.children), ["Questão 1", "Questão 12"]);
+  assert.deepEqual(verde.map(({ props }) => props.children), ["Questão 2"]);
+  assert.deepEqual(legacy.map(({ props }) => props.children), ["Questão 42"]);
+  assert.equal(azul[1].props.href, verde[0].props.href);
+  assert.equal(verde[0].props.href, legacy[0].props.href);
 });

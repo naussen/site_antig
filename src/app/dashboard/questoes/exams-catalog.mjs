@@ -1,5 +1,8 @@
 /** @typedef {{ id: string, external_id: string, exam_board: string | null, institution: string | null, position_name: string | null, exam_year: number | null }} ExamQuestion */
-/** @typedef {{ items: ExamQuestion[], next_cursor: string | null, total_count: number }} ExamCatalogPage */
+/** @typedef {import("../../../types/database").QuestionExamOccurrenceMetadata} ExamOccurrence */
+/** @typedef {{ items: ExamQuestion[], next_cursor: string | null, total_count: number, occurrences?: ExamOccurrence[] }} ExamCatalogPage */
+/** @typedef {{ id: string, external_id?: string, number?: number }} IndexQuestion */
+/** @typedef {{ indexId: string, notebook: number | string | null, institution: string, position: string, board: string, year: number | null, questions: IndexQuestion[] }} ExamIndex */
 
 /** Retém apenas metadados; enunciados e alternativas não fazem parte do catálogo.
  * @param {ExamCatalogPage} page
@@ -54,11 +57,15 @@ export function groupExamQuestions(questions) {
     siblings.sort((a, b) => a.key.localeCompare(b.key));
     if (siblings.length > 1) siblings.forEach((group, index) => { group.notebook = index + 1; });
   }
-  return [...groups.values()].sort((a, b) => (b.year ?? 0) - (a.year ?? 0)
+  return [...groups.values()].sort((a, b) => compareExams(a, b) || (a.notebook ?? 0) - (b.notebook ?? 0));
+}
+
+/** @param {Omit<ExamIndex, "indexId">} a @param {Omit<ExamIndex, "indexId">} b */
+function compareExams(a, b) {
+  return (b.year ?? 0) - (a.year ?? 0)
     || a.institution.localeCompare(b.institution, "pt-BR")
     || a.position.localeCompare(b.position, "pt-BR")
-    || a.board.localeCompare(b.board, "pt-BR")
-    || (a.notebook ?? 0) - (b.notebook ?? 0));
+    || a.board.localeCompare(b.board, "pt-BR");
 }
 
 /** @param {string} externalId */
@@ -70,4 +77,35 @@ function originalQuestionNumber(externalId) {
 export function examQuestionLabel(externalId, fallback) {
   const number = examIdentity(externalId)?.number;
   return number ? `Questão ${Number(number)}` : `Abrir questão ${fallback}`;
+}
+
+/** @param {ExamCatalogPage} catalog @returns {ExamIndex[]} */
+export function examIndexes(catalog) {
+  const legacy = groupExamQuestions(catalog.items).map(group => ({
+    ...group, indexId: group.questions[0].id,
+  }));
+  /** @type {Map<string, ExamIndex>} */
+  const notebooks = new Map();
+  for (const row of catalog.occurrences ?? []) {
+    let notebook = notebooks.get(row.notebook_id);
+    if (!notebook) {
+      notebook = {
+        indexId: "caderno-" + row.notebook_id,
+        institution: row.institution,
+        position: row.position_name ?? "Cargo não informado",
+        board: row.exam_board ?? "Banca não informada",
+        year: row.exam_year,
+        notebook: row.notebook_label,
+        questions: [],
+      };
+      notebooks.set(row.notebook_id, notebook);
+    }
+    notebook.questions.push({ id: row.question_id, number: row.question_number });
+  }
+  for (const notebook of notebooks.values()) {
+    notebook.questions.sort((a, b) => (a.number ?? 0) - (b.number ?? 0));
+  }
+  return [...legacy, ...notebooks.values()].sort((a, b) => compareExams(a, b)
+    || String(a.notebook ?? "").localeCompare(String(b.notebook ?? ""), "pt-BR", { numeric: true })
+    || a.indexId.localeCompare(b.indexId));
 }

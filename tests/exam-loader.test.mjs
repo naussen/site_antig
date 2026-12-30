@@ -37,8 +37,9 @@ test("catálogo privado percorre páginas curtas, respeita publicação e oculta
       then(resolve){return Promise.resolve({data:list.slice(0,12),error:null}).then(resolve);},
     };
   }}));
-  const a = await examSummaries({user:{id:"a"}});
-  const b = await examSummaries({user:{id:"b"}});
+  const supabase = { rpc: async () => ({ error: { code: "PGRST202" } }) };
+  const a = await examSummaries({user:{id:"a"},supabase});
+  const b = await examSummaries({user:{id:"b"},supabase});
   assert.equal(a[0].count,73);
   assert.equal(b[0].count,74);
   assert.ok(!("questions" in a[0]));
@@ -46,7 +47,8 @@ test("catálogo privado percorre páginas curtas, respeita publicação e oculta
 
 test("consulta alternativa autenticada rejeita cursor repetido em vez de anunciar catálogo incompleto",async()=>{
   const {loadExamCatalog}=load(()=>{throw Error("sem configuração");});
-  const supabase={rpc:async()=>({data:{items:[],next_cursor:"mesmo"}})};
+  const supabase={rpc:async (name) => name === "list_question_exam_occurrences"
+    ? { data: [] } : { data: { items: [], next_cursor: "mesmo" } }};
   await assert.rejects(loadExamCatalog({user:{id:"a"},supabase}),/repetida/);
 });
 
@@ -57,4 +59,26 @@ test("catálogo de 28/12 mantém 15 cadernos e diferencia auditor de auditor fis
   assert.equal(searchExams(exams,"auditor").length,6);
   assert.equal(searchExams(exams,"auditor fiscal").length,5);
   assert.equal(searchExams(exams,"auditor fiscal").flatMap(e=>e.questions).length,346);
+});
+
+test("índice estruturado consulta apenas o caderno solicitado e segue o cursor de ocorrências", async () => {
+  const { loadExamCatalog } = load(() => assert.fail("consulta legada indevida"));
+  const calls = [];
+  const row = { occurrence_id: "ocorrencia-1" };
+  const supabase = { rpc: async (name, args) => {
+    assert.equal(name, "list_question_exam_occurrences");
+    calls.push(args.p_after_id);
+    assert.equal(args.p_notebook_id, "caderno-1");
+    return { data: args.p_after_id ? [] : [row] };
+  } };
+  const result = await loadExamCatalog({ supabase }, "caderno-1");
+  assert.equal(result.items.length, 0);
+  assert.equal(result.occurrences[0], row);
+  assert.deepEqual(calls, [null, "ocorrencia-1"]);
+});
+
+test("falha de autorização da consulta estruturada não é tratada como migration ausente", async () => {
+  const { loadExamCatalog } = load(() => assert.fail("consulta legada indevida"));
+  const supabase = { rpc: async () => ({ error: { code: "42501" } }) };
+  await assert.rejects(loadExamCatalog({ supabase }, "caderno-1"), /indisponíveis/);
 });

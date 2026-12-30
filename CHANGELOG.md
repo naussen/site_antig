@@ -1,3 +1,6 @@
+## 2026-12-30 — Questões compartilhadas entre cadernos
+- Migration 059 acrescenta vínculos editoriais explícitos com número por caderno e ID de questão compartilhado. Provas anteriores pesquisa os cadernos e abre o índice exato de cada um, preservando respostas e marcações da conta.
+
 ## 2026-12-30 — Preferências e provas anteriores
 - PRO Questões como destino após login. Salvar disciplinas mantém o aluno nas configurações.
 - Busca de provas por cargo, órgão, banca e ano no catálogo disponível, com seis sugestões e índice por caderno. A busca de questões também permite transferir o termo para provas anteriores.

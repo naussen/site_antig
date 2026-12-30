@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { groupExamQuestions } from "../src/app/dashboard/questoes/exams-catalog.mjs";
+import { examIndexes, groupExamQuestions } from "../src/app/dashboard/questoes/exams-catalog.mjs";
 import { searchExams } from "../src/app/dashboard/questoes/exam-search.mjs";
 
 function exam(position, institution = "Órgão estadual", board = "Cebraspe", year = 2025) {
@@ -106,4 +106,19 @@ test("busca vazia, termos repetidos, ano ausente e catálogo vazio", () => {
   assert.deepEqual(searchExams(exams, "analista analista"), exams);
   assert.deepEqual(searchExams(exams, "2025"), []);
   assert.deepEqual(searchExams([], "auditor fiscal"), []);
+});
+
+test("busca pelo rótulo distingue cadernos com os mesmos metadados e mantém a questão comum", () => {
+  const common = { question_id: "canonica", question_number: 9, institution: "Tribunal",
+    position_name: "Analista Judiciário", exam_board: "FCC", exam_year: 2025 };
+  const exams = examIndexes({ items: [], occurrences: [
+    { ...common, notebook_id: "a", notebook_label: "Tipo 1 Azul" },
+    { ...common, notebook_id: "b", notebook_label: "Tipo 2 Verde", question_number: 2 },
+  ] });
+  const [blue] = searchExams(exams, "tribunal azul analista judiciario");
+  const [green] = searchExams(exams, "tribunal verde analista judiciario");
+  assert.equal(blue.indexId, "caderno-a");
+  assert.equal(green.indexId, "caderno-b");
+  assert.equal(blue.questions[0].id, green.questions[0].id);
+  assert.notEqual(blue.questions[0].number, green.questions[0].number);
 });
