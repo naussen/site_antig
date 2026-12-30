@@ -13,21 +13,30 @@ export function projectExamPage(page) {
   };
 }
 
+/** Os lotes v3, v3b e v3c podem complementar o mesmo id_prova.
+ * @param {string} externalId
+ */
+function examIdentity(externalId) {
+  const match = /^(proconcursos:[a-z0-9_-]+|pdf):([^:]+):(\d+)$/u.exec(externalId);
+  if (!match) return null;
+  const source = match[1] === "pdf" ? "pdf" : "proconcursos";
+  return { sourceId: source + ":" + match[2], number: Number(match[3]) };
+}
+
 /** @param {ExamQuestion[]} questions */
 export function groupExamQuestions(questions) {
   /** @type {Map<string, { key: string, baseKey: string, notebook: number | null, institution: string, position: string, board: string, year: number | null, questions: ExamQuestion[] }>} */
   const groups = new Map();
   for (const question of questions) {
-    // Sem órgão ou cargo, não há metadados suficientes para identificar uma prova.
-    if (!question.institution || !question.position_name) continue;
+    if (!question.institution) continue;
     const baseKey = JSON.stringify([question.exam_board, question.institution, question.position_name, question.exam_year]);
-    const sourceId = /^((?:proconcursos:v2|pdf):[^:]+):\d+$/u.exec(question.external_id)?.[1] ?? null;
+    const sourceId = examIdentity(question.external_id)?.sourceId;
     // Sem identificador de caderno, não inferimos vínculos por órgão e cargo.
     if (!sourceId) continue;
     const key = JSON.stringify([baseKey, sourceId]);
     let group = groups.get(key);
     if (!group) {
-      group = { key, baseKey, notebook: null, institution: question.institution, position: question.position_name,
+      group = { key, baseKey, notebook: null, institution: question.institution, position: question.position_name || "Cargo não informado",
         board: question.exam_board ?? "Banca não informada", year: question.exam_year, questions: [] };
       groups.set(key, group);
     }
@@ -54,12 +63,11 @@ export function groupExamQuestions(questions) {
 
 /** @param {string} externalId */
 function originalQuestionNumber(externalId) {
-  const value = /^(?:proconcursos:v2|pdf):[^:]+:(\d+)$/u.exec(externalId)?.[1];
-  return value ? Number(value) : Number.MAX_SAFE_INTEGER;
+  return examIdentity(externalId)?.number ?? Number.MAX_SAFE_INTEGER;
 }
 
 /** @param {string} externalId @param {number} fallback */
 export function examQuestionLabel(externalId, fallback) {
-  const number = /^(?:proconcursos:v2|pdf):[^:]+:(\d+)$/u.exec(externalId)?.[1];
+  const number = examIdentity(externalId)?.number;
   return number ? `Questão ${Number(number)}` : `Abrir questão ${fallback}`;
 }

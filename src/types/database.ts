@@ -564,14 +564,14 @@ export interface QuestionAnswerResult {
   attempt_id: string;
   is_correct: boolean;
   correct_option_id: string;
-  explanation_markdown: string;
+  explanation_markdown: string | null;
   answered_at: string;
   replayed: boolean;
 }
 
 export interface QuestionRevealResult {
   correct_option_id: string;
-  explanation_markdown: string;
+  explanation_markdown: string | null;
 }
 
 export interface QuestionDisciplineStats {

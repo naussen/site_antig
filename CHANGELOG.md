@@ -3,9 +3,16 @@
 - Busca de provas por cargo, órgão, banca e ano no catálogo disponível, com seis sugestões e índice por caderno. A busca de questões também permite transferir o termo para provas anteriores.
 - Diagnóstico das limitações para questões comuns a vários cargos em docs/controle/2026-12-30-provas/VINCULOS.md.
 
+## 2026-12-30 — Cadastro de 6 disciplinas faltantes no catálogo de questões (Migration 058)
+- Migration 058 insere de forma idempotente em `public.disciplines` (`status = 'active'`) as 6 disciplinas canônicas ausentes (`historia`, `ciencias-atuariais`, `direito-digital`, `direito-urbanistico`, `legislacao-do-ministerio-publico` e `financas-corporativas`), elevando o catálogo ativo de 84 para 90 disciplinas sem criar linhas vazias em `public.topics`.
+
 ## 2026-12-30 — Notas e realces
 - Janelas de notas e realces no painel, com acesso direto às páginas preservado.
 - Na leitura, fechar notas mantém o rascunho na seção. Os realces permitem pesquisar por trecho, filtrar por cor e retornar ao texto.
+
+## 2026-12-29 — Publicação de questões sem comentários e expansão de +1.704 questões oficiais
+- Migration 057 ajusta `private.validate_published_question` e `public.get_question_answer` (`LEFT JOIN public.question_explanations`) para permitir publicar questões válidas (1 disciplina primária ativa, opções válidas e gabarito definitivo obrigatório — zero anuladas) com `explanation_markdown = null`, preservando `public.question_explanations` intacta para preenchimento futuro.
+- Pipeline determinístico 100% local (custo zero, trava hard kill-switch contra Vertex AI) adicionou, auditou (`order=id.asc`) e publicou 1.704 novas questões oficiais inéditas (Cebraspe e FGV, áreas Fiscal, Controle, Judiciária e Policial), elevando o acervo publicado no site de 1.025 para 2.729 questões.
 
 ## 2026-12-29 — Painel do aluno e revisão
 - Disciplinas em janela com busca, atalhos de conta e assinatura, estatísticas, notas, realces, erros e questões marcadas com REVISAR! por disciplina.

@@ -16,7 +16,7 @@ Release com 390 testes aprovados, conteúdo 50, API 3. Tipos, compilação webpa
 Quatro testes administrativos omitidos por falta de credenciais, um por ausência do ambiente local com PDF TJSP. Não houve login real no Google nem inspeção do banco remoto. Conferir em conta real a cobertura de identificadores antigos e latência em catálogos maiores. Leitura de metadados no servidor após validar acesso, com filtro de publicação e ocultação pelo ID da sessão. Sem cliente administrativo, a consulta alternativa usa a função autenticada paginada, potencialmente mais lenta.
 
 ## Arquivos
-Consultar `git diff 9b1f495..HEAD`.
+Consultar `git diff 2b1fa87..HEAD`.
 
 - `CHANGELOG.md`
 - `docs/controle/2026-12-30-provas/CONTROLE.md`
@@ -44,3 +44,10 @@ Consultar `git diff 9b1f495..HEAD`.
 - `tests/questions-home-catalog.test.mjs`
 - `tests/user-start-page.test.mjs`
 - `docs/controle/2026-12-30-provas/REVISAO_EXTERNA.md`
+
+## Integração final com a main de 2b1fa87
+O primeiro envio encontrou três commits remotos. Integração sem forçar e com preservação de ambos os históricos. A única sobreposição foi em CHANGELOG.md. A importação adicional inclui lotes v3. O agrupamento usa o identificador da prova em vez da versão do lote. Cadernos com órgão e identificador mas sem cargo ficam separados como “Cargo não informado”.
+
+Amostra ampliada com os metadados locais dos 48 lotes de exportação v3 e do catálogo anterior. As 2.729 questões formaram 49 cadernos sem cruzamento de identificadores. Auditor encontrou 14 cadernos com 824 questões, dos quais nove de auditor fiscal com 546 questões. Os três atalhos judiciários não tiveram correspondência nesse recorte. Não é uma contagem de produção em tempo real.
+
+Verificação pós-integração com 394 testes aprovados e cinco omitidos pelo ambiente. Conteúdo, autenticação da API, lint, tipos e build aprovados. O navegador usou o primeiro recorte, a ampliação foi conferida na lógica de agrupamento e pesquisa.

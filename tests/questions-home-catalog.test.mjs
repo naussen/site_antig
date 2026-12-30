@@ -54,3 +54,23 @@ test("entrada abre filtros no celular, respeita preferência e links profundos, 
   assert.match(client, /new URLSearchParams\(\{ resolver: "1" \}\)/u);
   assert.match(client, /setHasStarted\(snapshot\.hasStarted\)/u);
 });
+
+test("lotes complementares preservam o mesmo caderno, cargo e ordem original", () => {
+  const rows = ["v3c", "v3b", "v3"].map((v,i) => question(String(i), {
+    external_id: "proconcursos:" + v + ":8b05ebd872f2:00" + (3-i),
+  }));
+  const groups = groupExamQuestions([...rows, question("4", {external_id:"proconcursos:v3:outra:001"})]);
+  assert.equal(groups.length, 2);
+  const same = groups.find(group => group.questions.length === 3);
+  assert.deepEqual(same.questions.map(q => q.id), ["2","1","0"]);
+  assert.equal(examQuestionLabel(rows[0].external_id, 1), "Questão 3");
+});
+
+test("caderno identificado sem nome de cargo fica separado e não ganha cargo presumido", () => {
+  const groups = groupExamQuestions([
+    question("1", { external_id: "proconcursos:expansaonova:codigo:001", position_name: null }),
+    question("2", { external_id: "proconcursos:expansaonova:codigo:002" }),
+  ]);
+  assert.equal(groups.length, 2);
+  assert.ok(groups.some(g => g.position === "Cargo não informado"));
+});
