@@ -118,10 +118,11 @@ export function FlashcardDeck({ flashcards }: FlashcardDeckProps) {
                 : "flashcard-result-incorrect"
               : ""
           }`}
-          role="button"
+          role={isBinaryCard && !hasAnswered ? "group" : "button"}
           tabIndex={0}
           onClick={flip}
           onKeyDown={(e) => {
+            if (e.target !== e.currentTarget && (e.key === " " || e.key === "Enter")) return;
             if (e.key === " " || e.key === "Enter") {
               e.preventDefault();
               flip();
@@ -131,7 +132,6 @@ export function FlashcardDeck({ flashcards }: FlashcardDeckProps) {
               prev();
             }
           }}
-          aria-disabled={isBinaryCard && !hasAnswered}
           aria-label={`Flashcard ${currentIndex + 1} de ${total}. ${
             isFlipped ? "Resposta" : "Pergunta"
           }. ${
@@ -143,6 +143,7 @@ export function FlashcardDeck({ flashcards }: FlashcardDeckProps) {
           <div className={`flashcard-inner ${isFlipped ? "flipped" : ""}`}>
             {/* Frente: Pergunta */}
             <div
+              aria-hidden={isFlipped}
               className={`flashcard-face flashcard-face--question ${
                 hasAnswered
                   ? answeredCorrectly
@@ -223,6 +224,7 @@ export function FlashcardDeck({ flashcards }: FlashcardDeckProps) {
 
             {/* Verso: Resposta */}
             <div
+              aria-hidden={!isFlipped}
               className={`flashcard-face flashcard-face--answer flashcard-back ${
                 hasAnswered && !answeredCorrectly ? "flashcard-face--incorrect" : "flashcard-face--correct"
               }`}

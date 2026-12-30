@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { ChevronLeft, ChevronRight, Filter, Loader2, RotateCcw, Search, X } from "lucide-react";
 import { ProQuestionsLogo } from "@/components/brand/pro-questions-logo";
 import { createClient } from "@/lib/supabase/client";
@@ -11,9 +12,14 @@ import type {
   QuestionReviewFilter,
   QuestionStatsResult,
 } from "@/types/database";
+import { ExamsBrowser } from "./exams-browser";
+import type { ExamCatalogPage } from "./exams-catalog.mjs";
+import { WeeklyExamHighlight } from "@/components/dashboard/weekly-exam-highlight";
 import { QuestionCard } from "./question-card";
 
 interface QuestionsClientProps {
+  initialView?: "filtros" | "provas" | "questoes";
+  initialExams?: ExamCatalogPage;
   initialResult: QuestionListResult;
   initialStats: QuestionStatsResult;
   filterOptions: QuestionFilterOptions;
@@ -39,6 +45,7 @@ interface PageSnapshot {
 }
 
 interface BrowserSnapshot extends PageSnapshot {
+  hasStarted: boolean;
   filters: QuestionFilters;
   mode: 1 | 5;
   pages: PageSnapshot[];
@@ -68,7 +75,7 @@ function accuracy(correct: number, total: number) {
 }
 
 function filtersUrl(filters: QuestionFilters, currentMode: 1 | 5, start: number) {
-  const params = new URLSearchParams();
+  const params = new URLSearchParams({ resolver: "1" });
   if (filters.identifier) params.set("id", filters.identifier);
   if (filters.search) params.set("busca", filters.search);
   if (filters.discipline) params.set("disciplina", filters.discipline);
@@ -85,6 +92,8 @@ function filtersUrl(filters: QuestionFilters, currentMode: 1 | 5, start: number)
 }
 
 export function QuestionsClient({
+  initialView = "questoes",
+  initialExams,
   initialResult,
   initialStats,
   filterOptions,
@@ -92,10 +101,12 @@ export function QuestionsClient({
   initialFilters = EMPTY_FILTERS,
   initialMode = 1,
 }: QuestionsClientProps) {
+  const router = useRouter();
   const [result, setResult] = useState(initialResult);
   const [stats, setStats] = useState(initialStats);
   const [draftFilters, setDraftFilters] = useState<QuestionFilters>(initialFilters);
-  const [filtersOpen, setFiltersOpen] = useState(false);
+  const [filtersOpen, setFiltersOpen] = useState(initialView === "filtros");
+  const [hasStarted, setHasStarted] = useState(initialView === "questoes");
   const [activeFilters, setActiveFilters] = useState<QuestionFilters>(initialFilters);
   const [mode, setMode] = useState<1 | 5>(initialMode);
   const [pageStart, setPageStart] = useState(0);
@@ -112,9 +123,9 @@ export function QuestionsClient({
 
   useEffect(() => {
     browserPages.current.set(window.location.href, {
-      filters: activeFilters, mode, result, start: pageStart, pages: history,
+      filters: activeFilters, mode, result, start: pageStart, pages: history, hasStarted,
     });
-  }, [activeFilters, mode, result, pageStart, history]);
+  }, [activeFilters, mode, result, pageStart, history, hasStarted]);
 
   useEffect(() => {
     const restorePage = () => {
@@ -123,6 +134,8 @@ export function QuestionsClient({
       requestId.current++;
       setLoading(false);
       setError(null);
+      setHasStarted(snapshot.hasStarted);
+      setFiltersOpen(!snapshot.hasStarted);
       setDraftFilters(snapshot.filters);
       setActiveFilters(snapshot.filters);
       setMode(snapshot.mode);
@@ -133,6 +146,22 @@ export function QuestionsClient({
     window.addEventListener("popstate", restorePage);
     return () => window.removeEventListener("popstate", restorePage);
   }, []);
+
+  function syncReviewMark(id: string, marked: boolean) {
+    // Atualiza também as páginas que podem ser restauradas sem nova consulta.
+    const update = (current: QuestionListResult) => ({
+      ...current,
+      items: current.items.map(item => item.id === id
+        ? { ...item, preference: { hidden: item.preference?.hidden ?? false, marked_for_review: marked } }
+        : item),
+    });
+    const pages = (items: PageSnapshot[]) => items.map(page => ({ ...page, result: update(page.result) }));
+    setResult(update);
+    setHistory(pages);
+    for (const [url, saved] of browserPages.current) {
+      browserPages.current.set(url, { ...saved, result: update(saved.result), pages: pages(saved.pages) });
+    }
+  }
 
   function recordPage(filters: QuestionFilters, pageSize: 1 | 5, start: number) {
     const url = filtersUrl(filters, pageSize, start);
@@ -205,6 +234,7 @@ export function QuestionsClient({
         setActiveFilters(filters);
       }
       if (record) recordPage(filters, pageSize, start);
+      setHasStarted(true);
       setResult(nextResult);
       setPageStart(start);
       setMode(pageSize);
@@ -272,6 +302,10 @@ export function QuestionsClient({
   };
 
   const toggleErrorNotebook = () => {
+    if (initialView === "provas") {
+      router.push("/dashboard/questoes?revisao=errors");
+      return;
+    }
     const review = activeFilters.review === "errors" ? "all" : "errors";
     void applyQuickFilters({ ...activeFilters, review });
   };
@@ -376,6 +410,24 @@ export function QuestionsClient({
           </div>
         </header>
 
+        {!hasStarted && <WeeklyExamHighlight />}
+        <nav aria-label="Início do PRO Questões" className="mt-4 flex flex-wrap gap-2">
+          {([['filtros', 'Filtros'], ['provas', 'Provas anteriores']] as const).map(([view, label]) => (
+            <Link key={view} href={`/dashboard/questoes?inicio=${view}`} aria-current={(initialView === "provas" ? "provas" : "filtros") === view ? "page" : undefined}
+              className={`inline-flex min-h-11 items-center rounded-xl border px-4 text-sm font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent)] ${((initialView === "provas" ? "provas" : "filtros") === view) ? "border-[var(--accent)] bg-[var(--accent-soft)] text-[var(--text-primary)]" : "border-[var(--border)] bg-[var(--bg-card)] text-[var(--text-secondary)]"}`}>
+              {label}
+            </Link>
+          ))}
+          <Link href="/dashboard/questoes/revisar" prefetch={false}
+            className="inline-flex min-h-11 items-center rounded-xl border border-[var(--border)] bg-[var(--bg-card)] px-4 py-2 text-sm font-bold text-[var(--accent)] hover:underline">
+            REVISAR! por disciplina
+          </Link>
+          {hasStarted && <Link href="/dashboard/questoes/prova-semanal" prefetch={false}
+            className="inline-flex min-h-11 items-center px-3 text-sm font-semibold text-[var(--accent)] underline">Prova semanal</Link>}
+        </nav>
+
+        {initialView === "provas" ? <ExamsBrowser initialResult={initialExams ?? { items: [], next_cursor: null, total_count: 0 }} initialError={initialError} /> : <>
+        {!hasStarted && <p className="mt-4 text-sm text-[var(--text-secondary)]">Escolha os filtros e clique em Filtrar para começar a resolver questões.</p>}
         <button
           type="button"
           aria-expanded={filtersOpen}
@@ -553,6 +605,7 @@ export function QuestionsClient({
           )}
         </div>
 
+        {hasStarted && (
         <div className="mt-3 flex flex-col gap-3 rounded-2xl border border-[var(--border)] bg-[var(--bg-card)] p-3 sm:flex-row sm:items-center sm:justify-between">
           <div role="group" aria-label="Modo de visualização" className="inline-flex w-full rounded-xl border border-[var(--border)] p-1 sm:w-auto">
             <button
@@ -577,10 +630,11 @@ export function QuestionsClient({
           <p aria-live="polite" className="text-sm font-semibold text-[var(--text-secondary)]">{positionLabel}</p>
           {navigation}
         </div>
+        )}
 
         {error && <p role="alert" className="mt-4 rounded-xl border border-red-400/30 bg-red-500/10 p-4 text-sm text-[var(--text-primary)]">{error}</p>}
 
-        {result.items.length === 0 ? (
+        {hasStarted && (result.items.length === 0 ? (
           <section className="mt-4 rounded-3xl border border-dashed border-[var(--border)] bg-[var(--bg-card)] px-6 py-12 text-center">
             {activeFilters.review === "routine" ? (
               <h2 className="text-xl font-semibold text-[var(--text-primary)]">Nenhuma questão pronta para revisão</h2>
@@ -620,19 +674,21 @@ export function QuestionsClient({
                 question={question}
                 position={pageStart + index + 1}
                 onAnswered={() => void refreshStats()}
+                onReviewChange={marked => syncReviewMark(question.id, marked)}
                 onHidden={refreshAfterHide}
                 onBusyChange={(isBusy) => setCardOperations((count) => Math.max(0, count + (isBusy ? 1 : -1)))}
               />
             ))}
           </div>
-        )}
+        ))}
 
-        {result.items.length > 0 && (
+        {hasStarted && result.items.length > 0 && (
           <div className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[var(--border)] bg-[var(--bg-card)] p-3">
             <span className="text-sm text-[var(--text-secondary)]">{positionLabel}</span>
             {navigation}
           </div>
         )}
+        </>}
       </div>
     </main>
   );

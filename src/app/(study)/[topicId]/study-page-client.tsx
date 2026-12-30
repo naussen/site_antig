@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useMemo, useState } from "react";
+import { useCallback, useMemo, useRef, useState } from "react";
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import {
@@ -66,6 +66,10 @@ export function StudyPageClient({
     sections[0]?.section_id ?? null
   );
   const [notesOpen, setNotesOpen] = useState(false);
+  const notesDialogRef = useRef<HTMLDialogElement>(null);
+  const notesTriggerRef = useRef<HTMLButtonElement>(null);
+  const readingAreaRef = useRef<HTMLElement>(null);
+  const readingScrollTop = useRef(0);
   const [highlighterOpen, setHighlighterOpen] = useState(false);
   const usesCrimeLabels = topic.topic_id === "parte-especial-do-codigo-penal";
 
@@ -107,26 +111,28 @@ export function StudyPageClient({
 
   const openNotes = () => {
     setHighlighterOpen(false);
+    const dialog = notesDialogRef.current;
+    if (!dialog || dialog.open) return;
+    readingScrollTop.current = readingAreaRef.current?.scrollTop ?? 0;
+    dialog.showModal();
     setNotesOpen(true);
   };
 
-  const toggleHighlighter = () => {
+  const closeNotes = () => notesDialogRef.current?.close();
+
+  const handleNotesClosed = () => {
     setNotesOpen(false);
+    notesTriggerRef.current?.focus({ preventScroll: true });
+    if (readingAreaRef.current) readingAreaRef.current.scrollTop = readingScrollTop.current;
+  };
+
+  const toggleHighlighter = () => {
+    closeNotes();
     setHighlighterOpen((open) => !open);
   };
 
   return (
     <>
-      {notesOpen && (
-        <div
-          className="fixed inset-0 z-40 bg-black/40 backdrop-blur-[1px]"
-          onClick={() => {
-            setNotesOpen(false);
-          }}
-          aria-hidden="true"
-        />
-      )}
-
       <DashboardNavigation
         userEmail={userEmail}
         mobileOverlay
@@ -137,7 +143,7 @@ export function StudyPageClient({
         onSectionClick={handleSectionClick}
       />
 
-      <main className="study-content-scrollbar min-h-0 min-w-0 w-full flex-1 overflow-y-auto">
+      <main ref={readingAreaRef} className="study-content-scrollbar min-h-0 min-w-0 w-full flex-1 overflow-y-auto">
         <header
           className="study-topbar sticky top-0 z-20 border-b px-4 py-3 backdrop-blur-xl sm:px-6 lg:px-8"
         >
@@ -184,11 +190,13 @@ export function StudyPageClient({
               <button
                 type="button"
                 onClick={openNotes}
+                ref={notesTriggerRef}
                 className="flex items-center gap-2 rounded-xl border px-3 py-2 text-sm font-semibold transition-colors hover:border-[var(--accent)]"
                 style={{ borderColor: "var(--border)", color: "var(--text-secondary)" }}
                 aria-label={`Abrir notas ${usesCrimeLabels ? "do crime" : "da seção"} atual`}
                 aria-expanded={notesOpen}
                 aria-controls="study-notes"
+                aria-haspopup="dialog"
               >
                 <StickyNote size={18} />
                 <span className="hidden sm:inline">Notas</span>
@@ -492,18 +500,21 @@ export function StudyPageClient({
         </div>
       </main>
 
-      <aside
+      <dialog
+        ref={notesDialogRef}
         id="study-notes"
-        className={`fixed inset-y-0 right-0 z-50 flex w-[min(92vw,420px)] overflow-y-auto border-l transition-transform duration-300 ${
-          notesOpen ? "translate-x-0" : "translate-x-full"
-        }`}
-        style={{
-          borderColor: "var(--border)",
-          background: "var(--bg-card)",
+        aria-labelledby="study-notes-title"
+        aria-describedby="study-notes-description"
+        onClose={handleNotesClosed}
+        onClick={(event) => {
+          if (event.target !== event.currentTarget) return;
+          const bounds = event.currentTarget.getBoundingClientRect();
+          if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) closeNotes();
         }}
-        aria-hidden={!notesOpen}
-        inert={!notesOpen}
+        className="fixed inset-0 m-auto h-[min(48rem,90dvh)] max-h-[calc(100dvh_-_1rem)] w-[calc(100%_-_1rem)] max-w-2xl overflow-hidden overscroll-contain rounded-2xl border border-[var(--border)] bg-[var(--bg-card)] p-0 text-[var(--text-primary)] shadow-[var(--shadow-lg)] backdrop:bg-[var(--text-primary)]/40 backdrop:backdrop-blur-sm sm:w-[calc(100%_-_3rem)] sm:rounded-3xl"
       >
+        <h2 id="study-notes-title" className="sr-only">Notas de leitura</h2>
+        <p id="study-notes-description" className="sr-only">Anote sem sair da leitura. Fechar preserva o rascunho; use Salvar para guardar a nota.</p>
         {activeSection && (
           <NotesPanel
             key={activeSection.section_id}
@@ -513,7 +524,7 @@ export function StudyPageClient({
             sectionTitle={activeSection.title}
             sections={sectionReferences}
             sectionTitleMap={sectionTitleMap}
-            onClose={() => setNotesOpen(false)}
+            onClose={closeNotes}
           />
         )}
         {!activeSection && (
@@ -522,9 +533,10 @@ export function StudyPageClient({
             <p className="text-sm" style={{ color: "var(--text-muted)" }}>
               Nenhuma seção disponível para anotações.
             </p>
+            <button type="button" onClick={closeNotes} className="min-h-11 rounded-xl border border-[var(--border)] px-4 text-sm font-semibold focus-visible:outline-2 focus-visible:outline-[var(--accent)]">Fechar notas</button>
           </div>
         )}
-      </aside>
+      </dialog>
     </>
   );
 }

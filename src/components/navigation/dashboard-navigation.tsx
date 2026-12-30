@@ -7,7 +7,6 @@ import { usePathname, useRouter } from "next/navigation";
 import {
   BookOpen,
   CalendarDays,
-  Home,
   Loader2,
   LogOut,
   Menu,
@@ -65,7 +64,6 @@ function getSidebarServerSnapshot() {
 }
 
 const primaryNavigationItems: NavigationItem[] = [
-  { href: "/landing", label: "Início", icon: Home, exact: true },
   { href: "/dashboard/questoes", label: "PRO Questões", icon: "Q" },
   { href: "/dashboard", label: "PRO Resumos", icon: BookOpen, exact: true },
 ];

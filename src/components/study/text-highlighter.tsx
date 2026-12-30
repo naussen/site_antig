@@ -8,12 +8,13 @@ import {
   type PointerEvent as ReactPointerEvent,
   type ReactNode,
 } from "react";
-import { AlertCircle, Check, Eraser, Highlighter, Loader2, Trash2, X } from "lucide-react";
+import { AlertCircle, ArrowUpRight, Check, Eraser, Highlighter, Loader2, Search, Trash2, X } from "lucide-react";
 import {
   TEXT_HIGHLIGHT_COLORS,
   useTextHighlights,
   type HighlightSectionReference,
   type NewTextHighlight,
+  type PersonalTextHighlight,
 } from "@/hooks/use-text-highlights";
 import type { TextHighlightColor } from "@/types/database";
 import { findAnchoredOffsets } from "@/lib/text-highlight-anchors.mjs";
@@ -78,7 +79,6 @@ const COLOR_CLASSES: Record<TextHighlightColor, string> = {
 
 const MAX_HIGHLIGHT_LENGTH = 10000;
 const ANCHOR_CONTEXT_LENGTH = 64;
-const MAX_VISIBLE_HIGHLIGHTS = 20;
 const HIGHLIGHT_EXCERPT_LENGTH = 80;
 const CONTEXTUAL_DELETE_SIZE = 32;
 const CONTEXTUAL_DELETE_GAP = 6;
@@ -91,6 +91,16 @@ function getHighlightExcerpt(text: string) {
   return normalized.length > HIGHLIGHT_EXCERPT_LENGTH
     ? `${normalized.slice(0, HIGHLIGHT_EXCERPT_LENGTH - 1)}…`
     : normalized;
+}
+
+function filterReadingHighlights(highlights: PersonalTextHighlight[], search: string, color: TextHighlightColor | "all") {
+  const normalize = (text: string) => text.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase("pt-BR");
+  const query = normalize(search.trim());
+  return highlights.filter((highlight) => (
+    !highlight.id.startsWith("pending-")
+    && (color === "all" || highlight.color === color)
+    && (!query || normalize(highlight.selected_text).includes(query))
+  )).reverse();
 }
 
 function createRangeFromOffsets(root: HTMLElement, start: number, end: number) {
@@ -148,6 +158,8 @@ export function TextHighlighter({
   children,
 }: TextHighlighterProps) {
   const rootRef = useRef<HTMLDivElement>(null);
+  const dialogRef = useRef<HTMLDialogElement>(null);
+  const selectionBeforeDialogRef = useRef<Range | null>(null);
   const savedStatusTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const contextualHideTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const renderedHighlightRangesRef = useRef<RenderedHighlightRange[]>([]);
@@ -156,6 +168,8 @@ export function TextHighlighter({
   const [localError, setLocalError] = useState<string | null>(null);
   const [contextualDelete, setContextualDelete] = useState<ContextualDeleteControl | null>(null);
   const [pendingHighlight, setPendingHighlight] = useState<PendingHighlightControl | null>(null);
+  const [highlightSearch, setHighlightSearch] = useState("");
+  const [colorFilter, setColorFilter] = useState<TextHighlightColor | "all">("all");
   const {
     highlights,
     highlightsBySection,
@@ -167,10 +181,37 @@ export function TextHighlighter({
     updateHighlightColor,
   } = useTextHighlights(userId, sections);
 
-  const visibleHighlights = [...highlights]
-    .filter((highlight) => !highlight.id.startsWith("pending-"))
-    .reverse()
-    .slice(0, MAX_VISIBLE_HIGHLIGHTS);
+  const visibleHighlights = filterReadingHighlights(highlights, highlightSearch, colorFilter);
+  const savedHighlightsCount = highlights.filter((highlight) => !highlight.id.startsWith("pending-")).length;
+
+  const closePanel = useCallback(() => {
+    dialogRef.current?.close();
+    onPanelOpenChange(false);
+  }, [onPanelOpenChange]);
+
+  const restoreReadingSelection = useCallback(() => {
+    const range = selectionBeforeDialogRef.current;
+    selectionBeforeDialogRef.current = null;
+    if (!range || !rootRef.current?.contains(range.commonAncestorContainer)) return;
+    const selection = window.getSelection();
+    selection?.removeAllRanges();
+    selection?.addRange(range);
+  }, []);
+
+  useEffect(() => {
+    const dialog = dialogRef.current;
+    if (!dialog) return;
+    if (panelOpen && !dialog.open) {
+      const selection = window.getSelection();
+      selectionBeforeDialogRef.current = selection?.rangeCount === 1
+        && rootRef.current?.contains(selection.getRangeAt(0).commonAncestorContainer)
+        ? selection.getRangeAt(0).cloneRange()
+        : null;
+      dialog.showModal();
+    } else if (!panelOpen && dialog.open) {
+      dialog.close();
+    }
+  }, [panelOpen]);
 
   const setTransientSavedStatus = useCallback((success: boolean) => {
     if (savedStatusTimerRef.current) clearTimeout(savedStatusTimerRef.current);
@@ -184,12 +225,13 @@ export function TextHighlighter({
   }, []);
 
   useEffect(() => {
-    const hideContextualControls = () => {
+    const hideContextualControls = (event: Event) => {
+      if (event.target instanceof Node && dialogRef.current?.contains(event.target)) return;
       setContextualDelete(null);
       setPendingHighlight(null);
     };
     const handleEscape = (event: KeyboardEvent) => {
-      if (event.key === "Escape") hideContextualControls();
+      if (event.key === "Escape" && !dialogRef.current?.open) hideContextualControls(event);
     };
     window.addEventListener("keydown", handleEscape);
     window.addEventListener("resize", hideContextualControls);
@@ -473,6 +515,42 @@ export function TextHighlighter({
     setTransientSavedStatus(success);
   }, [removeHighlights, setTransientSavedStatus]);
 
+  const goToHighlight = useCallback((highlight: PersonalTextHighlight) => {
+    const section = Array.from(rootRef.current?.querySelectorAll<HTMLElement>("[data-highlight-section-id]") ?? [])
+      .find((element) => element.dataset.highlightSectionId === highlight.section_id
+        || element.dataset.highlightContentUnitId === highlight.content_unit_id);
+    const markdownRoot = section?.querySelector<HTMLElement>(".markdown-content");
+    const offsets = markdownRoot ? findAnchoredOffsets(markdownRoot.textContent ?? "", highlight) : null;
+    const range = markdownRoot && offsets ? createRangeFromOffsets(markdownRoot, offsets.start, offsets.end) : null;
+    if (!range || !markdownRoot || !offsets) {
+      setLocalError("Este trecho não foi localizado no conteúdo atual. Revise o realce antes de removê-lo ou alterar sua cor.");
+      return;
+    }
+    selectionBeforeDialogRef.current = null;
+    closePanel();
+    requestAnimationFrame(() => {
+      // Fechar o diálogo pode recriar os nós de texto e colapsar o intervalo anterior.
+      const currentRange = createRangeFromOffsets(markdownRoot, offsets.start, offsets.end);
+      if (!currentRange) return;
+      const target = currentRange.startContainer.parentElement ?? markdownRoot;
+      const hadTabindex = target.hasAttribute("tabindex");
+      if (!hadTabindex) {
+        target.setAttribute("tabindex", "-1");
+        target.addEventListener("blur", () => target.removeAttribute("tabindex"), { once: true });
+      }
+      target.focus({ preventScroll: true });
+      const rect = currentRange.getBoundingClientRect();
+      const reader = markdownRoot.closest("main");
+      const scroller = reader && reader.scrollHeight > reader.clientHeight ? reader : null;
+      const origin = scroller?.getBoundingClientRect().top ?? 0;
+      const height = scroller?.clientHeight ?? window.innerHeight;
+      (scroller ?? window).scrollBy({
+        top: rect.top - origin - height / 3,
+        behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth",
+      });
+    });
+  }, [closePanel]);
+
   return (
     <div
       ref={rootRef}
@@ -525,18 +603,27 @@ export function TextHighlighter({
         </button>
       )}
 
-      {panelOpen && (
-        <div className="fixed bottom-5 right-5 z-50 flex flex-col items-end gap-2 sm:bottom-7 sm:right-7">
-          <section
-            data-highlight-ui
-            className="w-[min(90vw,310px)] rounded-2xl border border-[var(--border)] bg-[var(--bg-card)] p-4 shadow-xl"
-            aria-label="Ferramenta marca-texto"
-          >
-            <div className="mb-3 flex items-start justify-between gap-3">
+      <dialog
+        ref={dialogRef}
+        data-highlight-ui
+        aria-labelledby="reading-highlights-title"
+        aria-describedby="reading-highlights-description"
+        onCancel={(event) => { event.preventDefault(); closePanel(); }}
+        onClose={() => { restoreReadingSelection(); onPanelOpenChange(false); }}
+        onClick={(event) => {
+          if (event.target !== event.currentTarget) return;
+          const bounds = event.currentTarget.getBoundingClientRect();
+          if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) closePanel();
+        }}
+        className="fixed inset-0 m-auto max-h-[88dvh] w-[calc(100%_-_1.5rem)] max-w-2xl overflow-y-auto overscroll-contain rounded-3xl border border-[var(--border)] bg-[var(--bg-card)] p-0 text-[var(--text-primary)] shadow-[var(--shadow-lg)] backdrop:bg-[var(--text-primary)]/35 backdrop:backdrop-blur-sm"
+      >
+          <div className="p-5 sm:p-7">
+            <div className="mb-5 flex items-start justify-between gap-3">
               <div>
-                <p className="text-sm font-bold text-[var(--text-primary)]">Marca-texto</p>
-                <p className="mt-0.5 text-xs leading-relaxed text-[var(--text-muted)]">
-                  Escolha uma cor, selecione o texto e confirme em Inserir realce.
+                <p className="mb-1 flex items-center gap-2 text-xs font-semibold text-[var(--accent)]"><Highlighter size={15} aria-hidden="true" /> Durante a leitura</p>
+                <h2 id="reading-highlights-title" className="text-xl font-bold tracking-tight">Seus realces</h2>
+                <p id="reading-highlights-description" className="mt-2 max-w-lg text-sm leading-6 text-[var(--text-muted)]">
+                  Encontre um trecho ou escolha uma ferramenta para continuar marcando o texto.
                 </p>
                 {highlightsNeedingReview.length > 0 && (
                   <p className="mt-2 flex items-center gap-1 text-xs text-[var(--callout-warning-text)]">
@@ -549,21 +636,24 @@ export function TextHighlighter({
               </div>
               <button
                 type="button"
-                onClick={() => onPanelOpenChange(false)}
-                className="grid h-8 w-8 shrink-0 place-items-center rounded-lg text-[var(--text-muted)] hover:bg-[var(--accent-soft)]"
+                onClick={closePanel}
+                autoFocus
+                className="grid h-11 w-11 shrink-0 place-items-center rounded-xl text-[var(--text-muted)] hover:bg-[var(--accent-soft)] focus-visible:outline-2 focus-visible:outline-[var(--accent)]"
                 aria-label="Fechar marca-texto"
               >
                 <X size={17} />
               </button>
             </div>
 
-            <div className="grid grid-cols-5 gap-2" aria-label="Cores do marca-texto">
+            <div className="border-y border-[var(--border)] py-4">
+            <h3 className="mb-3 text-sm font-semibold">Marca-texto</h3>
+            <div className="grid grid-cols-5 gap-2 sm:grid-cols-10" aria-label="Cores do marca-texto">
               {TEXT_HIGHLIGHT_COLORS.map((color) => (
                 <button
                   key={color}
                   type="button"
-                  onClick={() => handleColorToolSelect(color)}
-                  className={`grid h-9 place-items-center rounded-lg border-2 transition-transform hover:scale-105 ${COLOR_CLASSES[color]} ${
+                  onClick={() => { handleColorToolSelect(color); closePanel(); }}
+                  className={`grid h-11 place-items-center rounded-xl border-2 transition-transform hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent)] ${COLOR_CLASSES[color]} ${
                     activeTool === color ? "border-[var(--text-primary)]" : "border-transparent"
                   }`}
                   aria-label={`Usar marca-texto ${COLOR_LABELS[color]}`}
@@ -577,8 +667,8 @@ export function TextHighlighter({
 
             <button
               type="button"
-              onClick={handleEraserSelect}
-              className={`mt-3 flex w-full items-center justify-center gap-2 rounded-xl border px-3 py-2 text-xs font-semibold transition-colors ${
+              onClick={() => { handleEraserSelect(); closePanel(); }}
+              className={`mt-3 flex min-h-11 w-full items-center justify-center gap-2 rounded-xl border px-3 py-2 text-xs font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent)] ${
                 activeTool === "eraser"
                   ? "border-[var(--accent)] bg-[var(--accent-soft)] text-[var(--accent)]"
                   : "border-[var(--border)] text-[var(--text-secondary)] hover:border-[var(--accent)]"
@@ -588,32 +678,41 @@ export function TextHighlighter({
               <Eraser size={15} />
               Remover realce do trecho selecionado
             </button>
+            <p className="mt-2 text-xs leading-5 text-[var(--text-muted)]">Ao escolher uma cor, volte ao texto, selecione o trecho e confirme em Inserir realce.</p>
+            </div>
 
-            {visibleHighlights.length > 0 && (
-              <div className="mt-4 border-t border-[var(--border)] pt-3">
-                <div className="mb-2 flex items-center justify-between gap-2">
-                  <p className="text-xs font-bold text-[var(--text-primary)]">
-                    Seus realces ({highlights.length})
-                  </p>
-                  {highlights.length > MAX_VISIBLE_HIGHLIGHTS && (
-                    <span className="text-[11px] text-[var(--text-muted)]">
-                      {MAX_VISIBLE_HIGHLIGHTS} mais recentes
-                    </span>
-                  )}
+              <section className="mt-5" aria-labelledby="reading-highlights-list-title">
+                <div className="mb-3 flex items-center justify-between gap-2">
+                  <h3 id="reading-highlights-list-title" className="text-sm font-bold">Trechos salvos</h3>
+                  <span className="text-xs text-[var(--text-muted)]" role="status">{visibleHighlights.length} de {savedHighlightsCount}</span>
                 </div>
-                <ul className="max-h-52 space-y-2 overflow-y-auto pr-1" aria-label="Gerenciar realces">
+                <div className="mb-3 flex flex-col gap-2 sm:flex-row">
+                  <label className="flex min-h-11 min-w-0 flex-1 items-center gap-2 rounded-xl border border-[var(--border)] bg-[var(--bg-secondary)] px-3 focus-within:border-[var(--accent)]">
+                    <Search size={16} className="shrink-0 text-[var(--text-muted)]" aria-hidden="true" />
+                    <span className="sr-only">Buscar nos seus realces</span>
+                    <input type="search" value={highlightSearch} onChange={(event) => setHighlightSearch(event.target.value)} placeholder="Buscar um trecho..." className="min-w-0 w-full bg-transparent py-2 text-sm text-[var(--text-primary)] outline-none" />
+                  </label>
+                  <label className="sr-only" htmlFor="reading-highlight-color-filter">Filtrar realces por cor</label>
+                  <select id="reading-highlight-color-filter" value={colorFilter} onChange={(event) => setColorFilter(event.target.value as TextHighlightColor | "all")} className="min-h-11 rounded-xl border border-[var(--border)] bg-[var(--bg-secondary)] px-3 text-sm text-[var(--text-primary)] focus-visible:outline-2 focus-visible:outline-[var(--accent)]">
+                    <option value="all">Todas as cores</option>
+                    {TEXT_HIGHLIGHT_COLORS.map((color) => <option key={color} value={color}>{COLOR_LABELS[color]}</option>)}
+                  </select>
+                </div>
+                {!loading && visibleHighlights.length === 0 && <p className="py-6 text-center text-sm leading-6 text-[var(--text-muted)]">{savedHighlightsCount ? "Nenhum realce corresponde à busca ou à cor escolhida." : "Você ainda não salvou realces neste conteúdo."}</p>}
+                <ul className="max-h-[35dvh] space-y-0 divide-y divide-[var(--border)] overflow-y-auto overscroll-contain" aria-label="Gerenciar realces">
                   {visibleHighlights.map((highlight) => (
                     <li
                       key={highlight.id}
-                      className="flex items-center gap-2 rounded-xl border border-[var(--border)] bg-[var(--bg-secondary)] p-2"
+                      className="flex flex-wrap items-center gap-2 py-3"
                     >
                       <span
                         className={`h-8 w-2 shrink-0 rounded-full ${COLOR_CLASSES[highlight.color]}`}
                         aria-hidden="true"
                       />
-                      <span className="min-w-0 flex-1 truncate text-xs text-[var(--text-secondary)]" title={getHighlightExcerpt(highlight.selected_text)}>
-                        {getHighlightExcerpt(highlight.selected_text)}
-                      </span>
+                      <button type="button" onClick={() => goToHighlight(highlight)} disabled={saveStatus === "saving"} aria-label={`Ir ao trecho: ${getHighlightExcerpt(highlight.selected_text)}`} className="group flex min-h-11 min-w-0 basis-[calc(100%_-_1rem)] items-start gap-2 rounded-lg py-1 text-left text-sm leading-6 text-[var(--text-secondary)] hover:text-[var(--accent)] focus-visible:outline-2 focus-visible:outline-[var(--accent)] disabled:opacity-60 sm:basis-0 sm:flex-1">
+                        <span className="min-w-0 flex-1 break-words [overflow-wrap:anywhere]">{getHighlightExcerpt(highlight.selected_text)}</span>
+                        <ArrowUpRight size={16} className="mt-1 shrink-0 text-[var(--text-muted)] group-hover:text-[var(--accent)]" aria-hidden="true" />
+                      </button>
                       <label className="sr-only" htmlFor={`highlight-color-${highlight.id}`}>
                         Cor do realce {getHighlightExcerpt(highlight.selected_text)}
                       </label>
@@ -625,7 +724,7 @@ export function TextHighlighter({
                           event.target.value as TextHighlightColor,
                         )}
                         disabled={saveStatus === "saving"}
-                        className="h-8 max-w-24 rounded-lg border border-[var(--border)] bg-[var(--bg-card)] px-1 text-xs text-[var(--text-primary)] disabled:opacity-60"
+                        className="min-h-11 max-w-28 rounded-xl border border-[var(--border)] bg-[var(--bg-secondary)] px-2 text-xs text-[var(--text-primary)] focus-visible:outline-2 focus-visible:outline-[var(--accent)] disabled:opacity-60"
                         aria-label={`Alterar cor do realce: ${getHighlightExcerpt(highlight.selected_text)}`}
                       >
                         {TEXT_HIGHLIGHT_COLORS.map((color) => (
@@ -636,7 +735,7 @@ export function TextHighlighter({
                         type="button"
                         onClick={() => void handleRemoveHighlight(highlight.id)}
                         disabled={saveStatus === "saving"}
-                        className="grid h-8 w-8 shrink-0 place-items-center rounded-lg text-[var(--text-muted)] transition-colors hover:bg-[var(--callout-warning-bg)] hover:text-[var(--callout-warning-text)] disabled:opacity-60"
+                        className="grid h-11 w-11 shrink-0 place-items-center rounded-xl text-[var(--text-muted)] transition-colors hover:bg-[var(--callout-warning-bg)] hover:text-[var(--callout-warning-text)] focus-visible:outline-2 focus-visible:outline-[var(--accent)] disabled:opacity-60"
                         aria-label={`Excluir realce: ${getHighlightExcerpt(highlight.selected_text)}`}
                         title="Excluir realce"
                       >
@@ -645,8 +744,7 @@ export function TextHighlighter({
                     </li>
                   ))}
                 </ul>
-              </div>
-            )}
+              </section>
 
             <div className="mt-3 min-h-5" aria-live="polite">
               {(loading || saveStatus === "saving") && (
@@ -667,9 +765,9 @@ export function TextHighlighter({
                 </p>
               )}
             </div>
-          </section>
-        </div>
-      )}
+            <button type="button" onClick={closePanel} className="mt-3 flex min-h-11 w-full items-center justify-center rounded-xl bg-[var(--accent-soft)] px-4 text-sm font-semibold text-[var(--accent)] focus-visible:outline-2 focus-visible:outline-[var(--accent)]">Continuar leitura</button>
+          </div>
+      </dialog>
     </div>
   );
 }

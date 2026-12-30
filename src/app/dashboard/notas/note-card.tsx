@@ -162,6 +162,8 @@ export function NoteCard({ note, userId }: NoteCardProps) {
 
   return (
     <article
+      data-note-dirty={isEditing && draft !== content}
+      data-note-busy={isBusy}
       className="p-5 rounded-xl transition-all"
       style={{
         background: "var(--bg-card)",
@@ -193,7 +195,7 @@ export function NoteCard({ note, userId }: NoteCardProps) {
             type="button"
             onClick={() => startEditing("expanded")}
             disabled={isBusy || isEditing}
-            className="inline-flex min-h-11 items-center gap-1.5 rounded-xl border px-3 py-2 text-xs font-semibold transition-opacity hover:opacity-75 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent)] disabled:cursor-not-allowed disabled:opacity-50 cursor-pointer"
+            className="group-open/collection:hidden inline-flex min-h-11 items-center gap-1.5 rounded-xl border px-3 py-2 text-xs font-semibold transition-opacity hover:opacity-75 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent)] disabled:cursor-not-allowed disabled:opacity-50 cursor-pointer"
             style={{ borderColor: "var(--border)", color: "var(--accent)" }}
             title="Abrir a nota em tamanho maior"
           >

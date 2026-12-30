@@ -1,6 +1,20 @@
+## 2026-12-30 — Notas e realces
+- Janelas de notas e realces no painel, com acesso direto às páginas preservado.
+- Na leitura, fechar notas mantém o rascunho na seção. Os realces permitem pesquisar por trecho, filtrar por cor e retornar ao texto.
+
 ## 2026-12-29 — Publicação de questões sem comentários e expansão de +1.704 questões oficiais
 - Migration 057 ajusta `private.validate_published_question` e `public.get_question_answer` (`LEFT JOIN public.question_explanations`) para permitir publicar questões válidas (1 disciplina primária ativa, opções válidas e gabarito definitivo obrigatório — zero anuladas) com `explanation_markdown = null`, preservando `public.question_explanations` intacta para preenchimento futuro.
 - Pipeline determinístico 100% local (custo zero, trava hard kill-switch contra Vertex AI) adicionou, auditou (`order=id.asc`) e publicou 1.704 novas questões oficiais inéditas (Cebraspe e FGV, áreas Fiscal, Controle, Judiciária e Policial), elevando o acervo publicado no site de 1.025 para 2.729 questões.
+
+## 2026-12-29 — Painel do aluno e revisão
+- Disciplinas em janela com busca, atalhos de conta e assinatura, estatísticas, notas, realces, erros e questões marcadas com REVISAR! por disciplina.
+- Prova semanal com diagnóstico e plano por assunto. Respostas e marcações na conta, retomada e plano no navegador por conta, caderno e semana.
+
+## 2026-12-29 — Preferências de módulos
+- Filtros e provas anteriores no PRO Questões, escolha de abertura por conta e configuração de até cinco leis em destaque além da Constituição. Remoção do botão Início no menu autenticado.
+
+## 2026-12-29 — Degustação do acervo
+- Capa com leitura e prática do PRO Resumos. Três seções públicas e sete flashcards na amostra, sem acesso direto ao banco.
 
 ## 2026-12-29 — Reenvio de resposta em Questões
 - Ao repetir a mesma resposta depois de uma falha de conexão, o cartão aberto reutiliza a tentativa. Trocar de alternativa cria outra tentativa.

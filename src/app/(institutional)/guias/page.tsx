@@ -18,6 +18,9 @@ export default function GuidesPage() {
       <h1 className="mt-3 max-w-3xl text-4xl font-black tracking-tight">Guias de estudo para concursos</h1>
       <p className="mt-5 max-w-3xl text-lg leading-8 text-[var(--text-secondary)]">Escolha entre {guides.length} resumos gratuitos. Cada um traz um exemplo e duas questões comentadas para resolver sem cadastro.</p>
 
+      <Link href="/amostra" className="mt-3 inline-flex min-h-11 items-center font-semibold underline underline-offset-4">
+        Experimentar três seções e sete flashcards do PRO Resumos
+      </Link>
       <section className="mt-8" aria-labelledby="resumos">
         <h2 id="resumos" className="font-serif text-3xl">Resumos por disciplina</h2>
         <div className="mt-6 grid gap-8 lg:grid-cols-3">
@@ -52,7 +55,7 @@ export default function GuidesPage() {
             </li>
           ))}
         </ol>
-        <Link href="/amostra" className="mt-4 inline-flex min-h-11 items-center font-bold underline underline-offset-4">Praticar com o resumo e a questão de soberania popular</Link>
+        <Link href="/amostra#soberania" className="mt-4 inline-flex min-h-11 items-center font-bold underline underline-offset-4">Revisar soberania popular e responder à questão</Link>
       </section>
 
       <section id="caderno-de-erros" className="mt-10 max-w-3xl scroll-mt-6 space-y-4 leading-7">

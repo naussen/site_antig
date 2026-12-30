@@ -130,10 +130,27 @@ test("copia o link direto da questão sem filtros adicionais", async ({ page, co
   await context.grantPermissions(["clipboard-read", "clipboard-write"]);
   await page.goto("landing/questions-visual-regression?ano=2021&modo=5", { waitUntil: "networkidle" });
   await page.getByRole("button", { name: "Copiar link da questão" }).click();
-  await expect(page.getByRole("status")).toHaveText("Link copiado");
+  await expect(page.getByRole("status").filter({ hasText: "Link copiado" })).toHaveText("Link copiado");
   const link = await page.evaluate(() => navigator.clipboard.readText());
   expect(new URL(link).pathname).toBe("/resumos/dashboard/questoes");
   expect(new URL(link).search).toBe("?id=visual%3Aplanilhas%3A084");
+});
+
+test("REVISAR! confirma a marcação e a retirada sem interferir no link", async ({ page }) => {
+  await page.route("**/rest/v1/rpc/set_question_preference", async (route) => {
+    const { p_marked_for_review } = route.request().postDataJSON();
+    await route.fulfill({ json: { marked_for_review: p_marked_for_review } });
+  });
+  await page.goto("landing/questions-visual-regression", { waitUntil: "networkidle" });
+  const button = page.getByRole("button", { name: /REVISAR!/ });
+  const feedback = page.getByRole("status").filter({ hasText: "Questão" });
+  await expect(button).toHaveAttribute("aria-pressed", "false");
+  await button.click();
+  await expect(button).toHaveAttribute("aria-pressed", "true");
+  await expect(feedback).toHaveText("Questão marcada para revisão.");
+  await button.click();
+  await expect(button).toHaveAttribute("aria-pressed", "false");
+  await expect(feedback).toHaveText("Questão removida da revisão.");
 });
 
 test("revisão do dia abre fila de cinco e permite deixar para depois", async ({ page }) => {
