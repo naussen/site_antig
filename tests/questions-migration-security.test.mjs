@@ -214,3 +214,63 @@ test("tipos TypeScript acompanham o schema do módulo", () => {
     );
   }
 });
+
+test("migration 057 permite publicar sem explicação preservando gabarito, disciplina ativa e LEFT JOIN", async () => {
+  const migration057 = await readFile(
+    new URL("../supabase/migrations/057_allow_published_questions_without_explanation.sql", import.meta.url),
+    "utf8",
+  );
+
+  assert.match(
+    migration057,
+    /CREATE OR REPLACE FUNCTION private\.validate_published_question\(p_question_id UUID\)[\s\S]*?SET search_path = ''/u,
+  );
+  assert.match(
+    migration057,
+    /published question must have exactly one primary discipline/u,
+  );
+  assert.match(
+    migration057,
+    /published question primary discipline must be active/u,
+  );
+  assert.match(
+    migration057,
+    /published question has an invalid option count/u,
+  );
+  assert.match(
+    migration057,
+    /published question must have an answer key/u,
+  );
+  assert.doesNotMatch(
+    migration057,
+    /published question must have a published explanation/u,
+  );
+  assert.match(
+    migration057,
+    /REVOKE ALL ON FUNCTION private\.validate_published_question\(UUID\) FROM PUBLIC, anon, authenticated;/u,
+  );
+  assert.match(
+    migration057,
+    /GRANT EXECUTE ON FUNCTION private\.validate_published_question\(UUID\) TO service_role;/u,
+  );
+  assert.match(
+    migration057,
+    /CREATE OR REPLACE FUNCTION public\.get_question_answer\(p_question_id UUID\)[\s\S]*?SECURITY DEFINER[\s\S]*?SET search_path = ''/u,
+  );
+  assert.match(
+    migration057,
+    /auth\.uid\(\) IS NULL OR NOT private\.has_active_content_access\(\)/u,
+  );
+  assert.match(
+    migration057,
+    /LEFT JOIN public\.question_explanations AS explanation\s+ON explanation\.question_id = question\.id AND explanation\.status = 'published'/u,
+  );
+  assert.match(
+    migration057,
+    /REVOKE ALL ON FUNCTION public\.get_question_answer\(UUID\) FROM PUBLIC, anon, authenticated;/u,
+  );
+  assert.match(
+    migration057,
+    /GRANT EXECUTE ON FUNCTION public\.get_question_answer\(UUID\) TO authenticated;/u,
+  );
+});

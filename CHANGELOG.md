@@ -1,3 +1,7 @@
+## 2026-12-29 — Publicação de questões sem comentários e expansão de +1.704 questões oficiais
+- Migration 057 ajusta `private.validate_published_question` e `public.get_question_answer` (`LEFT JOIN public.question_explanations`) para permitir publicar questões válidas (1 disciplina primária ativa, opções válidas e gabarito definitivo obrigatório — zero anuladas) com `explanation_markdown = null`, preservando `public.question_explanations` intacta para preenchimento futuro.
+- Pipeline determinístico 100% local (custo zero, trava hard kill-switch contra Vertex AI) adicionou, auditou (`order=id.asc`) e publicou 1.704 novas questões oficiais inéditas (Cebraspe e FGV, áreas Fiscal, Controle, Judiciária e Policial), elevando o acervo publicado no site de 1.025 para 2.729 questões.
+
 ## 2026-12-29 — Reenvio de resposta em Questões
 - Ao repetir a mesma resposta depois de uma falha de conexão, o cartão aberto reutiliza a tentativa. Trocar de alternativa cria outra tentativa.
 
