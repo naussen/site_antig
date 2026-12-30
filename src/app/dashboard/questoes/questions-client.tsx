@@ -14,6 +14,7 @@ import type {
 } from "@/types/database";
 import { ExamsBrowser } from "./exams-browser";
 import type { ExamCatalogPage } from "./exams-catalog.mjs";
+import { WeeklyExamHighlight } from "@/components/dashboard/weekly-exam-highlight";
 import { QuestionCard } from "./question-card";
 
 interface QuestionsClientProps {
@@ -145,6 +146,22 @@ export function QuestionsClient({
     window.addEventListener("popstate", restorePage);
     return () => window.removeEventListener("popstate", restorePage);
   }, []);
+
+  function syncReviewMark(id: string, marked: boolean) {
+    // Atualiza também as páginas que podem ser restauradas sem nova consulta.
+    const update = (current: QuestionListResult) => ({
+      ...current,
+      items: current.items.map(item => item.id === id
+        ? { ...item, preference: { hidden: item.preference?.hidden ?? false, marked_for_review: marked } }
+        : item),
+    });
+    const pages = (items: PageSnapshot[]) => items.map(page => ({ ...page, result: update(page.result) }));
+    setResult(update);
+    setHistory(pages);
+    for (const [url, saved] of browserPages.current) {
+      browserPages.current.set(url, { ...saved, result: update(saved.result), pages: pages(saved.pages) });
+    }
+  }
 
   function recordPage(filters: QuestionFilters, pageSize: 1 | 5, start: number) {
     const url = filtersUrl(filters, pageSize, start);
@@ -393,6 +410,7 @@ export function QuestionsClient({
           </div>
         </header>
 
+        {!hasStarted && <WeeklyExamHighlight />}
         <nav aria-label="Início do PRO Questões" className="mt-4 flex flex-wrap gap-2">
           {([['filtros', 'Filtros'], ['provas', 'Provas anteriores']] as const).map(([view, label]) => (
             <Link key={view} href={`/dashboard/questoes?inicio=${view}`} aria-current={(initialView === "provas" ? "provas" : "filtros") === view ? "page" : undefined}
@@ -400,6 +418,12 @@ export function QuestionsClient({
               {label}
             </Link>
           ))}
+          <Link href="/dashboard/questoes/revisar" prefetch={false}
+            className="inline-flex min-h-11 items-center rounded-xl border border-[var(--border)] bg-[var(--bg-card)] px-4 py-2 text-sm font-bold text-[var(--accent)] hover:underline">
+            REVISAR! por disciplina
+          </Link>
+          {hasStarted && <Link href="/dashboard/questoes/prova-semanal" prefetch={false}
+            className="inline-flex min-h-11 items-center px-3 text-sm font-semibold text-[var(--accent)] underline">Prova semanal</Link>}
         </nav>
 
         {initialView === "provas" ? <ExamsBrowser initialResult={initialExams ?? { items: [], next_cursor: null, total_count: 0 }} initialError={initialError} /> : <>
@@ -650,6 +674,7 @@ export function QuestionsClient({
                 question={question}
                 position={pageStart + index + 1}
                 onAnswered={() => void refreshStats()}
+                onReviewChange={marked => syncReviewMark(question.id, marked)}
                 onHidden={refreshAfterHide}
                 onBusyChange={(isBusy) => setCardOperations((count) => Math.max(0, count + (isBusy ? 1 : -1)))}
               />
