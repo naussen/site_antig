@@ -1,3 +1,7 @@
+## 2026-12-29 — Painel do aluno e revisão
+- Disciplinas em janela com busca, atalhos de conta e assinatura, estatísticas, notas, realces, erros e questões marcadas com REVISAR! por disciplina.
+- Prova semanal com diagnóstico e plano por assunto. Respostas e marcações na conta, retomada e plano no navegador por conta, caderno e semana.
+
 ## 2026-12-29 — Preferências de módulos
 - Filtros e provas anteriores no PRO Questões, escolha de abertura por conta e configuração de até cinco leis em destaque além da Constituição. Remoção do botão Início no menu autenticado.
 
