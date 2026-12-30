@@ -156,11 +156,12 @@ export default async function NotesPage() {
 
   return (
     <main
-      className="min-h-screen px-4 py-6 sm:px-6 md:px-10 md:py-10"
+      className="min-h-screen px-4 py-6 sm:px-6 md:px-10 md:py-10 group-open/collection:min-h-0 group-open/collection:p-4"
       style={{ background: "var(--bg-primary)" }}
     >
       {/* Header global já renderizado pelo layout.tsx */}
       <section className="mx-auto max-w-5xl">
+        <div className="group-open/collection:hidden">
         <DashboardPageHero
           icon={StickyNote}
           eyebrow="Área do aluno"
@@ -173,8 +174,9 @@ export default async function NotesPage() {
             </p>
           )}
         </DashboardPageHero>
+        </div>
 
-        <div className="mt-8">
+        <div className="mt-8 group-open/collection:mt-0">
           {personalDataError ? (
           <div
             role="alert"
@@ -244,7 +246,7 @@ export default async function NotesPage() {
                 
                 <div className="grid grid-cols-1 gap-8">
                   {Object.keys(grouped[discipline]).sort().map((topicTitle) => (
-                    <div key={topicTitle} className="space-y-4 ml-2 sm:ml-6 border-l-2 pl-4" style={{ borderColor: "var(--accent-soft)" }}>
+                    <div key={topicTitle} className="space-y-4 ml-2 sm:ml-6 border-l-2 pl-4 group-open/collection:ml-0 group-open/collection:border-0 group-open/collection:pl-0" style={{ borderColor: "var(--accent-soft)" }}>
                       <h3 className="text-lg font-semibold flex items-center gap-2" style={{ color: "var(--text-primary)" }}>
                         <span className="w-2 h-2 rounded-full" style={{ background: "var(--accent)" }}></span>
                         <Link
@@ -257,7 +259,7 @@ export default async function NotesPage() {
                         </Link>
                       </h3>
                       
-                      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                      <div className="grid grid-cols-1 md:grid-cols-2 gap-4 group-open/collection:grid-cols-1">
                         {grouped[discipline][topicTitle].map((note) => (
                           <NoteCard
                             key={note.id}

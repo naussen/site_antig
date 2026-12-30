@@ -16,8 +16,10 @@ export const metadata: Metadata = {
 
 export default async function DashboardLayout({
   children,
+  collection,
 }: {
   children: React.ReactNode;
+  collection: React.ReactNode;
 }) {
   const supabase = await createClient();
   // getUser valida o token contra o servidor — mais seguro que getSession (local-only)
@@ -56,6 +58,7 @@ export default async function DashboardLayout({
 
       <div className="flex min-h-screen min-w-0 flex-1 flex-col">
         <div className="min-w-0 flex-1">{children}</div>
+        {collection}
         <footer className="border-t border-[var(--border)] bg-[var(--bg-card)] px-5 py-5 sm:px-8">
           <div className="mx-auto flex max-w-7xl flex-col gap-3 text-xs text-[var(--text-muted)] sm:flex-row sm:items-center sm:justify-between">
             <p>© 2026 PRO Concursos</p>

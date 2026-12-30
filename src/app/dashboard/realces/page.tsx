@@ -31,13 +31,15 @@ export default async function HighlightsPage({ searchParams }: {
   const index = new Map(((sections.data ?? []) as Section[]).map(section => [section.content_unit_id, section]));
   return (
     <main className="mx-auto max-w-4xl px-4 py-8 sm:px-8">
+      <div className="group-open/collection:hidden">
       <DashboardBackLink />
       <DashboardPageHero icon={Highlighter} eyebrow="PRO Resumos" title="Meus realces"
         description="Releia os trechos que destacou, dos mais recentes aos mais antigos." />
+      </div>
       {error ? <p role="alert" className="mt-6">Não foi possível carregar seus realces. Tente novamente.</p> :
         !rows.length && <p className="mt-6">{page === 1 ? "Selecione um trecho em um resumo e escolha uma cor para encontrá-lo aqui." : "Não há mais realces nesta página."}</p>}
       {sections.error && <p role="alert" className="mt-4">Os links para os resumos estão temporariamente indisponíveis.</p>}
-      <ol className="mt-6 space-y-4">
+      <ol className="mt-6 space-y-4 group-open/collection:mt-0">
         {rows.map(row => {
           const section = index.get(row.content_unit_id);
           return (
@@ -59,8 +61,8 @@ export default async function HighlightsPage({ searchParams }: {
         })}
       </ol>
       <nav aria-label="Páginas de realces" className="mt-6 flex justify-between gap-4">
-        {page > 1 && <Link href={`/dashboard/realces?pagina=${page - 1}`} className="py-3 underline">Anterior</Link>}
-        {highlights.length > PAGE_SIZE && <Link href={`/dashboard/realces?pagina=${page + 1}`} className="ml-auto py-3 underline">Próxima</Link>}
+        {page > 1 && <Link replace href={`/dashboard/realces?pagina=${page - 1}`} className="py-3 underline">Anterior</Link>}
+        {highlights.length > PAGE_SIZE && <Link replace href={`/dashboard/realces?pagina=${page + 1}`} className="ml-auto py-3 underline">Próxima</Link>}
       </nav>
     </main>
   );

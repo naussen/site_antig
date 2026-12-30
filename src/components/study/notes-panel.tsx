@@ -9,7 +9,7 @@ import {
   Calendar,
   Save,
   Image as ImageIcon,
-  ChevronsRight,
+  X,
 } from "lucide-react";
 import { useNotes, type NoteSectionReference, type PersonalNote } from "@/hooks/use-notes";
 import { MarkdownViewer } from "@/components/study/markdown-viewer";
@@ -168,45 +168,37 @@ export function NotesPanel({
 
   return (
     <div
-      className="flex flex-col h-full w-full"
-      style={{ background: "var(--bg-sidebar)" }}
+      className="flex h-full w-full min-w-0 flex-col overflow-y-auto overscroll-contain bg-[var(--bg-card)]"
     >
       {/* Header */}
       <div
-        className="flex items-center justify-between px-4 py-3 border-b shrink-0"
-        style={{ borderColor: "var(--border)" }}
+        className="flex shrink-0 items-center justify-between gap-3 border-b border-[var(--border)] bg-[var(--bg-secondary)] px-4 py-4 sm:px-6"
       >
         <div className="flex items-center gap-2 min-w-0">
-          <StickyNote size={16} className="shrink-0" style={{ color: "var(--accent)" }} />
-          <span
-            className="text-xs font-semibold uppercase tracking-wider truncate"
-            style={{ color: "var(--text-muted)" }}
-          >
-            Anotações
-          </span>
+          <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-[var(--accent-soft)] text-[var(--accent)]"><StickyNote size={20} aria-hidden="true" /></span>
+          <div className="min-w-0">
+            <h3 className="text-base font-bold text-[var(--text-primary)]">Suas anotações</h3>
+            <p className="text-xs text-[var(--text-muted)]">Notas deste resumo</p>
+          </div>
         </div>
 
         {onClose && (
           <button
+            type="button"
             onClick={onClose}
-            className="flex items-center gap-1 px-2 py-1.5 rounded-lg border text-xs font-medium shrink-0 transition-all hover:bg-black/5 dark:hover:bg-white/5 cursor-pointer"
-            style={{
-              borderColor: "var(--border)",
-              color: "var(--text-secondary)",
-            }}
-            title="Recolher anotações"
+            className="grid h-11 w-11 shrink-0 cursor-pointer place-items-center rounded-xl border border-[var(--border)] text-[var(--text-secondary)] transition-colors hover:bg-[var(--accent-soft)] hover:text-[var(--accent)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent)]"
+            title="Fechar anotações"
+            aria-label="Fechar anotações"
           >
-            <ChevronsRight size={14} />
-            <span className="hidden xl:inline">Recolher</span>
+            <X size={20} aria-hidden="true" />
           </button>
         )}
       </div>
 
       {/* Título da seção ativa */}
-      <div className="px-4 pt-3 pb-1 shrink-0">
+      <div className="shrink-0 px-4 pb-1 pt-4 sm:px-6">
         <p
-          className="text-xs truncate font-medium"
-          style={{ color: "var(--text-muted)" }}
+          className="break-words text-sm font-semibold text-[var(--text-secondary)]"
           title={sectionTitle}
         >
           📌 {sectionTitle}
@@ -214,32 +206,23 @@ export function NotesPanel({
       </div>
 
       {/* Editor estilo Post-it */}
-      <div className="px-4 py-3 flex flex-col gap-2 shrink-0">
+      <div className="flex shrink-0 flex-col gap-3 px-4 py-3 sm:px-6">
         <div
-          className="w-full h-36 p-3 rounded-xl border flex flex-col shadow-sm transition-all duration-200 focus-within:shadow-md relative group"
-          style={{
-            background: "var(--notes-bg)",
-            borderColor: "var(--notes-border)",
-          }}
+          className="relative flex h-40 w-full flex-col rounded-2xl border border-[var(--notes-border)] bg-[var(--notes-bg)] p-4 shadow-sm transition-shadow focus-within:ring-2 focus-within:ring-[var(--accent)] sm:h-48"
         >
           <textarea
             ref={textareaRef}
             value={draft}
             onChange={(e) => setDraft(e.target.value)}
             onPaste={handlePaste}
-            placeholder="Escreva sua anotação aqui... (Ctrl+V para colar imagens)"
+            placeholder="Escreva sua anotação…"
             maxLength={MAX_NOTE_LENGTH}
-            className="w-full flex-1 resize-none bg-transparent outline-none text-sm leading-relaxed overflow-y-auto"
-            style={{
-              color: "var(--text-primary)",
-              fontFamily: "inherit",
-            }}
+            className="min-h-0 w-full flex-1 resize-none overflow-y-auto bg-transparent pb-5 text-base leading-relaxed text-[var(--text-primary)] outline-none"
             disabled={!userId || isSaving}
             aria-label={`Nova anotação para a seção "${sectionTitle}"`}
           />
           <div
-            className="absolute bottom-2 right-2 flex items-center gap-1 opacity-40 group-hover:opacity-75 transition-opacity text-[10px] pointer-events-none"
-            style={{ color: "var(--text-muted)" }}
+            className="pointer-events-none absolute bottom-3 right-4 flex items-center gap-1 text-[10px] text-[var(--text-muted)]"
           >
             <ImageIcon size={10} />
             <span>Ctrl+V print · máx. 5 MiB</span>
@@ -247,25 +230,22 @@ export function NotesPanel({
         </div>
 
         {/* Botão de Salvar e mensagens */}
-        <div className="flex items-center justify-between gap-2">
+        <div className="flex flex-wrap items-center justify-between gap-2">
           {errorMsg || loadError ? (
-            <div className="flex items-center gap-1 text-xs text-red-500 font-medium">
+            <div role="alert" className="flex min-w-0 items-center gap-1 text-xs font-medium text-[var(--callout-warning-text)]">
               <AlertCircle size={14} />
               <span>{errorMsg || loadError}</span>
             </div>
           ) : (
-            <div className="text-[10px]" style={{ color: "var(--text-muted)", opacity: 0.8 }}>
-              Salve para manter a nota
+            <div className="max-w-64 text-xs text-[var(--text-muted)]">
+              Fechar mantém o rascunho. Salve para guardar a nota.
             </div>
           )}
           <button
+            type="button"
             onClick={handleSave}
             disabled={!userId || !draft.trim() || isSaving}
-            className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold shadow-sm transition-all disabled:opacity-50 disabled:cursor-not-allowed hover:shadow cursor-pointer shrink-0"
-            style={{
-              background: draft.trim() ? "var(--accent)" : "var(--border)",
-              color: draft.trim() ? "white" : "var(--text-muted)",
-            }}
+            className="inline-flex min-h-11 shrink-0 cursor-pointer items-center justify-center gap-2 rounded-xl bg-[var(--accent)] px-4 py-2 text-sm font-semibold text-[var(--accent-contrast)] shadow-sm transition-shadow hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent)] disabled:cursor-not-allowed disabled:opacity-50"
           >
             {isSaving ? (
               <Loader2 size={12} className="animate-spin" />
@@ -280,7 +260,7 @@ export function NotesPanel({
       <hr className="mx-4 border-t shrink-0" style={{ borderColor: "var(--border)" }} />
 
       {/* Lista de notas salvas — seção ativa primeiro, depois o resto do tópico */}
-      <div className="flex-1 flex flex-col min-h-0 overflow-y-auto">
+      <div className="flex min-h-36 flex-1 flex-col overflow-y-auto overscroll-contain">
         {loadError && (
           <div
             className="mx-4 mt-3 rounded-xl border p-3 text-xs"
@@ -387,9 +367,11 @@ function NoteCard({ note, sectionLabel, onDelete }: NoteCardProps) {
           </span>
         </div>
         <button
+          type="button"
           onClick={() => note.id && onDelete(note.id, note.content)}
-          className="p-1 rounded opacity-0 group-hover/note:opacity-100 transition-opacity hover:bg-red-500/10 hover:text-red-500 cursor-pointer shrink-0"
+          className="grid h-11 w-11 shrink-0 cursor-pointer place-items-center rounded-lg text-[var(--text-muted)] transition-colors hover:bg-[var(--accent-soft)] hover:text-[var(--accent)] focus-visible:outline-2 focus-visible:outline-[var(--accent)]"
           title="Excluir anotação"
+          aria-label="Excluir anotação"
         >
           <Trash2 size={12} />
         </button>

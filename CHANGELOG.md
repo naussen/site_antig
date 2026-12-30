@@ -1,3 +1,7 @@
+## 2026-12-30 — Notas e realces
+- Janelas de notas e realces no painel, com acesso direto às páginas preservado.
+- Na leitura, fechar notas mantém o rascunho na seção. Os realces permitem pesquisar por trecho, filtrar por cor e retornar ao texto.
+
 ## 2026-12-29 — Painel do aluno e revisão
 - Disciplinas em janela com busca, atalhos de conta e assinatura, estatísticas, notas, realces, erros e questões marcadas com REVISAR! por disciplina.
 - Prova semanal com diagnóstico e plano por assunto. Respostas e marcações na conta, retomada e plano no navegador por conta, caderno e semana.
