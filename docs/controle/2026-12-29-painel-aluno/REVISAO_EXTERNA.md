@@ -42,3 +42,6 @@ Consultar `git diff baf1015..HEAD`.
 - `tests/student-panel.test.mjs`
 - `tests/weekly-exam-progress.test.mjs`
 - `docs/controle/2026-12-29-painel-aluno/REVISAO_EXTERNA.md`
+
+## Validação em produção
+A versão bdcbde2 entrou no ar com os quatro novos endereços protegidos por login. Release gate aprovado. A execução visual remota identificou duas mensagens de estado no teste de copiar link. O teste agora distingue a confirmação específica e um novo caso verifica a marcação e retirada. Os 29 testes visuais passaram localmente, junto com lint dirigido e tipos.
