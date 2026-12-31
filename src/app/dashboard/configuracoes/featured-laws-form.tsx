@@ -25,14 +25,16 @@ export function FeaturedLawsForm({ laws, selected, available }: { laws: Featured
           </label>
           {query && <button type="button" onClick={() => setQuery("")} className="shrink-0 rounded-lg px-2 py-2 text-sm font-bold text-[var(--accent)] focus-visible:outline-2 focus-visible:outline-[var(--accent)]">Limpar busca</button>}
         </div>
-        <fieldset disabled={pending || !available} aria-describedby="featured-laws-description" className="grid max-h-80 gap-3 overflow-y-auto sm:grid-cols-2">
+        <fieldset disabled={pending || !available} aria-describedby="featured-laws-description" className="min-w-0">
           <legend className="sr-only">Selecionar leis em destaque</legend>
-          {laws.map((law) => (
-            <label key={law.slug} hidden={!matches(law)} className={`${matches(law) ? "flex" : "hidden"} items-start gap-3 rounded-xl border border-[var(--border)] p-3 text-sm text-[var(--text-primary)]`}>
-              <input type="checkbox" name="featuredLaw" value={law.slug} checked={selection.includes(law.slug)} disabled={!selection.includes(law.slug) && selection.length >= MAX_FEATURED_LAWS} onChange={(event) => setSelection((previous) => event.target.checked ? [...previous, law.slug] : previous.filter((slug) => slug !== law.slug))} className="mt-1 shrink-0 accent-[var(--accent)]" />
-              <span className="min-w-0 break-words">{law.name}{law.acronym ? ` (${law.acronym})` : ""}</span>
-            </label>
-          ))}
+          <div className="preferences-list grid gap-3 sm:grid-cols-2">
+            {laws.map((law) => (
+              <label key={law.slug} hidden={!matches(law)} className={`${matches(law) ? "flex" : "hidden"} items-start gap-3 rounded-xl border border-[var(--border)] p-3 text-sm text-[var(--text-primary)]`}>
+                <input type="checkbox" name="featuredLaw" value={law.slug} checked={selection.includes(law.slug)} disabled={!selection.includes(law.slug) && selection.length >= MAX_FEATURED_LAWS} onChange={(event) => setSelection((previous) => event.target.checked ? [...previous, law.slug] : previous.filter((slug) => slug !== law.slug))} className="mt-1 shrink-0 accent-[var(--accent)]" />
+                <span className="min-w-0 break-words">{law.name}{law.acronym ? ` (${law.acronym})` : ""}</span>
+              </label>
+            ))}
+          </div>
         </fieldset>
         {available && laws.length > 0 && !laws.some(matches) && <p role="status" className="mt-3 text-sm text-[var(--text-secondary)]">Nenhuma lei encontrada. Tente outro nome ou sigla.</p>}
         <p aria-live="polite" className="mt-3 text-sm text-[var(--text-secondary)]">{!available ? "O catálogo está indisponível. Tente novamente mais tarde." : !laws.length ? "Nenhuma outra lei publicada disponível para selecionar." : `${selection.length} de ${MAX_FEATURED_LAWS} leis selecionadas.`}</p>

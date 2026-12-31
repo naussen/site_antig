@@ -751,6 +751,40 @@ body {
   background: var(--text-muted);
 }
 
+.preferences-list {
+  max-height: clamp(12rem, 40dvh, 20rem);
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+  padding-inline-end: 0.5rem;
+}
+
+.preferences-list::-webkit-scrollbar {
+  width: 14px;
+}
+
+.preferences-list::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+  border-radius: 1rem;
+}
+
+.preferences-list::-webkit-scrollbar-thumb {
+  background: var(--accent);
+  border: 2px solid var(--bg-secondary);
+  border-radius: 1rem;
+  min-height: 2.75rem;
+}
+
+.preferences-list::-webkit-scrollbar-thumb:hover {
+  background: var(--text-primary);
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  .preferences-list {
+    scrollbar-color: var(--accent) var(--bg-secondary);
+    scrollbar-width: auto;
+  }
+}
+
 /* =============================================================================
    Study Editorial Layout
    ============================================================================= */

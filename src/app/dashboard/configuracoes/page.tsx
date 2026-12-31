@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { AlertTriangle, BookOpen, Check, ListChecks, NotebookPen, Scale, Settings2, SlidersHorizontal } from "lucide-react";
+import { AlertTriangle, BookOpen, ListChecks, NotebookPen, Scale, Settings2, SlidersHorizontal } from "lucide-react";
 import { DashboardPageHero } from "@/components/dashboard/dashboard-page-hero";
 import { DashboardBackLink } from "@/components/navigation/dashboard-back-link";
 import { PreferencesForm } from "./preferences-form";
@@ -154,33 +154,25 @@ export default async function DashboardSettingsPage() {
               Nenhuma disciplina disponível no momento.
             </p>
           ) : (
-            <fieldset className="grid gap-3 sm:grid-cols-2">
+            <fieldset className="min-w-0">
               <legend className="sr-only">Selecione as disciplinas visíveis</legend>
-              {disciplines.map((discipline) => (
-                <label
-                  key={discipline}
-                  className="group flex cursor-pointer items-center gap-3 rounded-2xl border p-4 transition-colors hover:border-[var(--accent)]"
-                  style={{ borderColor: "var(--border)", background: "var(--bg-secondary)" }}
-                >
-                  <input
-                    type="checkbox"
-                    name="disciplines"
-                    value={discipline}
-                    defaultChecked={showAll || (selectedDisciplines?.includes(discipline) ?? false)}
-                    className="peer sr-only"
-                  />
-                  <span
-                    className="grid h-6 w-6 shrink-0 place-items-center rounded-lg border peer-checked:border-[var(--accent)] peer-checked:bg-[var(--accent)] peer-checked:text-white"
-                    style={{ borderColor: "var(--border)", color: "transparent" }}
-                    aria-hidden="true"
+              <div className="preferences-list grid gap-2 sm:grid-cols-2">
+                {disciplines.map((discipline) => (
+                  <label
+                    key={discipline}
+                    className="flex min-h-11 min-w-0 cursor-pointer items-center gap-3 rounded-xl border border-[var(--border)] bg-[var(--bg-secondary)] px-3 py-2 text-sm font-semibold text-[var(--text-primary)] transition-colors hover:border-[var(--accent)] focus-within:border-[var(--accent)]"
                   >
-                    <Check size={15} strokeWidth={3} />
-                  </span>
-                  <span className="text-sm font-semibold" style={{ color: "var(--text-primary)" }}>
-                    {discipline}
-                  </span>
-                </label>
-              ))}
+                    <input
+                      type="checkbox"
+                      name="disciplines"
+                      value={discipline}
+                      defaultChecked={showAll || (selectedDisciplines?.includes(discipline) ?? false)}
+                      className="size-4 shrink-0 accent-[var(--accent)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent)]"
+                    />
+                    <span className="min-w-0 [overflow-wrap:anywhere]">{discipline}</span>
+                  </label>
+                ))}
+              </div>
             </fieldset>
           )}
 
